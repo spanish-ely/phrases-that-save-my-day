@@ -1,0 +1,460 @@
+# preposiciones|Spanish prepositions|Las preposiciones|📍|--c35||
+# Categoría solo para el modo español (aprender español). Español de Latinoamérica.
+# Formato: frase (emoji|español|inglés|ETIQUETA), luego
+# = título|cuándo se usa (inglés)|estructura (separadas por ;)|consejo (inglés)|GRUPO|palabras a resaltar (separadas por ;)
+# + ejemplo en español|ejemplo en inglés   (4 por frase, sin repetir)
+## 1
+👜|Las llaves están en mi bolsa.|The keys are in my bag.|EN · lugar
+= en = in, inside|Where something is: inside a place, a box or a city.|en + lugar|Spanish uses en for in, on and at: en la caja, en la mesa, en la escuela.|EN|en
++ Hay leche en el refrigerador.|There's milk in the fridge.
++ Vivo en Bogotá.|I live in Bogotá.
++ Los niños están en el jardín.|The kids are in the yard.
++ ¿Qué hay en la caja?|What's in the box?
+📱|El celular está en la mesa.|The phone is on the table.|EN · sobre una superficie
+= en = on (a surface)|Spanish also uses en for things on a surface. Use sobre or encima de to be more precise.|en / sobre + superficie|en la pared = on the wall; en el piso = on the floor.|EN|en
++ Hay un cuadro en la pared.|There's a picture on the wall.
++ Siéntate en el sofá.|Sit on the couch.
++ El libro está en la repisa.|The book is on the shelf.
++ Dejé las llaves en el piso.|I left the keys on the floor.
+🚌|Voy al trabajo en autobús.|I go to work by bus.|EN · transporte
+= en = by (transport)|How you travel: en carro, en tren, en avión, en bici.|en + transporte (sin artículo)|Exception: a pie = on foot, a caballo = on horseback.|EN|en
++ Viajamos en avión.|We traveled by plane.
++ ¿Vienes en carro?|Are you coming by car?
++ Ella va a la escuela en bici.|She goes to school by bike.
++ Mi abuelo viaja en tren.|My grandfather travels by train.
+❄️|En invierno hace mucho frío.|In winter it's very cold.|EN · meses, años y estaciones
+= en = in (months, years, seasons)|For months, years and seasons.|en + mes / año / estación|Days use el, not en: el lunes = on Monday.|EN|en
++ Nací en 1995.|I was born in 1995.
++ Mi cumpleaños es en agosto.|My birthday is in August.
++ En verano vamos a la playa.|In summer we go to the beach.
++ El lunes tengo un examen.|On Monday I have an exam.
+🎉|Estamos en una fiesta.|We're at a party.|EN · en un sitio (at)
+= en = at (places and events)|Where you are or what you're at: en casa, en el trabajo, en una fiesta.|estar + en + lugar|English uses at, Spanish uses en: at home = en casa.|EN|en
++ Estoy en casa.|I'm at home.
++ Ella está en el trabajo.|She's at work.
++ Te espero en la entrada.|I'll wait for you at the entrance.
++ Nos conocimos en una boda.|We met at a wedding.
+🏖️|Vamos a la playa.|We're going to the beach.|A · dirección
+= a = to (direction)|With verbs of movement (ir, venir, llegar, viajar) to say where you are going.|ir / llegar / viajar + a + lugar|a + el = al: Voy al cine.|A|a
++ Voy a México en diciembre.|I'm going to Mexico in December.
++ ¿A qué hora llegas a casa?|What time do you get home?
++ Viajamos a Chile el año pasado.|We traveled to Chile last year.
++ Bienvenidos a la ciudad.|Welcome to the city.
+⏰|La clase empieza a las nueve.|Class starts at nine.|A · la hora
+= a = at (clock time)|To say at what time something happens.|a la una; a las + hora|To ask: ¿A qué hora…? To say what time it is, use ser: Son las nueve.|A|a
++ Me levanto a las seis y media.|I get up at six thirty.
++ La tienda cierra a medianoche.|The store closes at midnight.
++ Nos vemos a la una.|See you at one.
++ ¿A qué hora sale el tren?|What time does the train leave?
+🎬|Vamos al cine esta noche.|We're going to the movies tonight.|AL = A + EL
+= al = a + el|a + el always becomes al. It doesn't happen with la, los or las.|a + el → al|Not with the pronoun él: Le escribí a él.|A|al
++ Llamé al doctor.|I called the doctor.
++ Bajamos al estacionamiento.|We went down to the parking lot.
++ Voy al supermercado.|I'm going to the supermarket.
++ Fuimos a la playa y al museo.|We went to the beach and to the museum.
+🌎|Soy de Colombia.|I'm from Colombia.|DE · origen
+= de = from (origin)|Where someone or something comes from.|ser de + lugar|¿De dónde eres? = Where are you from?|DE|de
++ ¿De dónde eres?|Where are you from?
++ Este café es de Perú.|This coffee is from Peru.
++ Mis abuelos son de un pueblo pequeño.|My grandparents are from a small town.
++ Recibí un mensaje de mi tía.|I got a message from my aunt.
+🚗|Es el carro de mi hermano.|It's my brother's car.|DE · posesión
+= de = 's (possession)|Spanish has no 's. To say whose something is, use de: el libro de Ana.|cosa + de + dueño|de + el = del: la casa del profesor.|DE|de;del
++ La casa de mis padres es grande.|My parents' house is big.
++ ¿De quién es esta mochila?|Whose backpack is this?
++ El perro del vecino ladra mucho.|The neighbor's dog barks a lot.
++ Es la oficina de la directora.|It's the director's office.
+🍰|Quiero un pastel de chocolate.|I want a chocolate cake.|DE · material y tipo
+= de = made of / kind of|What something is made of or what type it is. English puts the noun first; Spanish uses de.|sustantivo + de + material / tipo|una mesa de madera = a wooden table; jugo de naranja = orange juice.|DE|de
++ Me gusta el jugo de naranja.|I like orange juice.
++ Es una mesa de madera.|It's a wooden table.
++ Compré una camisa de algodón.|I bought a cotton shirt.
++ Necesito un boleto de avión.|I need a plane ticket.
+🏢|Salgo del trabajo a las cinco.|I leave work at five.|DEL = DE + EL
+= del = de + el|de + el always becomes del.|de + el → del|Not with la, los or las: de la escuela, de los niños.|DE|del;de
++ Es el menú del día.|It's the menu of the day.
++ Vengo del supermercado.|I'm coming from the supermarket.
++ La llave del cuarto no funciona.|The room key doesn't work.
++ Salimos de la escuela juntos.|We left school together.
+🌙|Llegué a las once de la noche.|I arrived at eleven at night.|DE · de la mañana / tarde / noche
+= de la mañana / tarde / noche|With a specific time, Spanish uses de: a las 8 de la mañana. Without a time, use por: por la mañana.|hora + de la mañana / tarde / noche|por la mañana = in the morning (no specific time).|DE|de
++ Abren a las nueve de la mañana.|They open at nine in the morning.
++ Son las tres de la tarde.|It's three in the afternoon.
++ Desayuno a las siete de la mañana.|I have breakfast at seven in the morning.
++ El concierto es a las nueve de la noche.|The concert is at nine at night.
+👫|Vivo con mi hermana.|I live with my sister.|CON
+= con = with|Who you're with, or what you use.|con + persona / cosa|con + mí = conmigo; con + ti = contigo.|CON|con;conmigo;contigo
++ ¿Quieres venir conmigo?|Do you want to come with me?
++ Hablé con el gerente.|I spoke with the manager.
++ Corta el pan con este cuchillo.|Cut the bread with this knife.
++ Un café con leche, por favor.|A coffee with milk, please.
+☕|Quiero un té sin azúcar.|I'd like tea without sugar.|SIN
+= sin = without|When something is missing.|sin + sustantivo; sin + infinitivo|With a verb use the infinitive: sin decir nada = without saying anything.|SIN|sin
++ No puedo vivir sin música.|I can't live without music.
++ Se fue sin decir adiós.|He left without saying goodbye.
++ Una hamburguesa sin cebolla, por favor.|A hamburger without onion, please.
++ No salgas sin chamarra.|Don't go out without a jacket.
+## 2
+✈️|El vuelo sale desde Lima.|The flight leaves from Lima.|DESDE · punto de partida
+= desde = from (starting point)|Where a movement or a distance starts.|desde + lugar; desde… hasta…|de also works: Vengo de Lima. Desde stresses the starting point.|DESDE|desde
++ Te llamo desde el aeropuerto.|I'm calling you from the airport.
++ Desde aquí se ve el mar.|You can see the ocean from here.
++ Caminamos desde el hotel hasta el centro.|We walked from the hotel to downtown.
++ Me escribió desde Japón.|She wrote to me from Japan.
+📆|Vivo aquí desde 2019.|I've lived here since 2019.|DESDE · desde cuándo
+= desde = since|Since a point in time. Spanish uses the present tense where English uses the present perfect.|presente + desde + momento|desde hace + duración: Vivo aquí desde hace cinco años = for five years.|DESDE|desde
++ Te espero desde las tres.|I've been waiting for you since three.
++ Somos amigos desde la secundaria.|We've been friends since middle school.
++ Llueve desde anoche.|It's been raining since last night.
++ Trabajo aquí desde hace dos años.|I've worked here for two years.
+🕔|Trabajo hasta las cinco.|I work until five.|HASTA
+= hasta = until / up to|Until a moment, or as far as a place.|hasta + momento / lugar|hasta que + subjuntivo for the future: Espera hasta que llegue.|HASTA|hasta
++ La tienda está abierta hasta las diez.|The store is open until ten.
++ Camina hasta la esquina.|Walk to the corner.
++ Espera aquí hasta que vuelva.|Wait here until I come back.
++ ¡Hasta mañana!|See you tomorrow!
+🗓️|Abrimos de lunes a viernes.|We're open Monday to Friday.|DE… A · desde… hasta
+= de… a / desde… hasta|To mark the start and the end of a period or a distance.|de + inicio + a + fin; desde + inicio + hasta + fin|de… a is more common for schedules: de 9 a 5.|DE|de;a;desde;hasta
++ Trabajo de nueve a cinco.|I work from nine to five.
++ Hay diez minutos de mi casa a la estación.|It's ten minutes from my house to the station.
++ Estudié desde enero hasta junio.|I studied from January to June.
++ El tren va de Quito a Guayaquil.|The train goes from Quito to Guayaquil.
+🐕|El perro corre hacia mí.|The dog is running toward me.|HACIA
+= hacia = toward|In the direction of something, without saying you arrive.|hacia + lugar / persona|With time, hacia means around: hacia las cinco = around five.|HACIA|hacia
++ Camina hacia la luz.|Walk toward the light.
++ Miró hacia la puerta.|She looked toward the door.
++ La tormenta va hacia la costa.|The storm is heading toward the coast.
++ Llegaremos hacia las ocho.|We'll arrive around eight.
+🏪|La farmacia está entre el banco y el café.|The pharmacy is between the bank and the café.|ENTRE · posición
+= entre = between / among|In the middle of two or more things or people.|entre + A + y + B|With pronouns use yo and tú: entre tú y yo (not entre ti y mí).|ENTRE|entre
++ Siéntate entre tu hermano y yo.|Sit between your brother and me.
++ Es un secreto entre tú y yo.|It's a secret between you and me.
++ Lo vi entre la gente.|I saw him among the people.
++ Llego entre las cinco y las seis.|I'll arrive between five and six.
+🤝|Lo hicimos entre todos.|We all did it together.|ENTRE · entre todos
+= entre todos = together, as a group|Something done by a group, each one helping.|entre + todos / varios / los dos|entre los dos = the two of us together.|ENTRE|entre
++ Pagamos la cena entre los cuatro.|The four of us split the dinner.
++ Entre todos limpiamos la casa.|We all cleaned the house together.
++ Lo resolvimos entre los dos.|We solved it between the two of us.
++ Organizaron la fiesta entre varios amigos.|Several friends organized the party together.
+📚|Los libros están sobre el escritorio.|The books are on the desk.|SOBRE · encima
+= sobre = on, on top of|On a surface. It's more precise than en.|sobre + superficie|encima de = on top of: encima del refri.|SOBRE|sobre;encima de
++ Pon las llaves sobre la mesa.|Put the keys on the table.
++ El gato duerme sobre la cama.|The cat sleeps on the bed.
++ Hay nieve sobre los carros.|There's snow on the cars.
++ Deja el abrigo encima de la silla.|Leave your coat on the chair.
+📖|Es un libro sobre historia.|It's a book about history.|SOBRE · tema
+= sobre = about (topic)|What something is about. Acerca de and de mean the same.|sobre / acerca de + tema|hablar de = talk about: ¿De qué hablan?|SOBRE|sobre
++ Vimos un documental sobre el océano.|We watched a documentary about the ocean.
++ ¿Tienes información sobre los horarios?|Do you have information about the schedules?
++ Hablamos de fútbol toda la noche.|We talked about soccer all night.
++ Quiero saber más acerca del curso.|I want to know more about the course.
+🐈|El gato está debajo de la cama.|The cat is under the bed.|DEBAJO DE · bajo
+= debajo de / bajo = under|Under something. Bajo is more formal or literary.|debajo de + cosa; bajo + cosa|bajo cero = below zero; bajo la lluvia = in the rain.|DEBAJO|debajo de;bajo;debajo del
++ Mis zapatos están debajo de la silla.|My shoes are under the chair.
++ Busca debajo del sofá.|Look under the couch.
++ Hace diez grados bajo cero.|It's ten degrees below zero.
++ Caminamos bajo la lluvia.|We walked in the rain.
+🚕|Hay un taxi delante del hotel.|There's a taxi in front of the hotel.|DELANTE DE · detrás de
+= delante de / detrás de = in front of / behind|Position in front of or behind something.|delante de + cosa; detrás de + cosa|enfrente de = across from (on the other side of the street).|DELANTE|delante de;detrás de;delante del;detrás del
++ El estacionamiento está detrás del edificio.|The parking lot is behind the building.
++ No te pares delante de la puerta.|Don't stand in front of the door.
++ ¿Quién está detrás de ti?|Who's behind you?
++ La farmacia está enfrente del parque.|The pharmacy is across from the park.
+🏝️|Vivimos cerca de la playa.|We live near the beach.|CERCA DE · lejos de
+= cerca de / lejos de = near / far from|Distance from a place.|cerca de + lugar; lejos de + lugar|Without a noun, no de: Está cerca. Queda lejos.|CERCA|cerca de;lejos de;cerca;lejos
++ ¿Hay un cajero cerca de aquí?|Is there an ATM near here?
++ El aeropuerto está lejos del centro.|The airport is far from downtown.
++ Mi oficina queda cerca.|My office is close.
++ No te sientes lejos de mí.|Don't sit far from me.
+🏦|El banco está al lado de la farmacia.|The bank is next to the pharmacy.|AL LADO DE
+= al lado de = next to|Right beside something.|al lado de + cosa / persona|junto a means the same and is a bit more formal.|AL LADO DE|al lado de;junto a
++ Siéntate a mi lado.|Sit next to me.
++ Mi casa está al lado de un parque.|My house is next to a park.
++ La sal está junto a la pimienta.|The salt is next to the pepper.
++ ¿Quién está a tu lado en la foto?|Who's next to you in the photo?
+📦|El regalo está dentro de la caja.|The gift is inside the box.|DENTRO DE · fuera de
+= dentro de / fuera de = inside / outside|Inside or outside something. Dentro de + time = in (the future): dentro de una hora.|dentro de + cosa / tiempo; fuera de + lugar|Without a noun, Latin America says afuera / adentro: Te espero afuera.|DENTRO|dentro de;fuera de
++ Vuelvo dentro de una hora.|I'll be back in an hour.
++ Los niños juegan fuera de la casa.|The kids are playing outside the house.
++ Te espero afuera.|I'll wait for you outside.
++ Hace calor adentro.|It's hot inside.
+🌳|Caminamos por el parque.|We walked through the park.|POR · a través de un lugar
+= por = through, around, along|Movement through or around a place.|verbo de movimiento + por + lugar|pasar por = stop by: Paso por tu casa.|POR|por
++ El tren pasa por un túnel.|The train goes through a tunnel.
++ Dimos una vuelta por el centro.|We took a walk around downtown.
++ Entra por la puerta de atrás.|Come in through the back door.
++ Paso por ti a las ocho.|I'll pick you up at eight.
+## 3
+💪|Voy al gimnasio para estar en forma.|I go to the gym to stay in shape.|PARA · finalidad
+= para + infinitivo = in order to|The purpose of an action.|para + infinitivo|Never use por for purpose: para aprender (not por aprender).|PARA|para
++ Ahorro para comprar una casa.|I'm saving to buy a house.
++ Llamé para preguntar el precio.|I called to ask the price.
++ Estudio inglés para viajar.|I'm studying English to travel.
++ ¿Para qué sirve esto?|What is this for?
+🎁|Este regalo es para ti.|This gift is for you.|PARA · destinatario
+= para = for (recipient)|Who something is for.|para + persona|para mí, para ti (not para yo).|PARA|para
++ La carta es para mi abuela.|The letter is for my grandmother.
++ ¿Hay mensajes para mí?|Are there any messages for me?
++ Hice la cena para todos.|I made dinner for everyone.
++ Trabajo para una empresa grande.|I work for a big company.
+📨|Necesito el informe para el viernes.|I need the report by Friday.|PARA · fecha límite
+= para = by (deadline)|The moment something must be done.|para + fecha / hora|para cuando llegues = by the time you arrive.|PARA|para
++ La tarea es para mañana.|The homework is due tomorrow.
++ Quiero la mesa lista para las ocho.|I want the table ready by eight.
++ Para diciembre terminaré la carrera.|By December I'll finish my degree.
++ ¿Para cuándo lo necesitas?|When do you need it by?
+🚆|Salgo para Cancún mañana.|I'm leaving for Cancún tomorrow.|PARA · destino
+= para = for, toward (destination)|The destination of a trip.|salir / ir + para + lugar|a also works: Voy a Cancún. In everyday speech many people say pa': Voy pa' la casa.|PARA|para
++ Este tren va para el centro.|This train goes downtown.
++ ¿Este autobús va para el aeropuerto?|Does this bus go to the airport?
++ Ya vamos para allá.|We're on our way there.
++ Me mudo para Monterrey.|I'm moving to Monterrey.
+🤔|Para mí, el café está muy fuerte.|For me, the coffee is too strong.|PARA · opinión
+= para mí = in my opinion|To give an opinion.|para + persona + opinión|Also: en mi opinión; según yo (informal).|PARA|para
++ Para mí, es la mejor película del año.|For me, it's the best movie of the year.
++ Para ella, todo es fácil.|For her, everything is easy.
++ Para nosotros, la familia es lo primero.|For us, family comes first.
++ ¿Para ti qué es más importante?|For you, what's more important?
+🌧️|Cancelaron el partido por la lluvia.|They canceled the game because of the rain.|POR · causa
+= por = because of|The cause or reason of something.|por + sustantivo / infinitivo|por eso = that's why.|POR|por
++ Llegué tarde por el tráfico.|I was late because of the traffic.
++ Gracias por tu ayuda.|Thanks for your help.
++ Lo multaron por manejar rápido.|He got a ticket for driving fast.
++ Estoy cansado, por eso me voy.|I'm tired, that's why I'm leaving.
+💵|Pagué veinte dólares por esta camisa.|I paid twenty dollars for this shirt.|POR · intercambio y precio
+= por = for (exchange, price)|An exchange: money for things, one thing for another.|pagar / cambiar + cosa + por + cosa|gracias por… follows the same idea: thanks in exchange for something.|POR|por
++ Te cambio mi sándwich por tu fruta.|I'll trade you my sandwich for your fruit.
++ Lo compré por cien pesos.|I bought it for a hundred pesos.
++ ¿Cuánto me das por mi bici?|How much will you give me for my bike?
++ Te doy dos por uno.|I'll give you two for one.
+☀️|Salgo a correr por la mañana.|I go running in the morning.|POR · tiempo
+= por = in / for (time)|Parts of the day without a specific time, and approximate duration.|por la mañana / tarde / noche; por + tiempo|For duration, durante is also very common: durante dos horas.|POR|por
++ Estudio por la tarde.|I study in the afternoon.
++ Me quedé en Lima por una semana.|I stayed in Lima for a week.
++ Hablamos por horas.|We talked for hours.
++ Te llamo por la noche.|I'll call you at night.
+📞|Te mando los documentos por correo.|I'll send you the documents by email.|POR · medio
+= por = by, through (means)|The means of communication or the way something is done.|por + teléfono / correo / internet|For transport use en: en avión (not por avión).|POR|por
++ Hablamos por teléfono.|We talked on the phone.
++ Lo compré por internet.|I bought it online.
++ Lo vi por la tele.|I saw it on TV.
++ Mándamelo por WhatsApp.|Send it to me on WhatsApp.
+🏛️|El museo fue diseñado por un arquitecto famoso.|The museum was designed by a famous architect.|POR · agente (pasiva)
+= por = by (passive)|Who does the action in a passive sentence.|ser + participio + por + persona|Spoken Spanish prefers the active: Un arquitecto famoso diseñó el museo.|POR|por
++ La novela fue escrita por García Márquez.|The novel was written by García Márquez.
++ Fui atendido por una doctora muy amable.|I was seen by a very kind doctor.
++ El templo fue construido por los incas.|The temple was built by the Incas.
++ La canción fue grabada por mi banda favorita.|The song was recorded by my favorite band.
+👵|Veo a mi abuela los domingos.|I see my grandmother on Sundays.|A personal
+= a personal|When the direct object is a specific person (or a pet), Spanish adds a. English has nothing.|verbo + a + persona|Not with things: Veo la tele. And not with tener: Tengo dos hermanos.|A|a
++ Conozco a tu hermano.|I know your brother.
++ Busco a la gerente.|I'm looking for the manager.
++ Llama a tus padres.|Call your parents.
++ Quiero mucho a mi perro.|I love my dog a lot.
+💌|Le escribí una carta a mi mamá.|I wrote a letter to my mom.|A · objeto indirecto
+= a = to (who receives something)|Who receives something. Spanish usually repeats it with le / les.|le + verbo + cosa + a + persona|Same with dar, decir, mandar, regalar, preguntar: Le pregunté a Ana.|A|a
++ Le di el dinero a Juan.|I gave the money to Juan.
++ ¿Le dijiste la verdad a tu jefe?|Did you tell your boss the truth?
++ Les mandé fotos a mis amigos.|I sent photos to my friends.
++ Le regalé flores a mi novia.|I gave my girlfriend flowers.
+⏱️|Llego en diez minutos.|I'll be there in ten minutes.|EN · tiempo que tarda
+= en = in (time it takes)|How long something takes, or when it will happen.|en + tiempo|dentro de also means in (the future): dentro de una semana.|EN|en
++ Lo terminé en una hora.|I finished it in an hour.
++ El pedido llega en tres días.|The order arrives in three days.
++ Aprendí a manejar en un mes.|I learned to drive in a month.
++ Vuelvo en un rato.|I'll be back in a bit.
+🧠|No me acuerdo de su nombre.|I don't remember his name.|Verbo + DE
+= verbo + de|Many verbs always take de: acordarse de, olvidarse de, depender de, enamorarse de, tratar de.|verbo + de + cosa / infinitivo|Depende de ti = It depends on you (not depende en).|DE|de;del
++ Depende del clima.|It depends on the weather.
++ Me olvidé de llamarte.|I forgot to call you.
++ Se enamoró de su vecina.|He fell in love with his neighbor.
++ Trata de llegar temprano.|Try to arrive early.
+💭|Pienso en ti todos los días.|I think about you every day.|Verbo + EN
+= verbo + en|Some verbs take en where English uses about, on or in: pensar en, confiar en, quedar en, insistir en, fijarse en.|verbo + en + cosa / persona|Quedamos en vernos = We agreed to meet.|EN|en
++ Confío en ti.|I trust you.
++ Quedamos en vernos a las seis.|We agreed to meet at six.
++ Insistió en pagar la cuenta.|He insisted on paying the bill.
++ Fíjate en los detalles.|Pay attention to the details.
+## 4
+⏰|Llegamos justo a tiempo.|We arrived just in time.|A TIEMPO
+= a tiempo = on time / in time|Not late. Spanish uses the same phrase for on time and in time.|llegar / terminar + a tiempo|puntual = punctual: El tren salió puntual.|A|a tiempo
++ Por favor, llega a tiempo.|Please be on time.
++ El autobús nunca llega a tiempo.|The bus is never on time.
++ Terminamos el proyecto a tiempo.|We finished the project on time.
++ El tren salió puntual.|The train left on time.
+🎵|Me sé la canción de memoria.|I know the song by heart.|DE MEMORIA
+= de memoria = by heart|Knowing something word for word.|saber / aprender + algo + de memoria|You can't say por memoria.|DE|de memoria
++ Aprende estas palabras de memoria.|Learn these words by heart.
++ Se sabe el poema entero de memoria.|She knows the whole poem by heart.
++ ¿Te sabes tu número de memoria?|Do you know your number by heart?
++ Los actores se aprenden el texto de memoria.|Actors learn their lines by heart.
+😈|Lo hizo a propósito.|He did it on purpose.|A PROPÓSITO
+= a propósito = on purpose / by the way|Done on purpose. At the start of a sentence it means by the way.|verbo + a propósito; A propósito, …|The opposite is sin querer (by accident).|A|a propósito
++ Me ignoró a propósito.|She ignored me on purpose.
++ No fue a propósito, te lo juro.|It wasn't on purpose, I swear.
++ A propósito, ¿viste a Carlos?|By the way, did you see Carlos?
++ Lo rompí sin querer.|I broke it by accident.
+☂️|Lleva un paraguas por si acaso.|Take an umbrella just in case.|POR SI ACASO
+= por si acaso = just in case|To be ready for something that might happen.|… por si acaso; por si + presente|por si llueve = in case it rains.|POR|por si acaso;por si
++ Compra más pan, por si acaso.|Buy more bread, just in case.
++ Te dejo mi número por si necesitas algo.|I'll leave you my number in case you need anything.
++ Llévate una chamarra por si hace frío.|Take a jacket in case it gets cold.
++ Por si las dudas, llámame.|Just in case, call me.
+😮|¿En serio?|Really?|EN SERIO
+= en serio = seriously, really|To show surprise or to say you're not joking.|¿En serio?; hablar en serio|Te lo digo en serio = I'm serious.|EN|en serio
++ Te lo digo en serio.|I'm serious.
++ ¿Hablas en serio?|Are you serious?
++ No te lo tomes en serio.|Don't take it seriously.
++ En serio, gracias por todo.|Really, thanks for everything.
+🔁|Inténtalo de nuevo.|Try again.|DE NUEVO
+= de nuevo = again|Another time. Otra vez means the same.|verbo + de nuevo / otra vez|volver a + infinitivo also means again: Volví a llamar.|DE|de nuevo
++ ¿Puedes explicarlo de nuevo?|Can you explain it again?
++ Llueve otra vez.|It's raining again.
++ Volví a llamar, pero no contestó.|I called again, but he didn't answer.
++ Empecemos de nuevo.|Let's start over.
+🎉|¡Por fin es viernes!|Finally, it's Friday!|POR FIN
+= por fin = finally, at last|After waiting a long time.|¡Por fin…!|al final = in the end (the result), not the same as por fin.|POR|por fin;al final
++ Por fin llegó el paquete.|The package finally arrived.
++ ¡Por fin terminamos!|We're finally done!
++ Al final no fuimos.|In the end we didn't go.
++ Por fin encontré mis llaves.|I finally found my keys.
+⚡|De repente se fue la luz.|Suddenly the power went out.|DE REPENTE
+= de repente = suddenly|Something that happens without warning.|De repente, + frase|Synonym: de pronto.|DE|de repente;de pronto
++ De repente empezó a llover.|Suddenly it started to rain.
++ De pronto sonó el teléfono.|Suddenly the phone rang.
++ Se levantó de repente.|He stood up suddenly.
++ De repente me acordé de todo.|Suddenly I remembered everything.
+🏠|A veces trabajo desde casa.|Sometimes I work from home.|A VECES
+= a veces = sometimes|Not always, not never.|A veces + frase|a menudo = often; de vez en cuando = from time to time.|A|a veces
++ A veces me olvido de comer.|Sometimes I forget to eat.
++ Vamos a la playa de vez en cuando.|We go to the beach from time to time.
++ Mi hijo me llama a menudo.|My son calls me often.
++ A veces no entiendo nada.|Sometimes I don't understand anything.
+🤝|Estoy de acuerdo contigo.|I agree with you.|DE ACUERDO
+= de acuerdo = agreed, OK|estar de acuerdo = to agree. ¡De acuerdo! = OK!|estar de acuerdo con + persona / cosa|You'll also hear ¡Órale! or ¡Va! in Mexico and ¡Dale! in many countries.|DE|de acuerdo
++ No estoy de acuerdo con la decisión.|I don't agree with the decision.
++ —Nos vemos a las ocho. —De acuerdo.|—See you at eight. —OK.
++ ¿Estás de acuerdo?|Do you agree?
++ Nos pusimos de acuerdo rápido.|We came to an agreement quickly.
+🎬|Al principio no me gustaba.|At first I didn't like it.|AL PRINCIPIO · al final
+= al principio / al final = at first / in the end|How something started and how it ended.|Al principio, …; Al final, …|al final de + sustantivo = at the end of: al final de la calle.|A|al principio;al final
++ Al principio estaba nervioso.|At first I was nervous.
++ Al final todo salió bien.|In the end everything worked out.
++ El baño está al final del pasillo.|The bathroom is at the end of the hallway.
++ Me dormí al principio de la película.|I fell asleep at the beginning of the movie.
+🍵|¿Me das té en vez de café?|Can I have tea instead of coffee?|EN VEZ DE
+= en vez de / en lugar de = instead of|Replacing one thing with another.|en vez de + sustantivo / infinitivo|Both mean the same; en lugar de sounds a bit more formal.|EN|en vez de;en lugar de
++ Usa aceite en vez de mantequilla.|Use oil instead of butter.
++ En lugar de quejarte, haz algo.|Instead of complaining, do something.
++ Vino su hermano en vez de él.|His brother came instead of him.
++ Caminemos en vez de tomar un taxi.|Let's walk instead of taking a taxi.
+🚶|Vamos a pie, está cerca.|Let's walk, it's close.|A PIE · a mano
+= a pie / a mano = on foot / by hand|a + noun for the way something is done.|ir a pie; hecho a mano; a la plancha|a la plancha = grilled; a mano = handmade.|A|a pie;a mano;a la plancha
++ Este suéter está hecho a mano.|This sweater is handmade.
++ Pedí pescado a la plancha.|I ordered grilled fish.
++ Escríbelo a mano, por favor.|Write it by hand, please.
++ La escuela está a cinco minutos a pie.|The school is a five-minute walk.
+🏝️|Estamos de vacaciones en Puerto Rico.|We're on vacation in Puerto Rico.|ESTAR DE
+= estar de + situación|estar de vacaciones, de viaje, de visita, de buen humor, de pie: a temporary situation.|estar + de + sustantivo|estar de pie = to be standing.|DE|de
++ Mi jefe está de viaje.|My boss is away on a trip.
++ Hoy estoy de buen humor.|I'm in a good mood today.
++ Mis tíos están de visita.|My aunt and uncle are visiting.
++ Llevo dos horas de pie.|I've been standing for two hours.
+🎲|Por cierto, ¿qué hora es?|By the way, what time is it?|POR CIERTO · por supuesto
+= expresiones con por|por cierto = by the way; por supuesto = of course; por favor = please; por ejemplo = for example.|Por cierto, …; ¡Por supuesto!|These are fixed: never para cierto or para supuesto.|POR|por cierto;por supuesto;por ejemplo;por favor
++ —¿Me ayudas? —¡Por supuesto!|—Will you help me? —Of course!
++ Por cierto, llamó tu mamá.|By the way, your mom called.
++ Me gustan las frutas, por ejemplo, el mango.|I like fruit, for example, mango.
++ Pasa, por favor.|Come in, please.
+## 5
+🗣️|Esa es la persona con la que hablé.|That's the person I spoke with.|CON LA QUE · preposición + relativo
+= preposición + el que / la que|In Spanish the preposition goes before the relative, never at the end of the sentence.|preposición + el que / la que / los que / las que|English: the person I spoke to. Spanish: la persona con la que hablé.|CON|con la que;en la que;de la que;con el que
++ Esta es la casa en la que crecí.|This is the house I grew up in.
++ Es la amiga con la que vivo.|She's the friend I live with.
++ Esa es la película de la que te hablé.|That's the movie I told you about.
++ Es el carro con el que gané la carrera.|It's the car I won the race with.
+🎓|La persona con quien trabajo es muy amable.|The person I work with is very kind.|CON QUIEN · preposición + quien
+= preposición + quien|For people you can use quien after a preposition.|a / con / de / para + quien|con quien = with whom; para quien = for whom.|CON|con quien;a quien;de quien;para quienes;con quién
++ El profesor a quien le escribí nunca respondió.|The professor I wrote to never replied.
++ Es el chico de quien te hablé.|He's the guy I told you about.
++ Son las personas para quienes trabajamos.|They're the people we work for.
++ ¿Con quién fuiste a la fiesta?|Who did you go to the party with?
+🌧️|A pesar de la lluvia, salimos.|Despite the rain, we went out.|A PESAR DE
+= a pesar de = despite|Contrast: something happens even with an obstacle.|a pesar de + sustantivo / infinitivo; a pesar de que + verbo|a pesar de que = even though.|A|a pesar de;a pesar del
++ A pesar de estar cansada, siguió trabajando.|Despite being tired, she kept working.
++ A pesar del tráfico, llegamos a tiempo.|Despite the traffic, we arrived on time.
++ Aprobó a pesar de que no estudió.|He passed even though he didn't study.
++ A pesar de todo, soy feliz.|Despite everything, I'm happy.
+📰|Según las noticias, va a nevar.|According to the news, it's going to snow.|SEGÚN
+= según = according to|The source of information. Unlike other prepositions, it uses yo / tú: según tú.|según + persona / fuente|según yo (informal, Mexico) = in my opinion.|SEGÚN|según
++ Según el doctor, necesito descansar.|According to the doctor, I need to rest.
++ Según el mapa, estamos aquí.|According to the map, we're here.
++ Según tú, ¿quién tiene razón?|According to you, who's right?
++ Todo salió según lo planeado.|Everything went according to plan.
+✈️|El vuelo se canceló debido al mal tiempo.|The flight was canceled due to bad weather.|DEBIDO A · a causa de
+= debido a / a causa de = due to, because of|Formal ways to give the cause. In everyday speech, por.|debido a + sustantivo; a causa de + sustantivo|gracias a = thanks to (a positive cause).|A|debido al;debido a;a causa de;a causa del;gracias a
++ La tienda está cerrada debido a un apagón.|The store is closed due to a power outage.
++ Se retrasó a causa del tráfico.|He was delayed because of the traffic.
++ Gracias a ti, aprobé el examen.|Thanks to you, I passed the exam.
++ Debido a la huelga, no hay metro.|Due to the strike, there's no subway.
+🪟|Antes de salir, cierra la ventana.|Before leaving, close the window.|ANTES DE · después de
+= antes de / después de + infinitivo|After a preposition Spanish uses the infinitive, where English uses -ing.|antes de / después de + infinitivo|antes de que + subjuntivo: antes de que llegue.|DE|antes de;después de;antes de que
++ Lávate las manos antes de comer.|Wash your hands before eating.
++ Después de cenar, vimos una película.|After having dinner, we watched a movie.
++ Llámame después de aterrizar.|Call me after landing.
++ Sal antes de que empiece a llover.|Leave before it starts to rain.
+🔑|Al llegar a casa, me di cuenta de que no tenía llaves.|When I got home, I realized I didn't have my keys.|AL + infinitivo
+= al + infinitivo = when / upon …ing|Two actions at the same moment. Very common in speech and writing.|al + infinitivo, + frase|Al salir = when leaving / when I left.|A|al
++ Al salir del cine, nos encontramos a Luis.|When we left the movie theater, we ran into Luis.
++ Ten cuidado al cruzar la calle.|Be careful when crossing the street.
++ Al verla, sonrió.|When he saw her, he smiled.
++ Apaga la luz al salir.|Turn off the light when you leave.
+📢|Te lo explico para que lo entiendas.|I'm explaining it to you so you understand.|PARA QUE + subjuntivo
+= para que + subjuntivo = so that|Purpose with a different subject. It always takes the subjunctive.|para que + subjuntivo|Same subject → para + infinitivo: Lo leo para aprender.|PARA|para que
++ Habla más alto para que te oigan.|Speak louder so they can hear you.
++ Te dejé la llave para que pudieras entrar.|I left you the key so you could get in.
++ Cierra la puerta para que no entre el frío.|Close the door so the cold doesn't get in.
++ Ahorro para que mis hijos estudien.|I'm saving so my kids can study.
+⏳|La película está por empezar.|The movie is about to start.|ESTAR POR + infinitivo
+= estar por + infinitivo = to be about to|Something that's going to happen very soon. Very common in Latin America; estar a punto de means the same.|estar por / a punto de + infinitivo|quedar por = still to be done: Queda mucho por hacer.|POR|por;a punto de
++ El avión está por aterrizar.|The plane is about to land.
++ Estaba a punto de llamarte.|I was about to call you.
++ Queda mucho por hacer.|There's a lot left to do.
++ Estoy por salir, ¿te llamo después?|I'm about to leave, can I call you later?
+🛡️|Votaron contra la propuesta.|They voted against the proposal.|CONTRA
+= contra = against|Opposition or physical contact.|contra + persona / cosa|en contra de = against (an idea): Estoy en contra de la guerra.|CONTRA|contra;en contra de
++ El carro chocó contra un árbol.|The car crashed into a tree.
++ Estoy en contra de esa idea.|I'm against that idea.
++ México juega contra Brasil.|Mexico is playing against Brazil.
++ Apoya la bici contra la pared.|Lean the bike against the wall.
+🎤|Durante el concierto, nadie habló.|During the concert, nobody talked.|DURANTE
+= durante = during / for|While something lasts, or how long it lasts.|durante + periodo / evento|durante dos horas = for two hours.|DURANTE|durante
++ Dormí durante todo el vuelo.|I slept during the whole flight.
++ Viví en Chile durante cinco años.|I lived in Chile for five years.
++ No uses el celular durante la clase.|Don't use your phone during class.
++ Llovió durante la noche.|It rained during the night.
+📋|Tengo una pregunta respecto a la factura.|I have a question about the bill.|RESPECTO A · en cuanto a
+= respecto a / en cuanto a = regarding|Formal ways to introduce a topic.|respecto a / en cuanto a + tema|In emails: Le escribo respecto a… = I'm writing regarding…|A|respecto a;respecto al;en cuanto a;en cuanto al
++ Le escribo respecto a su pedido.|I'm writing regarding your order.
++ En cuanto al precio, es negociable.|As for the price, it's negotiable.
++ No sé nada respecto a eso.|I don't know anything about that.
++ En cuanto a mí, prefiero esperar.|As for me, I'd rather wait.
+🏅|Hablo en nombre de todo el equipo.|I'm speaking on behalf of the whole team.|EN NOMBRE DE · de parte de
+= en nombre de / de parte de = on behalf of / from|en nombre de: representing someone. de parte de: a message from someone.|en nombre de + persona; de parte de + persona|On the phone: ¿De parte de quién? = Who's calling?|EN|en nombre de;de parte de
++ Saludos de parte de mi mamá.|Greetings from my mom.
++ ¿De parte de quién?|Who's calling?
++ En nombre de la empresa, bienvenidos.|On behalf of the company, welcome.
++ Firmó en nombre de su jefe.|She signed on behalf of her boss.
+⚖️|Gracias por el regalo; es perfecto para mi casa.|Thanks for the gift; it's perfect for my house.|POR vs. PARA
+= por vs. para|POR looks back at the cause, the exchange or the way. PARA looks ahead to the goal, the person, the deadline or the destination.|por = cause, exchange, through, means; para = purpose, recipient, deadline, destination|Trick: para → where it's going (goal); por → where it comes from (reason).|POR|por;para
++ Trabajo por necesidad, no para hacerme rico.|I work out of necessity, not to get rich.
++ Salimos para Lima y pasamos por Cusco.|We left for Lima and went through Cusco.
++ Lo hice por mi familia.|I did it because of my family.
++ Este regalo es para mi familia.|This gift is for my family.
+🤫|Salí sin que nadie me viera.|I left without anyone seeing me.|SIN QUE + subjuntivo
+= sin que + subjuntivo = without someone…|Without, with a different subject. It always takes the subjunctive.|sin que + subjuntivo|Same subject → sin + infinitivo: Salí sin hacer ruido.|SIN|sin que;sin
++ Lo hizo sin que yo se lo pidiera.|She did it without me asking.
++ Entró sin que lo oyéramos.|He came in without us hearing him.
++ Salí sin hacer ruido.|I left without making noise.
++ No te vayas sin que hablemos.|Don't leave without us talking.

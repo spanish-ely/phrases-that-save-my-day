@@ -1,0 +1,536 @@
+@ food|The food is {}.
+delicious|La comida está deliciosa.
+cold|La comida está fría.
+spicy|La comida está picante.
+salty|La comida está salada.
+sweet|La comida está dulce.
+hot|La comida está caliente.
+bland|La comida está sosa.
+fresh|La comida está fresca.
+ready|La comida está lista.
+amazing|La comida está increíble.
+tasty|La comida está sabrosa.
+@ iam|I am {}.
+tired|Estoy cansado.
+sick|Estoy enfermo.
+happy|Estoy feliz.
+sad|Estoy triste.
+bored|Estoy aburrido.
+busy|Estoy ocupado.
+nervous|Estoy nervioso.
+worried|Estoy preocupado.
+ready|Estoy listo.
+excited|Estoy emocionado.
+angry|Estoy enojado.
+confused|Estoy confundido.
+@ im|I'm {}.
+lost|Estoy perdido.
+hurt|Estoy herido.
+scared|Tengo miedo.
+cold|Tengo frío.
+hungry|Tengo hambre.
+thirsty|Tengo sed.
+sleepy|Tengo sueño.
+late|Llego tarde.
+fine|Estoy bien.
+full|Estoy lleno.
+sorry|Lo siento.
+busy|Estoy ocupado.
+@ itis|It's {}.
+sunny|Hace sol.
+cold|Hace frío.
+hot|Hace calor.
+cloudy|Está nublado.
+windy|Hace viento.
+foggy|Hay niebla.
+rainy|Está lluvioso.
+cool|Hace fresco.
+humid|Hay mucha humedad.
+freezing|Hace un frío helador.
+stormy|Hay tormenta.
+chilly|Hace fresquito.
+@ getting|It's getting {}.
+cold|Se está poniendo frío.
+dark|Está oscureciendo.
+late|Se está haciendo tarde.
+hot|Empieza a hacer calor.
+windy|Se está levantando viento.
+cloudy|Se está nublando.
+better|Está mejorando.
+worse|Está empeorando.
+light|Está amaneciendo.
+crowded|Se está llenando de gente.
+expensive|Se está poniendo caro.
+boring|Se está poniendo aburrido.
+@ getquick|I get {} quickly.
+tired|Me canso rápido.
+bored|Me aburro rápido.
+hungry|Me entra hambre rápido.
+angry|Me enojo rápido.
+nervous|Me pongo nervioso rápido.
+cold|Me da frío rápido.
+sleepy|Me entra sueño rápido.
+dizzy|Me mareo rápido.
+stressed|Me estreso rápido.
+sick|Me enfermo rápido.
+sunburned|Me quemo con el sol rápido.
+@ bossgetting|My boss is getting {}.
+angry|Mi jefe se está enojando.
+nervous|Mi jefe se está poniendo nervioso.
+impatient|Mi jefe se está impacientando.
+tired|Mi jefe se está cansando.
+worried|Mi jefe se está preocupando.
+bored|Mi jefe se está aburriendo.
+upset|Mi jefe se está molestando.
+stressed|Mi jefe se está estresando.
+old|Mi jefe se está haciendo mayor.
+rich|Mi jefe se está haciendo rico.
+better|Mi jefe está mejorando.
+@ wegetgoing|We're going to get {}.
+lost|Nos vamos a perder.
+wet|Nos vamos a mojar.
+tired|Nos vamos a cansar.
+bored|Nos vamos a aburrir.
+hungry|Nos va a entrar hambre.
+cold|Nos va a dar frío.
+sick|Nos vamos a enfermar.
+dirty|Nos vamos a ensuciar.
+married|Nos vamos a casar.
+rich|Nos vamos a hacer ricos.
+sunburned|Nos vamos a quemar con el sol.
+@ iget|I'm going to get {}.
+wet|Me voy a mojar.
+lost|Me voy a perder.
+tired|Me voy a cansar.
+dirty|Me voy a ensuciar.
+sick|Me voy a enfermar.
+bored|Me voy a aburrir.
+cold|Me va a dar frío.
+hungry|Me va a entrar hambre.
+married|Me voy a casar.
+fat|Voy a engordar.
+sunburned|Me voy a quemar con el sol.
+@ things|Things are getting {}.
+better|Las cosas están mejorando.
+worse|Las cosas están empeorando.
+difficult|Las cosas se están poniendo difíciles.
+easier|Las cosas se están poniendo más fáciles.
+complicated|Las cosas se están complicando.
+interesting|Las cosas se están poniendo interesantes.
+serious|Las cosas se están poniendo serias.
+expensive|Las cosas se están poniendo caras.
+exciting|Las cosas se están poniendo emocionantes.
+strange|Las cosas se están poniendo raras.
+ugly|Las cosas se están poniendo feas.
+@ room|The room is very {}.
+cold|La habitación está muy fría.
+hot|La habitación está muy caliente.
+clean|La habitación está muy limpia.
+dirty|La habitación está muy sucia.
+small|La habitación es muy pequeña.
+big|La habitación es muy grande.
+quiet|La habitación es muy tranquila.
+noisy|La habitación es muy ruidosa.
+comfortable|La habitación es muy cómoda.
+dark|La habitación es muy oscura.
+bright|La habitación es muy luminosa.
+@ water|The water is {}.
+cold|El agua está fría.
+warm|El agua está templada.
+hot|El agua está caliente.
+clear|El agua está cristalina.
+dirty|El agua está sucia.
+deep|El agua es profunda.
+calm|El agua está tranquila.
+rough|El mar está agitado.
+salty|El agua está salada.
+clean|El agua está limpia.
+freezing|El agua está helada.
+@ cheese|The cheese is very {}.
+expensive|El queso es muy caro.
+cheap|El queso es muy barato.
+good|El queso está muy bueno.
+strong|El queso es muy fuerte.
+soft|El queso es muy blando.
+salty|El queso está muy salado.
+fresh|El queso es muy fresco.
+hard|El queso es muy duro.
+creamy|El queso es muy cremoso.
+tasty|El queso está muy sabroso.
+mild|El queso es muy suave.
+@ street|This street is very {}.
+pretty|Esta calle es muy bonita.
+busy|Esta calle está muy transitada.
+quiet|Esta calle es muy tranquila.
+dangerous|Esta calle es muy peligrosa.
+long|Esta calle es muy larga.
+narrow|Esta calle es muy estrecha.
+wide|Esta calle es muy ancha.
+old|Esta calle es muy antigua.
+dark|Esta calle es muy oscura.
+noisy|Esta calle es muy ruidosa.
+clean|Esta calle está muy limpia.
+@ teacher|The teacher is {}.
+nice|La maestra es simpática.
+strict|La maestra es exigente.
+funny|La maestra es divertida.
+patient|La maestra es paciente.
+kind|La maestra es amable.
+young|La maestra es joven.
+smart|La maestra es inteligente.
+serious|La maestra es seria.
+new|La maestra es nueva.
+busy|La maestra está ocupada.
+sick|La maestra está enferma.
+@ professor|The professor is very {}.
+strict|El profesor es muy exigente.
+funny|El profesor es muy divertido.
+patient|El profesor es muy paciente.
+kind|El profesor es muy amable.
+smart|El profesor es muy inteligente.
+serious|El profesor es muy serio.
+boring|El profesor es muy aburrido.
+famous|El profesor es muy famoso.
+young|El profesor es muy joven.
+organized|El profesor es muy organizado.
+busy|El profesor está muy ocupado.
+@ boss|My boss is very {}.
+kind|Mi jefa es muy amable.
+strict|Mi jefa es muy exigente.
+smart|Mi jefa es muy inteligente.
+fair|Mi jefa es muy justa.
+patient|Mi jefa es muy paciente.
+funny|Mi jefa es muy divertida.
+serious|Mi jefa es muy seria.
+generous|Mi jefa es muy generosa.
+organized|Mi jefa es muy organizada.
+calm|Mi jefa es muy tranquila.
+busy|Mi jefa está muy ocupada.
+@ coworkers|My coworkers are very {}.
+friendly|Mis compañeros son muy simpáticos.
+helpful|Mis compañeros son muy serviciales.
+funny|Mis compañeros son muy divertidos.
+young|Mis compañeros son muy jóvenes.
+professional|Mis compañeros son muy profesionales.
+quiet|Mis compañeros son muy callados.
+lazy|Mis compañeros son muy vagos.
+hardworking|Mis compañeros son muy trabajadores.
+smart|Mis compañeros son muy inteligentes.
+busy|Mis compañeros están muy ocupados.
+tired|Mis compañeros están muy cansados.
+@ park|The park is {}.
+big|El parque es grande.
+small|El parque es pequeño.
+beautiful|El parque es precioso.
+clean|El parque está limpio.
+crowded|El parque está lleno de gente.
+empty|El parque está vacío.
+quiet|El parque está tranquilo.
+green|El parque está muy verde.
+open|El parque está abierto.
+closed|El parque está cerrado.
+safe|El parque es seguro.
+@ beach|This beach is {}.
+beautiful|Esta playa es preciosa.
+crowded|Esta playa está llena de gente.
+empty|Esta playa está vacía.
+clean|Esta playa está limpia.
+dirty|Esta playa está sucia.
+quiet|Esta playa es tranquila.
+famous|Esta playa es famosa.
+dangerous|Esta playa es peligrosa.
+rocky|Esta playa es rocosa.
+private|Esta playa es privada.
+huge|Esta playa es enorme.
+@ backpack|My backpack is {}.
+blue|Mi mochila es azul.
+red|Mi mochila es roja.
+green|Mi mochila es verde.
+black|Mi mochila es negra.
+white|Mi mochila es blanca.
+yellow|Mi mochila es amarilla.
+pink|Mi mochila es rosa.
+gray|Mi mochila es gris.
+purple|Mi mochila es morada.
+new|Mi mochila es nueva.
+heavy|Mi mochila pesa mucho.
+@ bedroom|My bedroom is {}.
+small|Mi habitación es pequeña.
+big|Mi habitación es grande.
+messy|Mi habitación está desordenada.
+tidy|Mi habitación está ordenada.
+clean|Mi habitación está limpia.
+dark|Mi habitación es oscura.
+bright|Mi habitación es luminosa.
+cozy|Mi habitación es acogedora.
+cold|Mi habitación está fría.
+quiet|Mi habitación es tranquila.
+comfortable|Mi habitación es cómoda.
+@ trip|The trip is {}.
+short|El viaje es corto.
+long|El viaje es largo.
+expensive|El viaje es caro.
+cheap|El viaje es barato.
+fun|El viaje es divertido.
+boring|El viaje es aburrido.
+tiring|El viaje es agotador.
+comfortable|El viaje es cómodo.
+dangerous|El viaje es peligroso.
+relaxing|El viaje es relajante.
+easy|El viaje es fácil.
+@ price|The price is {}.
+reasonable|El precio es razonable.
+high|El precio es alto.
+low|El precio es bajo.
+fair|El precio es justo.
+fixed|El precio es fijo.
+negotiable|El precio es negociable.
+final|El precio es definitivo.
+competitive|El precio es competitivo.
+correct|El precio es correcto.
+excellent|El precio es excelente.
+affordable|El precio es asequible.
+@ music|The music is very {}.
+loud|La música está muy alta.
+quiet|La música está muy baja.
+good|La música es muy buena.
+relaxing|La música es muy relajante.
+sad|La música es muy triste.
+romantic|La música es muy romántica.
+old|La música es muy antigua.
+modern|La música es muy moderna.
+boring|La música es muy aburrida.
+fast|La música es muy rápida.
+slow|La música es muy lenta.
+@ sunset|The sunset is {}.
+amazing|El atardecer es increíble.
+beautiful|El atardecer es precioso.
+romantic|El atardecer es romántico.
+perfect|El atardecer es perfecto.
+spectacular|El atardecer es espectacular.
+peaceful|El atardecer es tranquilo.
+red|El atardecer es rojo.
+magical|El atardecer es mágico.
+colorful|El atardecer es colorido.
+stunning|El atardecer es impresionante.
+unforgettable|El atardecer es inolvidable.
+@ dessert|The dessert is very {}.
+good|El postre está muy bueno.
+sweet|El postre está muy dulce.
+cold|El postre está muy frío.
+light|El postre es muy ligero.
+heavy|El postre es muy pesado.
+small|El postre es muy pequeño.
+big|El postre es muy grande.
+creamy|El postre está muy cremoso.
+expensive|El postre es muy caro.
+famous|El postre es muy famoso.
+tasty|El postre está muy sabroso.
+@ seat|This seat is {}.
+free|Este asiento está libre.
+taken|Este asiento está ocupado.
+comfortable|Este asiento es cómodo.
+broken|Este asiento está roto.
+wet|Este asiento está mojado.
+dirty|Este asiento está sucio.
+reserved|Este asiento está reservado.
+uncomfortable|Este asiento es incómodo.
+clean|Este asiento está limpio.
+small|Este asiento es pequeño.
+available|Este asiento está disponible.
+@ dinner|Dinner is {}.
+ready|La cena está lista.
+cold|La cena está fría.
+delicious|La cena está riquísima.
+served|La cena está servida.
+hot|La cena está caliente.
+healthy|La cena es sana.
+light|La cena es ligera.
+expensive|La cena es cara.
+included|La cena está incluida.
+free|La cena es gratis.
+late|La cena es tarde.
+@ thisis|This is {}!
+delicious|¡Esto está delicioso!
+amazing|¡Esto es increíble!
+perfect|¡Esto es perfecto!
+terrible|¡Esto es horrible!
+awesome|¡Esto es genial!
+beautiful|¡Qué bonito es esto!
+weird|¡Qué raro es esto!
+fun|¡Qué divertido es esto!
+boring|¡Qué aburrido es esto!
+expensive|¡Qué caro es esto!
+easy|¡Qué fácil es esto!
+@ weather|The weather is {}.
+perfect|Hace un tiempo ideal.
+nice|Hace buen tiempo.
+bad|Hace mal tiempo.
+terrible|Hace un tiempo horrible.
+hot|Hace calor.
+cold|Hace frío.
+strange|El tiempo está raro.
+warm|Hace un tiempo cálido.
+changeable|El tiempo está variable.
+mild|El tiempo es templado.
+lovely|Hace un día precioso.
+@ itwas|It was {}!
+awesome|¡Fue alucinante!
+amazing|¡Fue increíble!
+terrible|¡Fue horrible!
+fun|¡Fue divertido!
+boring|¡Fue aburrido!
+perfect|¡Fue perfecto!
+scary|¡Dio mucho miedo!
+crazy|¡Fue una locura!
+easy|¡Fue fácil!
+exhausting|¡Fue agotador!
+unforgettable|¡Fue inolvidable!
+@ wegot|We got {}.
+lucky|Tuvimos suerte.
+lost|Nos perdimos.
+wet|Nos mojamos.
+tired|Nos cansamos.
+bored|Nos aburrimos.
+married|Nos casamos.
+sick|Nos enfermamos.
+hungry|Nos entró hambre.
+angry|Nos enojamos.
+scared|Nos asustamos.
+sunburned|Nos quemamos con el sol.
+@ ifeel|I feel {}.
+dizzy|Estoy mareado.
+sick|Me siento mal.
+better|Me siento mejor.
+tired|Me siento cansado.
+great|Me siento genial.
+sleepy|Tengo sueño.
+lonely|Me siento solo.
+nervous|Me siento nervioso.
+happy|Me siento feliz.
+weak|Me siento débil.
+guilty|Me siento culpable.
+@ iamvery|I am very {}.
+responsible|Soy muy responsable.
+organized|Soy muy organizado.
+punctual|Soy muy puntual.
+creative|Soy muy creativo.
+patient|Soy muy paciente.
+friendly|Soy muy amable.
+hardworking|Soy muy trabajador.
+honest|Soy muy honesto.
+flexible|Soy muy flexible.
+ambitious|Soy muy ambicioso.
+curious|Soy muy curioso.
+@ iamq|I am {}.
+punctual|Soy puntual.
+responsible|Soy responsable.
+organized|Soy organizado.
+creative|Soy creativo.
+patient|Soy paciente.
+honest|Soy honesto.
+reliable|Soy confiable.
+flexible|Soy flexible.
+ambitious|Soy ambicioso.
+calm|Soy tranquilo.
+positive|Soy positivo.
+@ youlook|You look {}.
+tired|Pareces cansado.
+happy|Te ves feliz.
+great|Te ves genial.
+sad|Pareces triste.
+worried|Pareces preocupado.
+sick|Tienes mala cara.
+different|Te ves diferente.
+young|Te ves joven.
+nervous|Pareces nervioso.
+beautiful|Te ves preciosa.
+busy|Pareces ocupado.
+@ turned|The weather turned {}.
+cold|El tiempo se puso frío.
+warm|El tiempo se puso templado.
+hot|El tiempo se puso caluroso.
+nasty|El tiempo se puso feo.
+rainy|El tiempo se puso lluvioso.
+windy|Se levantó viento.
+stormy|Se puso a hacer tormenta.
+cloudy|Se nubló.
+sunny|Salió el sol.
+chilly|Refrescó.
+foggy|Se puso a hacer niebla.
+@ makesme|It makes me {}.
+happy|Me hace feliz.
+sad|Me pone triste.
+angry|Me enoja.
+nervous|Me pone nervioso.
+sleepy|Me da sueño.
+hungry|Me da hambre.
+tired|Me cansa.
+sick|Me pone enfermo.
+calm|Me tranquiliza.
+proud|Me enorgullece.
+crazy|Me vuelve loco.
+@ thingsturned|Things turned {}.
+ugly|Las cosas se pusieron feas.
+bad|Las cosas se pusieron mal.
+serious|Las cosas se pusieron serias.
+violent|Las cosas se pusieron violentas.
+nasty|Las cosas se pusieron desagradables.
+interesting|Las cosas se pusieron interesantes.
+strange|Las cosas se pusieron raras.
+quiet|Las cosas se calmaron.
+sour|Las cosas se agriaron.
+complicated|Las cosas se complicaron.
+dangerous|Las cosas se pusieron peligrosas.
+= The food is delicious.|food
+= I am tired.|iam
+= I am sick.|iam
+= I'm lost.|im
+= I'm hurt.|im
+= I'm scared.|im
+= It's sunny.|itis
+= It's cold.|itis
+= It's hot.|itis
+= It's cloudy.|itis
+= It's windy.|itis
+= It's foggy.|itis
+= It's getting cold.|getting
+= It's getting dark.|getting
+= It's getting windy.|getting
+= I get tired quickly.|getquick
+= My boss is getting angry.|bossgetting
+= We're going to get lost.|wegetgoing
+= I'm going to get wet.|iget
+= Things are getting better.|things
+= The room is very cold.|room
+= The water is cold.|water
+= The cheese is very expensive.|cheese
+= This street is very pretty.|street
+= The teacher is nice.|teacher
+= The professor is very strict.|professor
+= My boss is very kind.|boss
+= My coworkers are very friendly.|coworkers
+= The park is big.|park
+= This beach is beautiful.|beach
+= My backpack is blue.|backpack
+= My backpack is red.|backpack
+= My bedroom is small.|bedroom
+= The trip is short.|trip
+= The price is reasonable.|price
+= The music is very loud.|music
+= The sunset is amazing.|sunset
+= The dessert is very good.|dessert
+= This seat is free.|seat
+= Dinner is ready.|dinner
+= This is delicious!|thisis
+= The weather is perfect.|weather
+= It was awesome!|itwas
+= We got lucky.|wegot
+= I feel dizzy.|ifeel
+= I am very responsible.|iamvery
+= I am punctual.|iamq
+= You look happy.|youlook
+= You look tired.|youlook
+= The weather turned cold.|turned
+= It makes me happy.|makesme
+= Things turned ugly.|thingsturned

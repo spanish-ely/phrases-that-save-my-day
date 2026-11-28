@@ -1,0 +1,1147 @@
+# restaurant|Restaurant|El restaurante|🍽️|--c1||👨‍🍳,🍝,🍷
+## 1
+🍽️|Una mesa para dos, por favor.|A table for two, please.|Request
+📋|¿Dónde está el menú?|Where is the menu?|To be
+💧|Quiero agua, por favor.|I want water, please.|Present simple
+😋|La comida está deliciosa.|The food is delicious.|To be
+👋|Buenas noches, tenemos hambre.|Good evening, we are hungry.|To be
+🥗|Quiero una ensalada.|I want a salad.|Present simple
+🍞|¿Hay pan?|Is there any bread?|There is
+☕|Un café con leche, por favor.|A coffee with milk, please.|Request
+🧂|¿Dónde está la sal?|Where is the salt?|To be
+🍰|El postre es muy bueno.|The dessert is very good.|To be
+🚻|¿Dónde está el baño?|Where is the restroom?|To be
+🥩|No como carne.|I don't eat meat.|Present simple
+🍴|Necesito un tenedor.|I need a fork.|Present simple
+🙏|Gracias, todo está perfecto.|Thank you, everything is perfect.|To be
+🧾|La cuenta, por favor.|The check, please.|Request
+## 2
+🍝|Me gustaría pedir la pasta.|I would like to order the pasta.|Would like
+🌶️|¿Puede traerme más salsa?|Can you bring me more sauce?|Can
+💳|Vamos a pagar con tarjeta.|We are going to pay by card.|Going to
+⏳|Estamos esperando la comida.|We are waiting for our food.|Present continuous
+🪟|¿Podemos sentarnos junto a la ventana?|Can we sit by the window?|Can
+🍷|Me gustaría ver la carta de vinos.|I would like to see the wine list.|Would like
+🤔|Todavía estamos mirando el menú.|We are still looking at the menu.|Present continuous
+🍕|Voy a pedir la pizza de la casa.|I'm going to order the house pizza.|Going to
+🥤|¿Me puede traer otro refresco?|Can I have another soda?|Can
+👶|¿Tienen una silla para bebés?|Do you have a high chair?|Present simple question
+🥡|¿Puedo llevarme esto a casa?|Can I take this home?|Can
+🎂|Estamos celebrando un cumpleaños.|We are celebrating a birthday.|Present continuous
+🥗|Me gustaría la ensalada sin cebolla.|I would like the salad without onions.|Would like
+💵|¿Puedo pagar en efectivo?|Can I pay in cash?|Can
+🍮|Vamos a compartir un postre.|We're going to share a dessert.|Going to
+## 3
+📅|Hice una reserva a nombre de Ana.|I made a reservation under the name Ana.|Past simple
+🌮|Nunca he probado la comida peruana.|I have never tried Peruvian food.|Present perfect
+🥜|Si este plato tiene nueces, no puedo comerlo.|If this dish has nuts, I can't eat it.|Conditional
+💬|¿Podría recomendarnos algo que no sea muy picante?|Could you recommend something that isn't too spicy?|Could you
+❄️|La sopa llegó fría.|The soup arrived cold.|Past simple
+⌛|Llevamos media hora esperando.|We have been waiting for half an hour.|Present perfect continuous
+❌|Creo que hay un error en la cuenta.|I think there is a mistake on the check.|Opinion + there is
+🍖|Pedí la carne bien hecha, no poco hecha.|I ordered the steak well done, not rare.|Past simple
+⭐|Ya hemos comido aquí antes.|We have eaten here before.|Present perfect
+🧑‍🍳|¿Podría decirle al chef que la comida estaba excelente?|Could you tell the chef the food was excellent?|Could you
+🍤|Si no tienen camarones, tomaré el pescado.|If you don't have shrimp, I'll have the fish.|Conditional
+🍽️|Deberíamos pedir algo para compartir.|We should order something to share.|Should
+💸|¿Está incluida la propina en la cuenta?|Is the tip included in the check?|Passive
+🕘|Tenemos que irnos antes de las diez.|We have to leave before ten.|Have to
+😊|Fue la mejor cena que he tenido en meses.|It was the best dinner I've had in months.|Superlative + present perfect
+
+# station|Train station|La estación|🚉|--c2||🎫,🚆,🕒
+## 1
+🎫|Un boleto a Madrid, por favor.|A ticket to Madrid, please.|Request
+🚆|¿Dónde está el andén 3?|Where is platform 3?|To be
+🕙|El tren sale a las diez.|The train leaves at ten.|Present simple
+💺|Este asiento está libre.|This seat is free.|To be
+💰|¿Cuánto cuesta el boleto?|How much is the ticket?|To be
+🗺️|¿Dónde está la taquilla?|Where is the ticket office?|To be
+⏰|¿A qué hora llega el tren?|What time does the train arrive?|Present simple question
+🚉|Este tren va a Sevilla.|This train goes to Seville.|Present simple
+🎒|Mi mochila es azul.|My backpack is blue.|To be
+🚻|¿Hay baños en la estación?|Are there restrooms in the station?|There are
+☕|La cafetería está a la derecha.|The café is on the right.|To be
+🔢|Mi asiento es el número 12.|My seat is number 12.|To be
+📍|¿Es esta la parada correcta?|Is this the right stop?|To be
+🧭|La salida está allí.|The exit is over there.|To be
+😊|El viaje es corto.|The trip is short.|To be
+## 2
+🔁|Me gustaría un boleto de ida y vuelta.|I would like a round-trip ticket.|Would like
+❓|¿Puedo cambiar mi boleto?|Can I change my ticket?|Can
+🏃|Voy a perder el tren.|I'm going to miss the train.|Going to
+📢|El tren está llegando ahora.|The train is arriving now.|Present continuous
+🧳|¿Puede ayudarme con mi maleta?|Can you help me with my suitcase?|Can
+🪟|Me gustaría un asiento junto a la ventana.|I would like a window seat.|Would like
+⏳|Estamos esperando el tren de las cinco.|We are waiting for the five o'clock train.|Present continuous
+🛌|Voy a dormir durante el viaje.|I'm going to sleep during the trip.|Going to
+🎟️|¿Puedo comprar el boleto en el tren?|Can I buy the ticket on the train?|Can
+👵|¿Le gustaría sentarse aquí?|Would you like to sit here?|Would like
+📱|Estoy mirando el horario en mi teléfono.|I'm checking the schedule on my phone.|Present continuous
+🔌|¿Puedo cargar mi teléfono aquí?|Can I charge my phone here?|Can
+🚕|Vamos a tomar un taxi desde la estación.|We're going to take a taxi from the station.|Going to
+🌄|Me gustaría ir a la costa mañana.|I would like to go to the coast tomorrow.|Would like
+🚶|La gente está bajando del tren.|People are getting off the train.|Present continuous
+## 3
+⌛|El tren ya ha salido.|The train has already left.|Present perfect
+🧳|Dejé mi maleta en el tren.|I left my suitcase on the train.|Past simple
+🔄|Si pierdo este tren, tomaré el siguiente.|If I miss this train, I'll take the next one.|Conditional
+🗺️|¿Podría decirme dónde tengo que hacer transbordo?|Could you tell me where I have to change trains?|Could you
+⚠️|El tren ha sido cancelado.|The train has been canceled.|Passive
+🕰️|El tren llegó con veinte minutos de retraso.|The train arrived twenty minutes late.|Past simple
+💶|¿Me devolverán el dinero si el tren se retrasa?|Will I get a refund if the train is delayed?|Conditional
+🎫|Compré el boleto equivocado.|I bought the wrong ticket.|Past simple
+🧍|He estado de pie todo el viaje.|I have been standing the whole trip.|Present perfect continuous
+📢|No escuché el anuncio.|I didn't hear the announcement.|Past simple
+🔍|¿Sabe si este tren para en Toledo?|Do you know if this train stops in Toledo?|Indirect question
+⏰|Deberíamos llegar quince minutos antes.|We should arrive fifteen minutes early.|Should
+🪪|Tiene que validar su boleto antes de subir.|You have to validate your ticket before boarding.|Have to
+😴|Me quedé dormido y me pasé de estación.|I fell asleep and missed my stop.|Past simple
+🧾|Si hubiera sabido el horario, habría venido antes.|If I had known the schedule, I would have come earlier.|Third conditional
+
+# home|Home|La casa|🏠|--c3||🛋️,🏠,🐈
+## 1
+🏡|Esta es mi casa.|This is my house.|To be
+🍳|Yo cocino la cena.|I cook dinner.|Present simple
+🔑|¿Dónde están las llaves?|Where are the keys?|To be
+😴|Estoy cansado.|I am tired.|To be
+🛏️|Mi habitación es pequeña.|My bedroom is small.|To be
+🐈|Tenemos un gato.|We have a cat.|Present simple
+🚿|El baño está arriba.|The bathroom is upstairs.|To be
+📺|La televisión está en la sala.|The TV is in the living room.|To be
+☕|Bebo café cada mañana.|I drink coffee every morning.|Present simple
+🧑‍🤝‍🧑|Vivo con mi familia.|I live with my family.|Present simple
+🪟|Abre la ventana, por favor.|Open the window, please.|Imperative
+🍽️|La cena está lista.|Dinner is ready.|To be
+🌙|Buenas noches, mamá.|Good night, Mom.|Greeting
+🧦|¿Dónde están mis calcetines?|Where are my socks?|To be
+🏠|Hay tres dormitorios.|There are three bedrooms.|There are
+## 2
+🧺|Estoy lavando la ropa.|I'm doing the laundry.|Present continuous
+🧹|¿Puedes ayudarme a limpiar?|Can you help me clean?|Can
+🎬|Vamos a ver una película esta noche.|We're going to watch a movie tonight.|Going to
+🍪|¿Te gustaría algo de comer?|Would you like something to eat?|Would like
+🍲|Papá está cocinando la cena.|Dad is cooking dinner.|Present continuous
+🔊|¿Puedes bajar el volumen?|Can you turn down the volume?|Can
+🛒|Voy a ir al supermercado.|I'm going to go to the supermarket.|Going to
+🛁|Me gustaría darme un baño.|I would like to take a bath.|Would like
+👶|El bebé está durmiendo.|The baby is sleeping.|Present continuous
+🐕|¿Puedes sacar al perro?|Can you walk the dog?|Can
+🎨|Vamos a pintar la cocina.|We're going to paint the kitchen.|Going to
+☎️|Estoy hablando por teléfono.|I'm talking on the phone.|Present continuous
+🍰|¿Te gustaría un trozo de pastel?|Would you like a piece of cake?|Would like
+🔌|¿Puedo usar tu cargador?|Can I use your charger?|Can
+🌱|Mi hermana está regando las plantas.|My sister is watering the plants.|Present continuous
+## 3
+🍽️|Ya he lavado los platos.|I have already washed the dishes.|Present perfect
+💡|Olvidé apagar la luz.|I forgot to turn off the light.|Past simple
+🥶|Si hace frío, cierra la ventana.|If it's cold, close the window.|Conditional
+🗑️|Tienes que sacar la basura antes de las ocho.|You have to take out the trash before eight.|Have to
+🔧|La llave de la cocina está rota desde ayer.|The kitchen faucet has been broken since yesterday.|Present perfect
+🏚️|Vivimos en esta casa desde hace diez años.|We have lived in this house for ten years.|Present perfect
+🍳|Estaba cocinando cuando sonó el timbre.|I was cooking when the doorbell rang.|Past continuous
+🧸|Deberías ordenar tu habitación.|You should tidy up your room.|Should
+🔑|Si pierdes la llave, llama a la vecina.|If you lose the key, call the neighbor.|Conditional
+📦|¿Has visto la caja que llegó esta mañana?|Have you seen the box that arrived this morning?|Present perfect
+🛋️|Compramos un sofá nuevo la semana pasada.|We bought a new sofa last week.|Past simple
+🧽|¿Podrías ayudarme a mover la mesa?|Could you help me move the table?|Could you
+🌧️|Se metió agua por el techo anoche.|Water came in through the roof last night.|Past simple
+🚪|No tienes que quitarte los zapatos.|You don't have to take off your shoes.|Have to
+🏡|Si tuviera más espacio, tendría un perro.|If I had more space, I would have a dog.|Second conditional
+
+# supermarket|Supermarket|El supermercado|🛒|--c4||🍎,🛒,🥖
+## 1
+🍎|Necesito manzanas.|I need apples.|Present simple
+💰|¿Cuánto cuesta esto?|How much is this?|To be
+🥛|La leche está en el pasillo 5.|The milk is in aisle 5.|To be
+🛍️|Una bolsa, por favor.|A bag, please.|Request
+🥚|¿Dónde están los huevos?|Where are the eggs?|To be
+🍌|Los plátanos son baratos hoy.|The bananas are cheap today.|To be
+🛒|Este carrito está roto.|This cart is broken.|To be
+🍞|Quiero pan integral.|I want whole wheat bread.|Present simple
+🧀|El queso es muy caro.|The cheese is very expensive.|To be
+🕗|El supermercado abre a las ocho.|The supermarket opens at eight.|Present simple
+🧃|¿Hay jugo de naranja?|Is there any orange juice?|There is
+🥕|Me gustan las zanahorias.|I like carrots.|Present simple
+🧊|Los helados están allí.|The ice cream is over there.|To be
+🧾|Aquí está su recibo.|Here is your receipt.|To be
+🙏|No, gracias, eso es todo.|No, thanks, that's all.|To be
+## 2
+🔎|Estoy buscando el arroz.|I'm looking for the rice.|Present continuous
+💵|¿Puedo pagar en efectivo?|Can I pay in cash?|Can
+🎂|Voy a hacer un pastel.|I'm going to make a cake.|Going to
+🧀|Me gustaría medio kilo de queso.|I would like half a kilo of cheese.|Would like
+🥩|¿Puede cortar la carne en trozos?|Can you cut the meat into pieces?|Can
+🍗|Me gustaría un pollo entero.|I would like a whole chicken.|Would like
+📝|Estoy haciendo la lista de compras.|I'm making a shopping list.|Present continuous
+🍝|Vamos a cocinar espaguetis esta noche.|We're going to cook spaghetti tonight.|Going to
+🛍️|¿Puedo tener una bolsa más?|Can I have one more bag?|Can
+🥖|El panadero está horneando pan fresco.|The baker is baking fresh bread.|Present continuous
+🏷️|¿Está este producto en oferta?|Is this item on sale?|To be + on sale
+🍷|Voy a comprar vino para la cena.|I'm going to buy wine for dinner.|Going to
+🥬|Me gustaría lechuga orgánica.|I would like organic lettuce.|Would like
+🔢|La fila está avanzando muy despacio.|The line is moving very slowly.|Present continuous
+🧑‍💼|¿Puede llamar al encargado?|Can you call the manager?|Can
+## 3
+🏷️|¿Ha bajado el precio de los huevos?|Has the price of eggs gone down?|Present perfect
+🧾|Me cobraron este producto dos veces.|They charged me twice for this item.|Past simple
+🥑|Si los aguacates están maduros, compraré tres.|If the avocados are ripe, I'll buy three.|Conditional
+🥫|No queda la pasta que suelo comprar.|The pasta I usually buy is sold out.|Present simple + usually
+📅|Esta leche ya ha caducado.|This milk has already expired.|Present perfect
+🔄|Me gustaría devolver esto; lo compré ayer.|I would like to return this; I bought it yesterday.|Past simple
+🍓|Las fresas que compré estaban malas.|The strawberries I bought were bad.|Past simple
+💳|Mi tarjeta no funcionó en la caja.|My card didn't work at the checkout.|Past simple
+🔍|¿Podría decirme dónde puedo encontrar harina sin gluten?|Could you tell me where I can find gluten-free flour?|Could you
+🛒|Si compras dos, el tercero es gratis.|If you buy two, the third one is free.|Conditional
+🧑‍🍳|Deberíamos comprar ingredientes para toda la semana.|We should buy ingredients for the whole week.|Should
+🥗|He dejado de comprar comida procesada.|I have stopped buying processed food.|Present perfect
+🚚|¿Hacen entregas a domicilio?|Do you deliver to homes?|Present simple question
+🧊|Tienes que guardar el pescado en el congelador.|You have to keep the fish in the freezer.|Have to
+💸|Si hubiera traído una lista, habría gastado menos.|If I had brought a list, I would have spent less.|Third conditional
+
+# airport|Airport|El aeropuerto|✈️|--c5||🧳,✈️,🌍
+## 1
+🛂|Aquí está mi pasaporte.|Here is my passport.|To be
+🚪|¿Dónde está la puerta 12?|Where is gate 12?|To be
+🧳|Tengo una maleta.|I have one suitcase.|Present simple
+🌎|Soy de México.|I am from Mexico.|To be
+🛫|Mi vuelo sale a las tres.|My flight leaves at three.|Present simple
+🏖️|Estoy de vacaciones.|I am on vacation.|To be
+🎫|Esta es mi tarjeta de embarque.|This is my boarding pass.|To be
+🚕|¿Dónde están los taxis?|Where are the taxis?|To be
+💱|¿Dónde está la casa de cambio?|Where is the currency exchange?|To be
+🧭|La terminal 2 está lejos.|Terminal 2 is far away.|To be
+🛄|¿Dónde recojo mi equipaje?|Where do I pick up my luggage?|Present simple question
+🏨|Mi hotel está en el centro.|My hotel is downtown.|To be
+👨‍👩‍👧|Viajo con mi familia.|I travel with my family.|Present simple
+🧥|No tengo nada que declarar.|I have nothing to declare.|Present simple
+📶|¿Hay wifi gratis?|Is there free wifi?|There is
+## 2
+🪟|Me gustaría un asiento junto a la ventana.|I would like a window seat.|Would like
+🛫|Estamos embarcando ahora.|We are boarding now.|Present continuous
+🎒|¿Puedo llevar esta mochila en el avión?|Can I take this backpack on the plane?|Can
+🏨|Voy a quedarme dos semanas.|I'm going to stay for two weeks.|Going to
+🧳|Me gustaría facturar esta maleta.|I would like to check this suitcase.|Would like
+⏳|Estoy esperando a mi hermano.|I'm waiting for my brother.|Present continuous
+🧑‍✈️|¿Puede decirme dónde está la puerta B?|Can you tell me where gate B is?|Can
+🚗|Voy a alquilar un carro.|I'm going to rent a car.|Going to
+🥤|¿Puedo tomar un vaso de agua?|Can I have a glass of water?|Can
+🗺️|Estamos viajando por Europa.|We are traveling around Europe.|Present continuous
+💺|¿Le gustaría cambiar de asiento?|Would you like to change seats?|Would like
+🍽️|Me gustaría la comida vegetariana.|I would like the vegetarian meal.|Would like
+👋|Voy a visitar a mis amigos en Londres.|I'm going to visit my friends in London.|Going to
+🔌|¿Puedo cargar mi teléfono aquí?|Can I charge my phone here?|Can
+📣|Están llamando a mi vuelo.|They are calling my flight.|Present continuous
+## 3
+😟|Mi maleta no ha llegado.|My suitcase hasn't arrived.|Present perfect
+⏰|Perdí mi conexión porque el vuelo llegó tarde.|I missed my connection because the flight arrived late.|Past simple
+🌧️|Si cancelan el vuelo, ¿me darán un hotel?|If you cancel the flight, will you give me a hotel?|Conditional
+⚖️|¿Podría decirme cuánto pesa mi equipaje?|Could you tell me how much my luggage weighs?|Could you
+⚠️|Mi vuelo ha sido retrasado dos horas.|My flight has been delayed two hours.|Passive
+🛂|Ya he pasado el control de seguridad.|I have already gone through security.|Present perfect
+📄|Olvidé imprimir mi tarjeta de embarque.|I forgot to print my boarding pass.|Past simple
+💼|Mi maleta se rompió durante el vuelo.|My suitcase broke during the flight.|Past simple
+🔍|¿Sabe si hay un autobús al centro?|Do you know if there's a bus downtown?|Indirect question
+🕑|Deberías llegar al aeropuerto dos horas antes.|You should get to the airport two hours early.|Should
+💧|Tiene que tirar los líquidos antes del control.|You have to throw away liquids before security.|Have to
+🌍|He estado en doce países.|I have been to twelve countries.|Present perfect
+😴|Estaba durmiendo cuando aterrizamos.|I was sleeping when we landed.|Past continuous
+🧾|¿Podría darme un recibo por el exceso de equipaje?|Could you give me a receipt for the extra baggage?|Could you
+✈️|Si hubiera reservado antes, el boleto habría sido más barato.|If I had booked earlier, the ticket would have been cheaper.|Third conditional
+
+# street|Street|La calle|🚶|--c6||🚦,🚶,🏙️
+## 1
+🏦|¿Dónde está el banco?|Where is the bank?|To be
+⬅️|Gira a la izquierda.|Turn left.|Imperative
+📍|Está cerca.|It's close.|To be
+🚏|Esta es la parada del autobús.|This is the bus stop.|To be
+➡️|Sigue recto.|Go straight ahead.|Imperative
+🏥|El hospital está en esa calle.|The hospital is on that street.|To be
+🚦|Espera el semáforo verde.|Wait for the green light.|Imperative
+🏪|La tienda está al lado del banco.|The store is next to the bank.|To be
+🗺️|No soy de aquí.|I'm not from here.|To be
+🕒|¿Qué hora es?|What time is it?|To be
+🚇|¿Hay una estación de metro cerca?|Is there a subway station nearby?|There is
+🏛️|El museo está enfrente del parque.|The museum is across from the park.|To be
+🔁|Cruza la calle.|Cross the street.|Imperative
+🌆|Esta calle es muy bonita.|This street is very pretty.|To be
+🙏|Muchas gracias por su ayuda.|Thank you very much for your help.|Greeting
+## 2
+🔍|Estoy buscando el museo.|I'm looking for the museum.|Present continuous
+🙋|¿Puede ayudarme, por favor?|Can you help me, please?|Can
+👟|Voy a caminar hasta el centro.|I'm going to walk downtown.|Going to
+💊|Me gustaría encontrar una farmacia.|I would like to find a pharmacy.|Would like
+🗺️|¿Puede mostrarme en el mapa?|Can you show me on the map?|Can
+🚌|Estoy esperando el autobús 15.|I'm waiting for bus 15.|Present continuous
+📸|¿Puede tomarnos una foto?|Can you take a picture of us?|Can
+☔|Está empezando a llover.|It's starting to rain.|Present continuous
+🚕|Voy a llamar a un taxi.|I'm going to call a taxi.|Going to
+🍦|Me gustaría un helado de chocolate.|I would like a chocolate ice cream.|Would like
+🚧|Están arreglando la calle.|They are fixing the street.|Present continuous
+🚲|¿Puedo dejar mi bici aquí?|Can I leave my bike here?|Can
+🛍️|Vamos a ir de compras al mercado.|We're going to go shopping at the market.|Going to
+🏨|Me gustaría volver a mi hotel.|I would like to go back to my hotel.|Would like
+🎵|Un hombre está tocando la guitarra.|A man is playing the guitar.|Present continuous
+## 3
+🕧|He estado caminando media hora.|I have been walking for half an hour.|Present perfect continuous
+📱|Se me cayó el teléfono en la calle.|I dropped my phone in the street.|Past simple
+🌉|Si cruzas el puente, verás la plaza.|If you cross the bridge, you'll see the square.|Conditional
+🏧|¿Sabe si hay un cajero automático por aquí?|Do you know if there's an ATM around here?|Indirect question
+🧭|Creo que me he perdido.|I think I've gotten lost.|Present perfect
+👜|Alguien me robó la cartera.|Someone stole my wallet.|Past simple
+🚗|Vi un accidente en la esquina.|I saw an accident on the corner.|Past simple
+🗺️|¿Podría indicarme cómo llegar a la catedral?|Could you tell me how to get to the cathedral?|Could you
+🌃|No deberías caminar solo por aquí de noche.|You shouldn't walk alone here at night.|Should
+🚇|Si tomas el metro, llegarás en diez minutos.|If you take the subway, you'll get there in ten minutes.|Conditional
+🏗️|Han cerrado esta calle por obras.|They have closed this street for construction.|Present perfect
+🚶|Estaba cruzando la calle cuando me llamaste.|I was crossing the street when you called me.|Past continuous
+🪪|Tiene que mostrar su identificación.|You have to show your ID.|Have to
+🅿️|¿Está permitido estacionar aquí?|Is parking allowed here?|Passive
+🏙️|Si hubiera tenido un mapa, no me habría perdido.|If I had had a map, I wouldn't have gotten lost.|Third conditional
+
+# school|School|La escuela|🏫|--c7||✏️,🏫,📚
+## 1
+📕|Este es mi libro.|This is my book.|To be
+👩‍🏫|La maestra es simpática.|The teacher is nice.|To be
+✏️|Tengo un lápiz.|I have a pencil.|Present simple
+🤷|No entiendo.|I don't understand.|Present simple
+🎒|Mi mochila es roja.|My backpack is red.|To be
+🔢|Me gustan las matemáticas.|I like math.|Present simple
+🪑|Siéntense, por favor.|Sit down, please.|Imperative
+📖|Abran el libro en la página diez.|Open your books to page ten.|Imperative
+🧑‍🤝‍🧑|Él es mi mejor amigo.|He is my best friend.|To be
+🔔|La clase empieza a las ocho.|Class starts at eight.|Present simple
+🍎|El recreo es a las diez.|Recess is at ten.|To be
+✋|Tengo una pregunta.|I have a question.|Present simple
+🖍️|¿Dónde están los colores?|Where are the crayons?|To be
+📏|Necesito una regla.|I need a ruler.|Present simple
+👋|Adiós, hasta mañana.|Goodbye, see you tomorrow.|Greeting
+## 2
+📖|Estamos leyendo un cuento.|We are reading a story.|Present continuous
+🚻|¿Puedo ir al baño?|Can I go to the bathroom?|Can
+📝|Vamos a tener un examen el viernes.|We're going to have a test on Friday.|Going to
+🔁|¿Puede repetirlo, por favor?|Can you repeat that, please?|Can
+🧪|Estamos haciendo un experimento.|We are doing an experiment.|Present continuous
+✏️|¿Me prestas tu borrador?|Can I borrow your eraser?|Can
+⚽|Vamos a jugar al fútbol en el recreo.|We're going to play soccer at recess.|Going to
+🎨|Me gustaría pintar un dibujo.|I would like to paint a picture.|Would like
+🤫|Los niños están hablando mucho.|The children are talking a lot.|Present continuous
+🗣️|¿Cómo se dice esto en inglés?|How do you say this in English?|Present simple question
+📚|Voy a estudiar con mi amiga.|I'm going to study with my friend.|Going to
+🧑‍🏫|La maestra está explicando la lección.|The teacher is explaining the lesson.|Present continuous
+💧|¿Puedo beber agua?|Can I drink some water?|Can
+🎭|Me gustaría participar en la obra.|I would like to be in the play.|Would like
+🏆|Vamos a ganar el concurso.|We're going to win the contest.|Going to
+## 3
+✅|Ya he terminado mi tarea.|I have already finished my homework.|Present perfect
+🏠|Olvidé mi cuaderno en casa.|I forgot my notebook at home.|Past simple
+🎯|Si estudias, aprobarás el examen.|If you study, you will pass the test.|Conditional
+🤔|¿Podría explicar otra vez este ejercicio?|Could you explain this exercise again?|Could you
+🤒|Ayer no vine porque estaba enfermo.|I didn't come yesterday because I was sick.|Past simple
+📈|Mis notas han mejorado mucho.|My grades have improved a lot.|Present perfect
+✍️|Estaba escribiendo cuando sonó el timbre.|I was writing when the bell rang.|Past continuous
+📵|Tienes que apagar el teléfono en clase.|You have to turn off your phone in class.|Have to
+📖|Deberías leer veinte minutos cada día.|You should read twenty minutes every day.|Should
+🏅|Nuestro equipo ganó el torneo de ciencias.|Our team won the science fair.|Past simple
+🔍|¿Sabe cuándo son las vacaciones?|Do you know when the holidays are?|Indirect question
+🗓️|Hemos aprendido diez palabras nuevas hoy.|We have learned ten new words today.|Present perfect
+🧾|La tarea debe entregarse el lunes.|The homework must be turned in on Monday.|Passive
+🚌|Si pierdes el autobús, tu mamá tendrá que traerte.|If you miss the bus, your mom will have to bring you.|Conditional
+🌟|Si hubiera estudiado más, habría sacado mejor nota.|If I had studied more, I would have gotten a better grade.|Third conditional
+
+# university|University|La universidad|🎓|--c9||📚,🎓,💻
+## 1
+🩺|Estudio medicina.|I study medicine.|Present simple
+📚|La biblioteca está abierta.|The library is open.|To be
+🚪|¿Dónde está el aula 204?|Where is room 204?|To be
+🙋|Soy estudiante de primer año.|I am a first-year student.|To be
+☕|La cafetería está en el edificio B.|The cafeteria is in building B.|To be
+👨‍🏫|El profesor es muy exigente.|The professor is very strict.|To be
+🕘|Tengo clase a las nueve.|I have class at nine.|Present simple
+🏠|Vivo en la residencia.|I live in the dorm.|Present simple
+📖|Me gusta la historia.|I like history.|Present simple
+🪪|Aquí está mi carnet de estudiante.|Here is my student ID.|To be
+💻|Hay computadoras en el laboratorio.|There are computers in the lab.|There are
+📅|El semestre empieza en septiembre.|The semester starts in September.|Present simple
+🧑‍🎓|Mi compañero es de Chile.|My classmate is from Chile.|To be
+📝|El examen es el lunes.|The exam is on Monday.|To be
+🎓|Quiero ser abogado.|I want to be a lawyer.|Present simple
+## 2
+💻|Estoy escribiendo un ensayo.|I'm writing an essay.|Present continuous
+🤝|¿Puedo unirme a tu grupo de estudio?|Can I join your study group?|Can
+👨‍🏫|Voy a hablar con mi profesor mañana.|I'm going to talk to my professor tomorrow.|Going to
+🗂️|Me gustaría inscribirme en esta clase.|I would like to sign up for this class.|Would like
+📚|Estoy estudiando para los finales.|I'm studying for finals.|Present continuous
+🔖|¿Puedo sacar este libro de la biblioteca?|Can I check out this book from the library?|Can
+✈️|Voy a estudiar un semestre en el extranjero.|I'm going to study abroad for a semester.|Going to
+🧪|Me gustaría hacer prácticas en un laboratorio.|I would like to do an internship in a lab.|Would like
+🗣️|Estamos preparando una presentación en grupo.|We are preparing a group presentation.|Present continuous
+📧|¿Puede enviarme las diapositivas?|Can you send me the slides?|Can
+💼|Voy a buscar un trabajo de medio tiempo.|I'm going to look for a part-time job.|Going to
+🧠|Estoy aprendiendo mucho este año.|I'm learning a lot this year.|Present continuous
+🏀|Me gustaría unirme al equipo de baloncesto.|I would like to join the basketball team.|Would like
+🎤|¿Puedo hacer una pregunta?|Can I ask a question?|Can
+🏛️|Vamos a visitar el campus nuevo.|We're going to visit the new campus.|Going to
+## 3
+📑|He entregado el trabajo final.|I have handed in my final paper.|Present perfect
+🌙|Estudié toda la noche para el examen.|I studied all night for the exam.|Past simple
+🎓|Si apruebo esta materia, me graduaré en junio.|If I pass this course, I'll graduate in June.|Conditional
+⏳|¿Podría darme más tiempo para el proyecto?|Could you give me more time for the project?|Could you
+💰|Me han dado una beca.|I have been given a scholarship.|Passive
+📉|Reprobé el examen de estadística.|I failed the statistics exam.|Past simple
+🔬|Llevo dos años investigando este tema.|I have been researching this topic for two years.|Present perfect continuous
+📝|Tienes que citar todas tus fuentes.|You have to cite all your sources.|Have to
+📖|Deberías empezar la tesis cuanto antes.|You should start your thesis as soon as possible.|Should
+🧑‍🏫|¿Sabe cuándo publicarán las notas?|Do you know when the grades will be posted?|Indirect question
+💡|Estaba tomando apuntes cuando se fue la luz.|I was taking notes when the power went out.|Past continuous
+🌍|Nunca he presentado en un congreso.|I have never presented at a conference.|Present perfect
+🤝|Si trabajamos juntos, terminaremos antes.|If we work together, we'll finish sooner.|Conditional
+📬|¿Podría escribirme una carta de recomendación?|Could you write me a letter of recommendation?|Could you
+🎯|Si hubiera elegido otra carrera, sería ingeniero.|If I had chosen another major, I would be an engineer.|Mixed conditional
+
+# work|Work|El trabajo|💼|--c12||☕,💼,💻
+## 1
+💼|Trabajo en una oficina.|I work in an office.|Present simple
+👩‍💼|Mi jefa es muy amable.|My boss is very kind.|To be
+🕘|Empiezo a las nueve.|I start at nine.|Present simple
+🖨️|¿Dónde está la impresora?|Where is the printer?|To be
+🧑‍💻|Soy diseñador.|I am a designer.|To be
+☕|La cocina está al final del pasillo.|The kitchen is at the end of the hall.|To be
+📞|Este es mi número de teléfono.|This is my phone number.|To be
+🗓️|No trabajo los sábados.|I don't work on Saturdays.|Present simple
+👥|Mis compañeros son muy simpáticos.|My coworkers are very friendly.|To be
+🏢|La oficina está en el quinto piso.|The office is on the fifth floor.|To be
+🍱|El almuerzo es a la una.|Lunch is at one.|To be
+📧|Reviso mi correo cada mañana.|I check my email every morning.|Present simple
+🔑|Necesito una contraseña nueva.|I need a new password.|Present simple
+🚪|¿Hay una sala libre?|Is there a free room?|There is
+👋|Encantado, soy el nuevo.|Nice to meet you, I'm the new guy.|Greeting
+## 2
+📊|Estoy preparando un informe.|I'm preparing a report.|Present continuous
+🙋|¿Puedes ayudarme con este correo?|Can you help me with this email?|Can
+🏖️|Voy a tomar vacaciones en agosto.|I'm going to take a vacation in August.|Going to
+🏠|Me gustaría trabajar desde casa el viernes.|I would like to work from home on Friday.|Would like
+💻|Estoy trabajando en un proyecto nuevo.|I'm working on a new project.|Present continuous
+📞|¿Puedo llamarte más tarde?|Can I call you later?|Can
+🧑‍🏫|Voy a formar al nuevo empleado.|I'm going to train the new employee.|Going to
+☕|¿Te gustaría tomar un café en la pausa?|Would you like to have coffee on the break?|Would like
+🔧|El técnico está arreglando mi computadora.|The technician is fixing my computer.|Present continuous
+📎|¿Puedes enviarme el archivo?|Can you send me the file?|Can
+🏃|Voy a salir temprano hoy.|I'm going to leave early today.|Going to
+📈|Me gustaría hablar sobre mi salario.|I would like to talk about my salary.|Would like
+👂|El cliente está esperando en la recepción.|The client is waiting at reception.|Present continuous
+🗂️|¿Puedo usar esta sala a las tres?|Can I use this room at three?|Can
+🎉|Vamos a celebrar el fin del proyecto.|We're going to celebrate the end of the project.|Going to
+## 3
+📧|Ya he enviado el correo al cliente.|I have already sent the email to the client.|Present perfect
+🚇|Llegué tarde porque había mucho tráfico.|I arrived late because there was a lot of traffic.|Past simple
+⏰|Si termino a tiempo, saldré temprano.|If I finish on time, I'll leave early.|Conditional
+📝|¿Podría revisar este documento antes de las cinco?|Could you check this document before five?|Could you
+🏢|Trabajo en esta empresa desde 2019.|I have worked at this company since 2019.|Present perfect
+🎖️|Me ascendieron el mes pasado.|I was promoted last month.|Passive
+💻|Estaba escribiendo el informe cuando se cayó el sistema.|I was writing the report when the system crashed.|Past continuous
+🧾|Tenemos que entregar el presupuesto el lunes.|We have to submit the budget on Monday.|Have to
+🤝|Deberías pedir ayuda a tu equipo.|You should ask your team for help.|Should
+❓|¿Sabe si la reunión sigue en pie?|Do you know if the meeting is still on?|Indirect question
+📉|Hemos tenido mucho trabajo este mes.|We have had a lot of work this month.|Present perfect
+🤒|Ayer no vine porque estaba enfermo.|I didn't come in yesterday because I was sick.|Past simple
+💬|Si tienes dudas, escríbeme.|If you have any questions, message me.|Conditional
+📅|¿Podríamos cambiar la fecha de entrega?|Could we change the deadline?|Could we
+🌟|Si hubiera tenido más tiempo, el proyecto habría salido mejor.|If I had had more time, the project would have turned out better.|Third conditional
+
+# meeting|Business meeting|La reunión de negocios|🤝|--c13|event|📊,🤝,💼
+## 1
+👋|Buenos días a todos.|Good morning, everyone.|Greeting
+🪪|Soy la directora de ventas.|I am the sales director.|To be
+📋|Este es el plan para este año.|This is the plan for this year.|To be
+👍|Estoy de acuerdo.|I agree.|Present simple
+🤝|Gracias por venir.|Thank you for coming.|Greeting
+💼|Nuestra empresa es de Colombia.|Our company is from Colombia.|To be
+🕙|La reunión empieza a las diez.|The meeting starts at ten.|Present simple
+📄|Aquí está la agenda.|Here is the agenda.|To be
+👎|No estoy de acuerdo.|I don't agree.|Present simple
+📊|Este gráfico es muy claro.|This chart is very clear.|To be
+💡|Tengo una idea.|I have an idea.|Present simple
+❓|¿Hay alguna pregunta?|Are there any questions?|There are
+💰|El precio es razonable.|The price is reasonable.|To be
+⏱️|Tenemos treinta minutos.|We have thirty minutes.|Present simple
+🙏|Gracias por su tiempo.|Thank you for your time.|Greeting
+## 2
+📈|Nuestras ventas están creciendo.|Our sales are growing.|Present continuous
+✋|¿Puedo añadir algo?|Can I add something?|Can
+📤|Voy a enviarles la presentación después.|I'm going to send you the presentation afterwards.|Going to
+🗂️|Me gustaría empezar con el primer punto.|I would like to start with the first point.|Would like
+🖥️|¿Pueden ver mi pantalla?|Can you see my screen?|Can
+🤝|Estamos buscando nuevos socios.|We are looking for new partners.|Present continuous
+🗓️|Vamos a lanzar el producto en marzo.|We're going to launch the product in March.|Going to
+☕|¿Les gustaría tomar un café antes de empezar?|Would you like some coffee before we start?|Would like
+🔇|Creo que estás silenciado.|I think you're on mute.|To be
+📝|Estoy tomando notas de la reunión.|I'm taking notes on the meeting.|Present continuous
+👤|Me gustaría presentarles a mi colega.|I would like to introduce my colleague.|Would like
+📞|¿Podemos hablar de esto la próxima semana?|Can we talk about this next week?|Can
+💵|Vamos a reducir los costos este año.|We're going to cut costs this year.|Going to
+🌎|Estamos abriendo una oficina en Brasil.|We are opening an office in Brazil.|Present continuous
+🔁|¿Puede explicar ese punto otra vez?|Can you explain that point again?|Can
+## 3
+📉|Los costos han subido un diez por ciento.|Costs have gone up by ten percent.|Present perfect
+📅|En la última reunión decidimos cambiar el precio.|At the last meeting, we decided to change the price.|Past simple
+✍️|Si aceptan la oferta, firmaremos el contrato el lunes.|If you accept the offer, we'll sign the contract on Monday.|Conditional
+🔁|¿Podría repetir la última cifra, por favor?|Could you repeat the last figure, please?|Could you
+📊|Hemos superado nuestros objetivos este trimestre.|We have exceeded our targets this quarter.|Present perfect
+🧾|El contrato fue firmado ayer.|The contract was signed yesterday.|Passive
+🤔|Me temo que no podemos aceptar esas condiciones.|I'm afraid we can't accept those terms.|Polite refusal
+💬|Deberíamos considerar otras opciones.|We should consider other options.|Should
+🔍|¿Podría enviarnos más detalles sobre la propuesta?|Could you send us more details about the proposal?|Could you
+⏳|Llevamos tres meses negociando este acuerdo.|We have been negotiating this deal for three months.|Present perfect continuous
+📌|Para resumir, tenemos que reducir el presupuesto.|To sum up, we have to reduce the budget.|Have to
+💡|Mientras preparábamos el informe, encontramos un error.|While we were preparing the report, we found a mistake.|Past continuous
+📦|Si aumentan el pedido, les daremos un descuento.|If you increase the order, we'll give you a discount.|Conditional
+❓|¿Sabe cuándo estará listo el informe?|Do you know when the report will be ready?|Indirect question
+🤝|Si hubiéramos firmado antes, el precio habría sido menor.|If we had signed earlier, the price would have been lower.|Third conditional
+
+# fair|Fair|La feria|🎡|--c8|event|🎠,🎡,🍭
+## 1
+🎟️|Dos entradas, por favor.|Two tickets, please.|Request
+🎡|La noria es muy alta.|The Ferris wheel is very tall.|To be
+🍭|Me gusta el algodón de azúcar.|I like cotton candy.|Present simple
+🎠|¿Dónde está el carrusel?|Where is the merry-go-round?|To be
+💰|¿Cuánto cuesta una vuelta?|How much is one ride?|To be
+🎈|Quiero un globo rojo.|I want a red balloon.|Present simple
+🍿|Las palomitas están calientes.|The popcorn is hot.|To be
+😄|¡Esto es muy divertido!|This is so much fun!|To be
+🎪|La feria abre a las cinco.|The fair opens at five.|Present simple
+🧒|Mi hijo tiene siete años.|My son is seven years old.|To be
+🎶|La música está muy alta.|The music is very loud.|To be
+🍎|Me gustan las manzanas de caramelo.|I like candy apples.|Present simple
+🚻|¿Dónde están los baños?|Where are the restrooms?|To be
+🎯|Mira ese juego.|Look at that game.|Imperative
+🌙|La feria es bonita de noche.|The fair is beautiful at night.|To be
+## 2
+🎢|Estamos haciendo fila para la montaña rusa.|We're waiting in line for the roller coaster.|Present continuous
+🧸|Voy a ganar un peluche.|I'm going to win a teddy bear.|Going to
+🎯|¿Puedo jugar otra vez?|Can I play again?|Can
+🌭|¿Te gustaría un perrito caliente?|Would you like a hot dog?|Would like
+🎡|Vamos a subir a la noria.|We're going to ride the Ferris wheel.|Going to
+📸|¿Puedes tomarme una foto aquí?|Can you take my picture here?|Can
+🎤|Un grupo está tocando en el escenario.|A band is playing on the stage.|Present continuous
+🍦|Me gustaría un helado de fresa.|I would like a strawberry ice cream.|Would like
+🎟️|¿Puedo comprar las entradas aquí?|Can I buy the tickets here?|Can
+😆|Los niños se están divirtiendo mucho.|The kids are having a lot of fun.|Present continuous
+🎆|Vamos a ver los fuegos artificiales.|We're going to watch the fireworks.|Going to
+🎨|Me gustaría pintarme la cara.|I would like to get my face painted.|Would like
+🤹|Un payaso está haciendo malabares.|A clown is juggling.|Present continuous
+👫|¿Pueden subir dos personas juntas?|Can two people ride together?|Can
+🍔|Vamos a cenar en la feria.|We're going to have dinner at the fair.|Going to
+## 3
+😱|Nunca me he subido a una montaña rusa.|I have never ridden a roller coaster.|Present perfect
+🎆|Vimos los fuegos artificiales a medianoche.|We watched the fireworks at midnight.|Past simple
+🧒|Si te pierdes, nos vemos en la entrada.|If you get lost, meet us at the entrance.|Conditional
+📏|Los niños tienen que medir más de un metro.|Children have to be taller than one meter.|Have to
+🧸|Gané este peluche en el tiro al blanco.|I won this teddy bear at the shooting game.|Past simple
+🎟️|Ya hemos gastado todas las fichas.|We have already used all the tokens.|Present perfect
+🤢|Comí demasiado algodón de azúcar y me mareé.|I ate too much cotton candy and got dizzy.|Past simple
+🎢|Estaba gritando cuando bajamos la primera cuesta.|I was screaming when we went down the first drop.|Past continuous
+⚠️|No deberías subir a esa atracción después de comer.|You shouldn't go on that ride after eating.|Should
+🔍|¿Sabe a qué hora empiezan los fuegos artificiales?|Do you know what time the fireworks start?|Indirect question
+🎪|Esta feria se celebra cada año desde 1950.|This fair has been held every year since 1950.|Passive
+🎯|Si aciertas tres veces, ganas el premio grande.|If you hit it three times, you win the big prize.|Conditional
+🌧️|Si llueve, cerrarán las atracciones.|If it rains, they'll close the rides.|Conditional
+📸|¿Podría tomarnos una foto con la noria detrás?|Could you take a picture of us with the Ferris wheel behind?|Could you
+😄|Si hubiéramos llegado antes, habríamos visto el desfile.|If we had arrived earlier, we would have seen the parade.|Third conditional
+
+# park|Park|El parque|🌳|--c10||🐕,🌳,🦆
+## 1
+🌳|El parque es grande.|The park is big.|To be
+🐕|Mi perro corre mucho.|My dog runs a lot.|Present simple
+☀️|Hace sol hoy.|It is sunny today.|To be
+🦆|Mira los patos.|Look at the ducks.|Imperative
+🌸|Las flores son bonitas.|The flowers are pretty.|To be
+🛝|Los columpios están allí.|The swings are over there.|To be
+🏃|Corro en el parque cada mañana.|I run in the park every morning.|Present simple
+🪑|Este banco está mojado.|This bench is wet.|To be
+🐿️|Hay muchas ardillas.|There are many squirrels.|There are
+⚽|Me gusta jugar al fútbol.|I like to play soccer.|Present simple
+🧺|Tengo sándwiches.|I have sandwiches.|Present simple
+🚰|¿Dónde está la fuente de agua?|Where is the water fountain?|To be
+🍃|Hace un poco de viento.|It's a little windy.|To be
+🚫|No pises el pasto.|Don't walk on the grass.|Imperative
+🌅|El parque cierra a las ocho.|The park closes at eight.|Present simple
+## 2
+🧺|Estamos haciendo un pícnic.|We're having a picnic.|Present continuous
+🐶|¿Puedo acariciar a tu perro?|Can I pet your dog?|Can
+🚴|Vamos a andar en bici después.|We're going to ride bikes later.|Going to
+🪑|¿Te gustaría sentarte en este banco?|Would you like to sit on this bench?|Would like
+🪁|Los niños están volando una cometa.|The kids are flying a kite.|Present continuous
+⚽|¿Puedo jugar con ustedes?|Can I play with you?|Can
+📖|Voy a leer un libro bajo el árbol.|I'm going to read a book under the tree.|Going to
+🍦|Me gustaría un helado.|I would like an ice cream.|Would like
+🐦|Los pájaros están cantando.|The birds are singing.|Present continuous
+🛶|¿Podemos alquilar un bote?|Can we rent a boat?|Can
+📸|Voy a tomar fotos de las flores.|I'm going to take pictures of the flowers.|Going to
+🧘|Estoy haciendo yoga en el pasto.|I'm doing yoga on the grass.|Present continuous
+🐕|¿Puedo soltar al perro aquí?|Can I let the dog off the leash here?|Can
+🏃|Me gustaría correr alrededor del lago.|I would like to run around the lake.|Would like
+☁️|Está empezando a nublarse.|It's starting to get cloudy.|Present continuous
+## 3
+🚶|Ya hemos dado dos vueltas al lago.|We have already walked around the lake twice.|Present perfect
+🐿️|Ayer vimos una ardilla en ese árbol.|Yesterday we saw a squirrel in that tree.|Past simple
+🌧️|Si llueve, volveremos a casa.|If it rains, we'll go back home.|Conditional
+🍞|No deberías darles pan a los patos.|You shouldn't feed bread to the ducks.|Should
+🐕|Mi perro se escapó y lo encontré junto al lago.|My dog ran away and I found it by the lake.|Past simple
+🌳|Este árbol fue plantado hace cien años.|This tree was planted a hundred years ago.|Passive
+🏃|Llevo una hora corriendo.|I have been running for an hour.|Present perfect continuous
+🧴|Tienes que recoger la basura de tu perro.|You have to pick up after your dog.|Have to
+🌼|Nunca había visto tantas flores juntas.|I had never seen so many flowers together.|Past perfect
+☀️|Estábamos jugando cuando empezó a llover.|We were playing when it started to rain.|Past continuous
+🔍|¿Sabe dónde está la zona de pícnic?|Do you know where the picnic area is?|Indirect question
+🦆|Si te acercas despacio, los patos no se irán.|If you go slowly, the ducks won't leave.|Conditional
+🎾|¿Podría pasarme la pelota, por favor?|Could you pass me the ball, please?|Could you
+🧥|Deberías traer una chaqueta; hace frío por la tarde.|You should bring a jacket; it gets cold in the afternoon.|Should
+🌅|Si hubiéramos venido temprano, habríamos encontrado sombra.|If we had come early, we would have found some shade.|Third conditional
+
+# beach|Beach|La playa|🏖️|--c11||🌊,🏖️,🐚
+## 1
+🌊|El agua está fría.|The water is cold.|To be
+🏖️|Me gusta la playa.|I like the beach.|Present simple
+🧴|¿Dónde está el protector solar?|Where is the sunscreen?|To be
+🥵|Hace mucho calor.|It is very hot.|To be
+🐚|Mira esta concha.|Look at this shell.|Imperative
+🏊|Nado muy bien.|I swim very well.|Present simple
+🩴|Mis chanclas son nuevas.|My flip-flops are new.|To be
+🏄|Las olas son grandes hoy.|The waves are big today.|To be
+🕶️|Necesito mis lentes de sol.|I need my sunglasses.|Present simple
+🛟|El socorrista está allí.|The lifeguard is over there.|To be
+🏐|Hay una red de voleibol.|There is a volleyball net.|There is
+🧊|Tengo agua fría en la hielera.|I have cold water in the cooler.|Present simple
+🌴|Esta playa es preciosa.|This beach is beautiful.|To be
+🚿|¿Hay duchas?|Are there showers?|There are
+🌅|El atardecer es increíble.|The sunset is amazing.|To be
+## 2
+🏊|Estoy nadando con mis amigos.|I'm swimming with my friends.|Present continuous
+⛱️|¿Podemos alquilar una sombrilla?|Can we rent a beach umbrella?|Can
+🏰|Vamos a construir un castillo de arena.|We're going to build a sandcastle.|Going to
+🍹|Me gustaría una bebida fría.|I would like a cold drink.|Would like
+🏄|Mi hermano está aprendiendo a surfear.|My brother is learning to surf.|Present continuous
+🧴|¿Me pones protector en la espalda?|Can you put sunscreen on my back?|Can
+🤿|Vamos a bucear cerca de las rocas.|We're going to snorkel near the rocks.|Going to
+🪑|Me gustaría alquilar dos tumbonas.|I would like to rent two beach chairs.|Would like
+🌊|La marea está subiendo.|The tide is coming in.|Present continuous
+🐕|¿Se pueden traer perros a esta playa?|Can you bring dogs to this beach?|Can
+🏐|Vamos a jugar al voleibol.|We're going to play volleyball.|Going to
+☀️|Estoy tomando el sol.|I'm sunbathing.|Present continuous
+🛶|¿Podemos alquilar un kayak?|Can we rent a kayak?|Can
+🍤|Me gustaría comer mariscos en el chiringuito.|I would like to eat seafood at the beach bar.|Would like
+🐬|¡Unos delfines están saltando allí!|Some dolphins are jumping over there!|Present continuous
+## 3
+🦀|Nunca he visto un cangrejo tan grande.|I have never seen such a big crab.|Present perfect
+🔥|Me quemé porque no usé protector solar.|I got sunburned because I didn't wear sunscreen.|Past simple
+🚩|Si hay bandera roja, no te metas al agua.|If there's a red flag, don't go in the water.|Conditional
+🌅|Deberíamos irnos antes de que suba la marea.|We should leave before the tide comes in.|Should
+🪼|Me picó una medusa ayer.|A jellyfish stung me yesterday.|Past simple
+🏖️|Hemos venido a esta playa todos los veranos.|We have come to this beach every summer.|Present perfect
+🏄|Estaba surfeando cuando vi una tortuga.|I was surfing when I saw a turtle.|Past continuous
+🛟|Tienes que nadar entre las banderas.|You have to swim between the flags.|Have to
+🔍|¿Sabe a qué hora baja la marea?|Do you know what time the tide goes out?|Indirect question
+🧴|Si no te pones protector, te quemarás.|If you don't put on sunscreen, you'll get burned.|Conditional
+🗑️|La playa fue limpiada por voluntarios.|The beach was cleaned by volunteers.|Passive
+☀️|Llevamos tres horas al sol.|We have been in the sun for three hours.|Present perfect continuous
+📸|¿Podría tomarnos una foto con el mar detrás?|Could you take a picture of us with the sea behind?|Could you
+🌊|No deberías nadar lejos de la orilla.|You shouldn't swim far from the shore.|Should
+🏝️|Si tuviera más vacaciones, me quedaría aquí un mes.|If I had more vacation time, I would stay here for a month.|Second conditional
+
+# greetings|Greetings and introductions|Saludos y presentaciones|👋|--c14||
+## 1
+👋|Hola, me llamo Carlos.|Hi, my name is Carlos.|To be
+🙂|Mucho gusto.|Nice to meet you.|Greeting
+🌎|Soy de Colombia.|I'm from Colombia.|To be
+🎂|Tengo treinta años.|I'm thirty years old.|To be
+💼|Soy profesora.|I'm a teacher.|To be
+🏙️|Vivo en Bogotá.|I live in Bogotá.|Present simple
+👨‍👩‍👧|Tengo dos hijos.|I have two children.|Present simple
+❓|¿Cómo te llamas?|What's your name?|To be
+🙋|¿De dónde eres?|Where are you from?|To be
+😊|¿Cómo estás?|How are you?|To be
+👍|Estoy bien, gracias.|I'm fine, thank you.|To be
+🗣️|Hablo un poco de inglés.|I speak a little English.|Present simple
+❤️|Me gusta la música.|I like music.|Present simple
+👫|Este es mi amigo Pedro.|This is my friend Pedro.|To be
+👋|Hasta luego.|See you later.|Greeting
+## 2
+📚|Estoy aprendiendo inglés.|I'm learning English.|Present continuous
+🏠|Estoy viviendo en Miami por ahora.|I'm living in Miami for now.|Present continuous
+🤝|Me gustaría presentarte a mi esposa.|I would like to introduce you to my wife.|Would like
+🔁|¿Puedes hablar más despacio, por favor?|Can you speak more slowly, please?|Can
+✍️|¿Puedes deletrear tu nombre?|Can you spell your name?|Can
+📱|¿Me puedes dar tu número?|Can I have your number?|Can
+☕|¿Te gustaría tomar un café algún día?|Would you like to have coffee sometime?|Would like
+🎓|Voy a empezar un curso nuevo.|I'm going to start a new course.|Going to
+💼|Estoy buscando trabajo.|I'm looking for a job.|Present continuous
+🏡|Voy a mudarme el próximo mes.|I'm going to move next month.|Going to
+🎸|En mi tiempo libre me gusta tocar la guitarra.|In my free time I like to play the guitar.|Present simple
+🙋|¿A qué te dedicas?|What do you do?|Present simple question
+😄|Me alegra verte otra vez.|It's nice to see you again.|To be
+🗓️|¿Puedo visitarte el fin de semana?|Can I visit you on the weekend?|Can
+👋|Me tengo que ir, nos vemos pronto.|I have to go, see you soon.|Have to
+## 3
+🏙️|He vivido aquí durante tres años.|I have lived here for three years.|Present perfect
+✈️|Llegué a este país en 2022.|I came to this country in 2022.|Past simple
+📖|Llevo seis meses estudiando inglés.|I have been studying English for six months.|Present perfect continuous
+🤔|Creo que nos conocimos en la fiesta de Ana.|I think we met at Ana's party.|Past simple
+🌍|Nunca he estado en Europa.|I have never been to Europe.|Present perfect
+💬|¿Podrías repetir tu nombre? No lo escuché bien.|Could you repeat your name? I didn't hear it well.|Could you
+🧑‍🍳|Antes trabajaba en un restaurante.|I used to work in a restaurant.|Used to
+🏫|Cuando era niño, vivía en el campo.|When I was a child, I lived in the countryside.|Past simple
+🔍|¿Sabes dónde vive Laura ahora?|Do you know where Laura lives now?|Indirect question
+📞|Si necesitas algo, llámame.|If you need anything, call me.|Conditional
+🎉|Si tienes tiempo, ven a cenar el sábado.|If you have time, come for dinner on Saturday.|Conditional
+😅|Perdón, ¿nos hemos visto antes?|Sorry, have we met before?|Present perfect
+🙏|Ha sido un placer conocerte.|It has been a pleasure meeting you.|Present perfect
+🏡|Si hablara mejor inglés, buscaría otro trabajo.|If I spoke better English, I would look for another job.|Second conditional
+💭|Ojalá hubiera aprendido inglés de niño.|I wish I had learned English as a child.|Wish + past perfect
+
+# transport|Transport|El transporte|🚌|--c15||
+## 1
+🚌|¿Dónde está la parada del autobús?|Where is the bus stop?|To be
+🚇|¿Este metro va al centro?|Does this subway go downtown?|Present simple question
+🎫|Un boleto, por favor.|One ticket, please.|Request
+💰|¿Cuánto cuesta el viaje?|How much is the ride?|To be
+🚕|Al aeropuerto, por favor.|To the airport, please.|Request
+🛑|Pare aquí, por favor.|Stop here, please.|Imperative
+⏰|El autobús llega a las ocho.|The bus arrives at eight.|Present simple
+🗺️|La estación está cerca.|The station is close.|To be
+💳|Necesito una tarjeta de transporte.|I need a transit card.|Present simple
+🚲|Voy al trabajo en bici.|I go to work by bike.|Present simple
+🚗|Tengo carro.|I have a car.|Present simple
+🔢|¿Qué línea va a la playa?|Which line goes to the beach?|Present simple question
+💺|Este asiento es para personas mayores.|This seat is for elderly people.|To be
+🚪|Salga por la puerta de atrás.|Exit through the back door.|Imperative
+😊|Gracias, que tenga buen día.|Thank you, have a nice day.|Greeting
+## 2
+⏳|Estoy esperando el autobús.|I'm waiting for the bus.|Present continuous
+🚕|¿Puede llevarme a esta dirección?|Can you take me to this address?|Can
+📱|Voy a pedir un Uber.|I'm going to order an Uber.|Going to
+🧳|¿Puede abrir la cajuela?|Can you open the trunk?|Can
+🔁|Me gustaría una tarjeta para toda la semana.|I would like a pass for the whole week.|Would like
+🚦|Hay mucho tráfico; estamos yendo muy despacio.|There's a lot of traffic; we're moving very slowly.|Present continuous
+📍|¿Puede avisarme cuando lleguemos?|Can you tell me when we get there?|Can
+🚇|Vamos a cambiar de línea en la próxima estación.|We're going to change lines at the next station.|Going to
+❄️|¿Puede subir el aire acondicionado?|Can you turn up the air conditioning?|Can
+💵|¿Puedo pagar con tarjeta?|Can I pay by card?|Can
+🚗|Me gustaría alquilar un carro por tres días.|I would like to rent a car for three days.|Would like
+⛽|Voy a poner gasolina.|I'm going to get gas.|Going to
+🅿️|Estoy buscando estacionamiento.|I'm looking for a parking spot.|Present continuous
+🚶|Me bajo en la próxima parada.|I'm getting off at the next stop.|Present continuous
+🗺️|¿Puede mostrarme la ruta en el mapa?|Can you show me the route on the map?|Can
+## 3
+⌛|El autobús no ha pasado todavía.|The bus hasn't come yet.|Present perfect
+👜|Dejé mi bolso en el taxi.|I left my bag in the taxi.|Past simple
+🚇|Si tomas la línea 2, llegarás más rápido.|If you take line 2, you'll get there faster.|Conditional
+🧭|¿Podría decirme cuántas paradas faltan?|Could you tell me how many stops are left?|Could you
+🚧|La carretera ha sido cerrada por un accidente.|The road has been closed because of an accident.|Passive
+⏰|Perdí el último autobús anoche.|I missed the last bus last night.|Past simple
+🚗|Llevo una hora atrapado en el tráfico.|I have been stuck in traffic for an hour.|Present perfect continuous
+🪪|Tiene que llevar su licencia de conducir.|You have to carry your driver's license.|Have to
+🌧️|Deberíamos salir antes por la lluvia.|We should leave earlier because of the rain.|Should
+🔍|¿Sabe si este autobús pasa por el hospital?|Do you know if this bus goes by the hospital?|Indirect question
+🚕|El taxista tomó un camino más largo.|The taxi driver took a longer route.|Past simple
+📱|Estaba mirando el celular y me pasé de parada.|I was looking at my phone and missed my stop.|Past continuous
+💸|Me multaron por estacionar mal.|I got a ticket for parking illegally.|Passive
+🚲|Si hace buen tiempo, iré en bici.|If the weather is nice, I'll go by bike.|Conditional
+🚇|Si hubiera tomado el metro, habría llegado a tiempo.|If I had taken the subway, I would have arrived on time.|Third conditional
+
+# hotel|Hotel|El hotel|🏨|--c16||
+## 1
+🏨|Tengo una reserva.|I have a reservation.|Present simple
+🪪|Mi nombre es Ana López.|My name is Ana López.|To be
+🛏️|Una habitación doble, por favor.|A double room, please.|Request
+🔑|Aquí está su llave.|Here is your key.|To be
+🛗|¿Dónde está el elevador?|Where is the elevator?|To be
+🍳|¿A qué hora es el desayuno?|What time is breakfast?|To be
+📶|¿Cuál es la contraseña del wifi?|What is the wifi password?|To be
+🔢|Mi habitación es la 305.|My room is 305.|To be
+🏊|¿Hay piscina?|Is there a pool?|There is
+🧳|Tengo dos maletas.|I have two suitcases.|Present simple
+🌙|Es para tres noches.|It's for three nights.|To be
+🧼|Necesito más toallas.|I need more towels.|Present simple
+❄️|La habitación está muy fría.|The room is very cold.|To be
+🕚|La salida es a las once.|Checkout is at eleven.|To be
+🙏|Gracias, todo está muy limpio.|Thank you, everything is very clean.|To be
+## 2
+🛎️|Me gustaría hacer el check-in.|I would like to check in.|Would like
+🧳|¿Puede guardar mi equipaje?|Can you keep my luggage?|Can
+🌅|Me gustaría una habitación con vista al mar.|I would like a room with a sea view.|Would like
+⏰|¿Puede despertarme a las seis?|Can you give me a wake-up call at six?|Can
+🧹|Están limpiando mi habitación ahora.|They are cleaning my room now.|Present continuous
+🍽️|¿Puedo pedir servicio a la habitación?|Can I order room service?|Can
+🚕|¿Puede llamarme un taxi?|Can you call me a taxi?|Can
+🗓️|Me gustaría quedarme una noche más.|I would like to stay one more night.|Would like
+🗺️|Vamos a visitar la ciudad hoy.|We're going to visit the city today.|Going to
+🔌|¿Puedo pedir un adaptador de enchufe?|Can I ask for a plug adapter?|Can
+🧺|¿Tienen servicio de lavandería?|Do you have laundry service?|Present simple question
+🚿|El agua caliente no está saliendo.|The hot water isn't coming out.|Present continuous
+🛌|Me gustaría una almohada extra.|I would like an extra pillow.|Would like
+💳|Voy a pagar con tarjeta.|I'm going to pay by card.|Going to
+🕐|¿Puedo dejar la habitación más tarde?|Can I check out later?|Can
+## 3
+❌|Reservé una habitación doble, pero esta es individual.|I booked a double room, but this is a single.|Past simple
+🔑|He perdido la llave de mi habitación.|I have lost my room key.|Present perfect
+🔊|No pude dormir por el ruido.|I couldn't sleep because of the noise.|Past simple
+🧾|Creo que me han cobrado de más.|I think I have been overcharged.|Passive
+🔧|El aire acondicionado no funciona desde anoche.|The air conditioning hasn't worked since last night.|Present perfect
+🕑|Si llego tarde, ¿mantendrán mi reserva?|If I arrive late, will you keep my reservation?|Conditional
+🧭|¿Podría recomendarme un buen restaurante cerca?|Could you recommend a good restaurant nearby?|Could you
+🚖|¿Sabe cuánto cuesta un taxi al aeropuerto?|Do you know how much a taxi to the airport costs?|Indirect question
+🧳|Tiene que dejar la habitación antes de las once.|You have to leave the room before eleven.|Have to
+💤|Estaba durmiendo cuando sonó la alarma.|I was sleeping when the alarm went off.|Past continuous
+🌟|Ya nos hemos alojado aquí dos veces.|We have already stayed here twice.|Present perfect
+🧴|Deberían cambiar las sábanas, por favor.|You should change the sheets, please.|Should
+🏨|Si no hay habitaciones, ¿puede llamar a otro hotel?|If there are no rooms, can you call another hotel?|Conditional
+📝|¿Podría enviarme la factura por correo?|Could you send me the invoice by email?|Could you
+😌|Si hubiera sabido que era tan bonito, me habría quedado más.|If I had known it was so nice, I would have stayed longer.|Third conditional
+
+# doctor|Doctor and pharmacy|El médico y la farmacia|🩺|--c17||
+## 1
+🤒|Estoy enfermo.|I am sick.|To be
+🤕|Me duele la cabeza.|I have a headache.|Present simple
+🦷|Me duele una muela.|I have a toothache.|Present simple
+🌡️|Tengo fiebre.|I have a fever.|Present simple
+🤧|Tengo gripe.|I have the flu.|Present simple
+🩺|Necesito un médico.|I need a doctor.|Present simple
+💊|¿Dónde está la farmacia?|Where is the pharmacy?|To be
+🤢|Me duele el estómago.|I have a stomachache.|Present simple
+😷|Tengo tos.|I have a cough.|Present simple
+🥜|Soy alérgico a los cacahuates.|I'm allergic to peanuts.|To be
+💉|No tengo seguro médico.|I don't have health insurance.|Present simple
+🩹|Necesito una curita.|I need a bandage.|Present simple
+🛏️|Descanse y beba agua.|Rest and drink water.|Imperative
+💊|Tome una pastilla cada ocho horas.|Take one pill every eight hours.|Imperative
+🙏|Gracias, doctora.|Thank you, doctor.|Greeting
+## 2
+📅|Me gustaría pedir una cita.|I would like to make an appointment.|Would like
+💊|¿Puede darme algo para el dolor?|Can you give me something for the pain?|Can
+🤧|Me estoy sintiendo un poco mejor.|I'm feeling a little better.|Present continuous
+🧾|¿Puedo comprar esto sin receta?|Can I buy this without a prescription?|Can
+🦵|Me está doliendo mucho la rodilla.|My knee is hurting a lot.|Present continuous
+🩺|El médico va a revisarle ahora.|The doctor is going to see you now.|Going to
+🩸|Vamos a hacerle un análisis de sangre.|We're going to do a blood test.|Going to
+⏰|¿Puedo ver a un médico hoy?|Can I see a doctor today?|Can
+🤰|Estoy embarazada.|I'm pregnant.|To be
+💊|Estoy tomando antibióticos.|I'm taking antibiotics.|Present continuous
+🗣️|¿Puede explicarlo con palabras más simples?|Can you explain it in simpler words?|Can
+📄|Me gustaría un justificante para el trabajo.|I would like a note for work.|Would like
+🥗|Voy a cambiar mi dieta.|I'm going to change my diet.|Going to
+🧒|Mi hijo está tosiendo toda la noche.|My son is coughing all night.|Present continuous
+🧴|¿Me puede recomendar una crema para el sol?|Can you recommend a sunscreen?|Can
+## 3
+📆|Me duele la espalda desde hace una semana.|My back has hurt for a week.|Present perfect
+🤕|Me caí por las escaleras ayer.|I fell down the stairs yesterday.|Past simple
+💊|Ya he tomado dos pastillas hoy.|I have already taken two pills today.|Present perfect
+🤒|Llevo tres días con fiebre.|I have had a fever for three days.|Present perfect
+🍽️|¿Tengo que tomar esto con comida?|Do I have to take this with food?|Have to
+⚠️|Si los síntomas empeoran, vuelva mañana.|If the symptoms get worse, come back tomorrow.|Conditional
+🏃|Estaba corriendo cuando me torcí el tobillo.|I was running when I twisted my ankle.|Past continuous
+🧪|¿Podría decirme cuándo estarán los resultados?|Could you tell me when the results will be ready?|Could you
+🚭|Debería dejar de fumar.|You should stop smoking.|Should
+💉|¿Sabe si necesito una vacuna para viajar?|Do you know if I need a vaccine to travel?|Indirect question
+🩻|Me hicieron una radiografía en urgencias.|I had an X-ray in the emergency room.|Past simple
+🍷|No debe beber alcohol con este medicamento.|You must not drink alcohol with this medicine.|Must
+🧾|Me recetaron este medicamento el mes pasado.|This medicine was prescribed to me last month.|Passive
+😴|Si no duermo bien, me duele la cabeza.|If I don't sleep well, I get a headache.|Zero conditional
+🩺|Si hubiera venido antes, no estaría tan enfermo.|If I had come earlier, I wouldn't be so sick.|Mixed conditional
+
+# emergencies|Emergencies|Emergencias|🚨|--c18||
+## 1
+🆘|¡Ayuda!|Help!|Imperative
+📞|¡Llame a la policía!|Call the police!|Imperative
+🚑|¡Llame a una ambulancia!|Call an ambulance!|Imperative
+🔥|¡Hay un incendio!|There's a fire!|There is
+🤕|Estoy herido.|I'm hurt.|To be
+🗺️|Estoy perdido.|I'm lost.|To be
+🚨|Es una emergencia.|It's an emergency.|To be
+🏥|¿Dónde está el hospital?|Where is the hospital?|To be
+👮|¿Dónde está la comisaría?|Where is the police station?|To be
+😰|Tengo miedo.|I'm scared.|To be
+🧒|Mi hijo no está aquí.|My son isn't here.|To be
+✋|¡Pare!|Stop!|Imperative
+🏃|¡Corra!|Run!|Imperative
+🚪|¿Dónde está la salida de emergencia?|Where is the emergency exit?|To be
+🗣️|No hablo bien inglés.|I don't speak English well.|Present simple
+## 2
+📞|¿Puede llamar a mi familia?|Can you call my family?|Can
+🧑‍⚕️|Mi amigo no está respirando bien.|My friend isn't breathing well.|Present continuous
+🗣️|¿Puede ayudarme a traducir?|Can you help me translate?|Can
+🩸|Está sangrando mucho.|He is bleeding a lot.|Present continuous
+🏃|Alguien me está siguiendo.|Someone is following me.|Present continuous
+🌎|Me gustaría hablar con mi embajada.|I would like to speak to my embassy.|Would like
+👮|Voy a llamar a la policía.|I'm going to call the police.|Going to
+📍|¿Puede decirme dónde estamos?|Can you tell me where we are?|Can
+💧|¿Puede traer agua?|Can you bring some water?|Can
+🚗|Un carro está bloqueando la salida.|A car is blocking the exit.|Present continuous
+🔋|Mi teléfono se está quedando sin batería.|My phone is running out of battery.|Present continuous
+🧑‍🦯|¿Puede quedarse conmigo un momento?|Can you stay with me for a moment?|Can
+🏥|Me gustaría ir al hospital más cercano.|I would like to go to the nearest hospital.|Would like
+🌊|El agua está subiendo muy rápido.|The water is rising very fast.|Present continuous
+😮‍💨|Voy a sentarme un momento.|I'm going to sit down for a moment.|Going to
+## 3
+👜|Me han robado la cartera.|My wallet has been stolen.|Passive
+🛂|He perdido mi pasaporte.|I have lost my passport.|Present perfect
+🚗|Ha habido un accidente en la carretera.|There has been an accident on the road.|Present perfect
+🧒|Vi a mi hijo por última vez hace diez minutos.|I last saw my son ten minutes ago.|Past simple
+🏠|Alguien entró en mi casa anoche.|Someone broke into my house last night.|Past simple
+🚶|Estaba caminando cuando me empujaron.|I was walking when someone pushed me.|Past continuous
+💊|Se desmayó y no ha despertado.|She fainted and hasn't woken up.|Present perfect
+🪪|¿Podría darme una copia de la denuncia?|Could you give me a copy of the police report?|Could you
+📞|Tiene que llamar al 911 inmediatamente.|You have to call 911 immediately.|Have to
+🚫|No debería moverlo hasta que llegue la ambulancia.|You shouldn't move him until the ambulance arrives.|Should
+🔍|¿Sabe si hay una farmacia de guardia cerca?|Do you know if there's an all-night pharmacy nearby?|Indirect question
+💳|Si cancelan mi tarjeta, no podré pagar el hotel.|If they cancel my card, I won't be able to pay the hotel.|Conditional
+🔥|Si suena la alarma, salga por la escalera.|If the alarm goes off, use the stairs.|Conditional
+🐝|Le picó una abeja y es alérgico.|A bee stung him and he's allergic.|Past simple
+🧳|Si hubiera cerrado la maleta, no me habrían robado.|If I had locked my suitcase, they wouldn't have robbed me.|Third conditional
+
+# interview|Job interview|La entrevista de trabajo|📝|--c19|event|
+## 1
+👋|Buenos días, vengo a la entrevista.|Good morning, I'm here for the interview.|To be
+🪪|Me llamo Laura Gómez.|My name is Laura Gómez.|To be
+💼|Soy contadora.|I am an accountant.|To be
+🎓|Tengo un título en administración.|I have a degree in business.|Present simple
+🗣️|Hablo español e inglés.|I speak Spanish and English.|Present simple
+💪|Soy muy responsable.|I am very responsible.|To be
+🤝|Me gusta trabajar en equipo.|I like working in a team.|Present simple
+📄|Aquí está mi currículum.|Here is my résumé.|To be
+⏰|Soy puntual.|I am punctual.|To be
+💻|Sé usar Excel.|I know how to use Excel.|Present simple
+🙂|Me gusta aprender cosas nuevas.|I like to learn new things.|Present simple
+🏢|Esta empresa es muy conocida.|This company is very well known.|To be
+❓|Tengo una pregunta.|I have a question.|Present simple
+📅|Estoy disponible el lunes.|I'm available on Monday.|To be
+🙏|Gracias por la oportunidad.|Thank you for the opportunity.|Greeting
+## 2
+🔍|Estoy buscando un nuevo reto.|I'm looking for a new challenge.|Present continuous
+💼|Actualmente estoy trabajando en un banco.|I'm currently working at a bank.|Present continuous
+🌱|Me gustaría crecer en esta empresa.|I would like to grow in this company.|Would like
+❓|¿Puedo hacerle una pregunta sobre el puesto?|Can I ask you a question about the position?|Can
+📈|Voy a terminar un curso de marketing en junio.|I'm going to finish a marketing course in June.|Going to
+🗓️|Puedo empezar inmediatamente.|I can start right away.|Can
+🏠|¿Se puede trabajar desde casa?|Can I work from home?|Can
+💰|Me gustaría saber el rango salarial.|I would like to know the salary range.|Would like
+🧑‍💻|Estoy aprendiendo a programar.|I'm learning to code.|Present continuous
+🤔|¿Puede explicarme cómo es un día normal?|Can you tell me what a normal day is like?|Can
+👥|¿Cuántas personas hay en el equipo?|How many people are on the team?|There are
+🚀|Voy a dar lo mejor de mí.|I'm going to give my best.|Going to
+✈️|¿Puedo viajar por trabajo si es necesario?|Can I travel for work if needed?|Can
+📞|¿Cuándo me van a llamar?|When are you going to call me?|Going to
+🙂|Me gustaría mucho formar parte de su equipo.|I would really like to be part of your team.|Would like
+## 3
+🏢|He trabajado en ventas durante cinco años.|I have worked in sales for five years.|Present perfect
+📊|En mi último trabajo aumenté las ventas un veinte por ciento.|In my last job, I increased sales by twenty percent.|Past simple
+👥|Dirigí un equipo de diez personas.|I managed a team of ten people.|Past simple
+🎯|Mi mayor logro ha sido abrir una nueva oficina.|My greatest achievement has been opening a new office.|Present perfect
+🔄|Dejé mi trabajo anterior porque quería crecer.|I left my previous job because I wanted to grow.|Past simple
+⚖️|Una vez tuve un conflicto con un cliente y lo resolví hablando.|Once I had a conflict with a client and I solved it by talking.|Past simple
+🧠|Mi punto débil es que a veces soy demasiado perfeccionista.|My weakness is that I'm sometimes too much of a perfectionist.|Present simple
+📚|Llevo dos años estudiando inglés por las noches.|I have been studying English at night for two years.|Present perfect continuous
+💼|Si me contratan, mejoraré el servicio al cliente.|If you hire me, I'll improve customer service.|Conditional
+🗺️|¿Podría contarme más sobre las oportunidades de crecimiento?|Could you tell me more about growth opportunities?|Could you
+❓|¿Sabe cuándo tomarán una decisión?|Do you know when you will make a decision?|Indirect question
+🏆|Fui elegida empleada del mes dos veces.|I was chosen employee of the month twice.|Passive
+✍️|Mientras trabajaba, terminé mi maestría.|While I was working, I finished my master's degree.|Past continuous
+🤝|Debería contratarme porque tengo experiencia y ganas.|You should hire me because I have experience and motivation.|Should
+🌟|Si tuviera la oportunidad, me encantaría liderar un proyecto.|If I had the opportunity, I would love to lead a project.|Second conditional
+
+# weather|Weather and seasons|El clima y las estaciones|🌦️|--c20||
+## 1
+☀️|Hace sol.|It's sunny.|To be
+🌧️|Está lloviendo.|It's raining.|Present continuous
+🥶|Hace frío.|It's cold.|To be
+🥵|Hace calor.|It's hot.|To be
+☁️|Está nublado.|It's cloudy.|To be
+💨|Hace viento.|It's windy.|To be
+❄️|Está nevando.|It's snowing.|Present continuous
+🌡️|¿Qué tiempo hace?|What's the weather like?|To be
+🌸|Me gusta la primavera.|I like spring.|Present simple
+🍂|El otoño es mi estación favorita.|Fall is my favorite season.|To be
+☃️|En invierno nieva mucho.|It snows a lot in winter.|Present simple
+🏖️|El verano es muy caluroso aquí.|Summer is very hot here.|To be
+🌈|Mira el arcoíris.|Look at the rainbow.|Imperative
+☂️|Lleva un paraguas.|Take an umbrella.|Imperative
+🌫️|Hay niebla.|It's foggy.|To be
+## 2
+📱|Estoy mirando el pronóstico del tiempo.|I'm checking the weather forecast.|Present continuous
+🌧️|Va a llover esta tarde.|It's going to rain this afternoon.|Going to
+🧥|Voy a ponerme el abrigo.|I'm going to put on my coat.|Going to
+⛅|Está empezando a despejarse.|It's starting to clear up.|Present continuous
+🌡️|La temperatura está bajando.|The temperature is dropping.|Present continuous
+🧣|¿Me prestas tu bufanda?|Can I borrow your scarf?|Can
+☀️|Me gustaría ir a la playa si hace sol.|I would like to go to the beach if it's sunny.|Would like
+❄️|Vamos a hacer un muñeco de nieve.|We're going to build a snowman.|Going to
+🌬️|El viento está soplando muy fuerte.|The wind is blowing very hard.|Present continuous
+🍁|Las hojas están cayendo de los árboles.|The leaves are falling from the trees.|Present continuous
+⛈️|¿Puedes cerrar las ventanas? Viene una tormenta.|Can you close the windows? A storm is coming.|Can
+🕶️|¿Puedes pasarme los lentes de sol?|Can you pass me my sunglasses?|Can
+🌷|Me gustaría ver las flores en primavera.|I would like to see the flowers in spring.|Would like
+🔥|Estoy temblando de frío.|I'm shivering.|Present continuous
+🏔️|Vamos a esquiar este invierno.|We're going to go skiing this winter.|Going to
+## 3
+🌧️|Ha llovido toda la semana.|It has rained all week.|Present perfect
+⛈️|Anoche hubo una tormenta muy fuerte.|There was a very strong storm last night.|Past simple
+🌨️|Ha estado nevando desde la mañana.|It has been snowing since this morning.|Present perfect continuous
+☀️|Si mañana hace sol, iremos de excursión.|If it's sunny tomorrow, we'll go hiking.|Conditional
+🌀|El huracán fue anunciado en las noticias.|The hurricane was announced on the news.|Passive
+🌡️|Nunca había hecho tanto calor en abril.|It had never been so hot in April.|Past perfect
+🚗|Estaba manejando cuando empezó a granizar.|I was driving when it started to hail.|Past continuous
+🧴|Deberías ponerte protector aunque esté nublado.|You should wear sunscreen even if it's cloudy.|Should
+🔍|¿Sabes si va a llover el fin de semana?|Do you know if it's going to rain this weekend?|Indirect question
+❄️|Si la temperatura baja de cero, el agua se congela.|If the temperature drops below zero, water freezes.|Zero conditional
+🛣️|Cerraron la carretera por la nieve.|They closed the road because of the snow.|Past simple
+🌍|El clima ha cambiado mucho en los últimos años.|The climate has changed a lot in recent years.|Present perfect
+🏠|Tenemos que quedarnos en casa por la tormenta.|We have to stay home because of the storm.|Have to
+☔|Si hubiera traído el paraguas, no me habría mojado.|If I had brought my umbrella, I wouldn't have gotten wet.|Third conditional
+🏝️|Si viviera en un lugar cálido, iría a la playa todos los días.|If I lived somewhere warm, I would go to the beach every day.|Second conditional
+
+# get|Uses of GET|Los usos de GET|🔑|--c21||
+## 1
+🏠|Llego a casa a las seis.|I get home at six.|Get + place
+🌅|Me levanto a las siete.|I get up at seven.|Phrasal verb
+🚕|Voy a buscar un taxi.|I'll get a taxi.|Get + noun
+📩|Recibo muchos correos.|I get a lot of emails.|Get + noun
+☕|¿Te traigo un café?|Can I get you a coffee?|Get + noun
+🚌|Súbete al autobús.|Get on the bus.|Phrasal verb
+🚗|Sube al carro.|Get in the car.|Phrasal verb
+🚪|¡Sal de aquí!|Get out of here!|Phrasal verb
+🚉|Bájate en la próxima parada.|Get off at the next stop.|Phrasal verb
+😴|Me canso rápido.|I get tired quickly.|Get + adjective
+🥶|Se está poniendo frío.|It's getting cold.|Get + adjective
+💡|¿Lo entiendes?|Do you get it?|Get + noun
+🛒|Compro pan cada día.|I get bread every day.|Get + noun
+🎒|Prepárate para la escuela.|Get ready for school.|Get + adjective
+🏫|¿Cómo llego a la escuela?|How do I get to the school?|Get + place
+## 2
+💼|Estoy buscando conseguir un trabajo nuevo.|I'm trying to get a new job.|Get + noun
+💍|Se van a casar en junio.|They're getting married in June.|Get + adjective
+🤒|Espero que te mejores pronto.|I hope you get better soon.|Get + adjective
+😠|Mi jefe se está enojando.|My boss is getting angry.|Get + adjective
+🗺️|Nos vamos a perder.|We're going to get lost.|Get + adjective
+🔙|Volveré a las ocho.|I'll get back at eight.|Phrasal verb
+👫|Me llevo bien con mis compañeros.|I get along with my coworkers.|Phrasal verb
+🎉|Vamos a reunirnos el sábado.|Let's get together on Saturday.|Phrasal verb
+🌙|Está oscureciendo.|It's getting dark.|Get + adjective
+👕|Me estoy vistiendo.|I'm getting dressed.|Get + adjective
+🚿|Voy a mojarme.|I'm going to get wet.|Get + adjective
+📞|¿Puedes contestar el teléfono?|Can you get the phone?|Get + noun
+🏃|¡Sube, que nos vamos!|Get in, we're leaving!|Phrasal verb
+📈|Las cosas están mejorando.|Things are getting better.|Get + adjective
+✈️|¿A qué hora llegas al aeropuerto?|What time do you get to the airport?|Get + place
+## 3
+💔|Me costó superar la ruptura.|It took me a long time to get over the breakup.|Phrasal verb
+🗑️|Tenemos que deshacernos de estos muebles viejos.|We need to get rid of this old furniture.|Phrasal verb
+💸|Nos las arreglamos con poco dinero.|We get by on very little money.|Phrasal verb
+📝|Por fin terminé todo el trabajo.|I finally got through all the work.|Phrasal verb
+😏|No te saldrás con la tuya.|You won't get away with it.|Phrasal verb
+🏖️|Necesito escaparme unos días.|I need to get away for a few days.|Phrasal verb
+📞|No pude comunicarme con ella.|I couldn't get through to her.|Phrasal verb
+⏰|Nunca encuentro el momento de ordenar el garaje.|I never get around to cleaning the garage.|Phrasal verb
+🗣️|Le cuesta hacerse entender.|He finds it hard to get his point across.|Phrasal verb
+💬|¿A qué te refieres?|What are you getting at?|Phrasal verb
+🚗|Salimos tarde por el tráfico.|We got stuck in traffic.|Get + adjective
+🎓|Empecemos ya con el proyecto.|Let's get started on the project.|Get + adjective
+😩|Esto me está deprimiendo.|This is getting me down.|Phrasal verb
+🧑‍🤝‍🧑|Nos reconciliamos después de la pelea.|We got back together after the fight.|Phrasal verb
+📚|Me estoy quedando atrás en clase.|I'm falling behind, I need to get ahead.|Phrasal verb
+# swearing|Swear words|Las palabrotas|🤬|--c32||
+## 1
+😩|¡Maldita sea!|Damn it!|Expression
+😕|¡Caramba!|Darn it!|Expression
+😱|¡Dios mío!|Oh my God!|Expression
+🙄|¿Qué demonios es esto?|What the heck is this?|To be
+💩|Esto es una porquería.|This is crap.|To be
+👎|Esto es un asco.|This sucks.|Present simple
+😒|Eres un idiota.|You're an idiot.|To be
+🤓|Mi jefe es un imbécil.|My boss is a jerk.|To be
+🤪|No seas tonto.|Don't be stupid.|Imperative
+🤫|¡Cállate!|Shut up!|Imperative
+🤷|¡Al diablo!|Screw it!|Expression
+⏰|¡Rayos, voy tarde!|Shoot, I'm late!|To be
+🍔|¡Me muero de hambre, caray!|I'm freaking starving!|Slang
+🌧️|¡Qué día tan asqueroso!|What a crappy day!|Expression
+🙅|¡Ni loco!|No freaking way!|Slang
+## 2
+🔥|¡Vete al infierno!|Go to hell!|Imperative
+😡|Me estás encabronando.|You're pissing me off.|Present continuous
+😤|Estoy bien encabronado.|I'm so pissed off.|To be
+🍑|Mueve el culo.|Move your ass.|Imperative
+🐂|¡Eso es una pendejada!|That's bullshit!|To be
+🙃|Me importa un bledo.|I don't give a damn.|Present simple
+🧠|¿Qué diablos estás haciendo?|What the hell are you doing?|Present continuous
+😫|Estoy harto de esta porquería.|I'm sick of this crap.|To be
+💸|Esto cuesta un ojo de la cara.|This costs a hell of a lot.|Present simple
+🥵|Hace un calor de mil demonios.|It's hot as hell.|To be
+🤡|No seas tan pendejo.|Don't be such a dumbass.|Imperative
+🤐|¿Te puedes callar de una vez?|Can you shut the hell up?|Can
+🙄|¿Puedes dejar de ser tan pesado?|Can you stop being a pain in the ass?|Can
+🎉|Va a ser una fiesta brutal.|It's going to be one hell of a party.|Going to
+☕|Me gustaría un maldito descanso.|I would like a damn break.|Would like
+## 3
+🔑|¡Mierda! Se me olvidaron las llaves.|Shit! I forgot my keys.|Past simple
+🤕|¡Carajo! Me pegué en la cabeza.|Fuck! I hit my head.|Past simple
+😠|Se portó como un cabrón.|He was a total asshole.|Past simple
+🐕|¡Hijo de puta!|Son of a bitch!|Expression
+🖕|¡Vete a la mierda!|Fuck off!|Phrasal verb
+😲|¡Puta madre!|Holy shit!|Expression
+🤯|La cagué por completo.|I've fucked it all up.|Present perfect
+📱|¿Quién carajo se llevó mi celular?|Who the fuck took my phone?|Past simple
+🚫|Nunca he visto una mierda así.|I've never seen shit like this.|Present perfect
+🌧️|Si llueve mañana, estamos jodidos.|If it rains tomorrow, we're screwed.|Conditional
+📞|Si me vuelve a llamar, lo mandaré a la mierda.|If he calls me again, I'll tell him to fuck off.|Conditional
+🗯️|¿Podrías dejar de decir pendejadas?|Could you stop talking shit?|Could you
+🧾|Ese cabrón no me ha pagado.|That bastard hasn't paid me.|Present perfect
+😵|Estaba hecho una mierda.|I was fucking exhausted.|Past simple
+🚗|Ese pendejo casi me atropella.|That dickhead almost hit me.|Past simple
+# frequency|Frequency words|Las palabras de frecuencia|🔁|--c33||
+## 1
+⏰|Siempre me levanto a las siete.|I always get up at seven.|Frequency adverb
+☕|Normalmente desayuno café.|I usually have coffee for breakfast.|Frequency adverb
+🚌|A menudo voy en autobús.|I often go by bus.|Frequency adverb
+🍕|A veces comemos pizza.|We sometimes eat pizza.|Frequency adverb
+🚭|Nunca fumo.|I never smoke.|Frequency adverb
+😊|Ella siempre está contenta.|She is always happy.|Frequency adverb
+⏳|Él nunca llega tarde.|He is never late.|Frequency adverb
+🌧️|En abril llueve a menudo.|It often rains in April.|Frequency adverb
+📺|No veo la tele a menudo.|I don't often watch TV.|Frequency adverb
+🏋️|Voy al gimnasio todos los días.|I go to the gym every day.|Time expression
+🧹|Limpio la casa todos los sábados.|I clean the house every Saturday.|Time expression
+❓|¿Siempre comes aquí?|Do you always eat here?|Frequency adverb
+🐶|Mi perro normalmente duerme en el sofá.|My dog usually sleeps on the sofa.|Frequency adverb
+🧒|Los niños están a menudo cansados.|The kids are often tired.|Frequency adverb
+📞|Mi madre me llama todas las noches.|My mom calls me every night.|Time expression
+## 2
+❓|¿Con qué frecuencia vas al cine?|How often do you go to the movies?|How often
+🎬|Voy al cine una vez al mes.|I go to the movies once a month.|Time expression
+🏊|Nado dos veces por semana.|I swim twice a week.|Time expression
+💊|Toma esta pastilla tres veces al día.|Take this pill three times a day.|Imperative
+🍰|Casi nunca como dulces.|I hardly ever eat sweets.|Frequency adverb
+🚗|Rara vez manejo de noche.|I rarely drive at night.|Frequency adverb
+🌙|Normalmente no me acuesto tarde.|I don't usually go to bed late.|Frequency adverb
+🏃|Este mes estoy corriendo todas las mañanas.|I'm running every morning this month.|Present continuous
+😤|¡Siempre te estás quejando!|You're always complaining!|Present continuous
+📅|Puedes llamarme cuando quieras.|You can call me anytime.|Can
+🎸|Voy a practicar todos los días.|I'm going to practice every day.|Going to
+🧳|Viajamos cada dos semanas.|We travel every other week.|Time expression
+☀️|En verano, a menudo vamos a la playa.|In summer, we often go to the beach.|Frequency adverb
+🍷|Me gustaría salir más a menudo.|I would like to go out more often.|Would like
+⏱️|El autobús pasa cada diez minutos.|The bus comes every ten minutes.|Time expression
+## 3
+✈️|¿Alguna vez has estado en Londres?|Have you ever been to London?|Present perfect
+🍣|Nunca he probado el sushi.|I've never tried sushi.|Present perfect
+🏡|Siempre he querido vivir en el campo.|I've always wanted to live in the countryside.|Present perfect
+🧒|De niño, solía jugar en la calle.|As a kid, I used to play in the street.|Used to
+📚|Antes leía mucho más.|I used to read a lot more.|Used to
+☎️|Ayer me llamó tres veces.|She called me three times yesterday.|Past simple
+🎄|En Navidad siempre íbamos a casa de mi abuela.|We always went to my grandma's at Christmas.|Past simple
+😴|En ese hotel casi nunca dormía bien.|I hardly ever slept well in that hotel.|Past simple
+🏃|Últimamente he estado corriendo mucho.|I've been running a lot lately.|Present perfect continuous
+🍕|Esta semana hemos comido pizza dos veces.|We've had pizza twice this week.|Present perfect
+🚲|Normalmente iba al trabajo en bici.|I usually rode my bike to work.|Past simple
+💬|¿Con qué frecuencia lo veías?|How often did you see him?|Past simple
+🌧️|Si llueve, normalmente me quedo en casa.|If it rains, I usually stay home.|Zero conditional
+💪|Si tuviera más tiempo, iría al gimnasio más a menudo.|If I had more time, I would go to the gym more often.|Second conditional
+🔁|Es la primera vez que vengo aquí.|It's the first time I've been here.|Present perfect

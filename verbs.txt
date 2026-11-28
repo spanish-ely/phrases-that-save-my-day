@@ -1,0 +1,455 @@
+accept|accepted|accepted|aceptar|the offer||
+add|added|added|añadir|some salt||
+agree|agreed|agreed|estar de acuerdo|with you|s|
+arrive|arrived|arrived|llegar|at the station||
+ask|asked|asked|preguntar / pedir|a question||
+bake|baked|baked|hornear|bread||
+bleed|bled|bled|sangrar|a lot||
+block|blocked|blocked|bloquear|the door||
+board|boarded|boarded|embarcar / subir a|the plane||
+book|booked|booked|reservar|a hotel room||
+borrow|borrowed|borrowed|pedir prestado|a pencil||
+break|broke|broken|romper|the glass||
+breathe|breathed|breathed|respirar|slowly||
+bring|brought|brought|traer|some water||
+build|built|built|construir|a sandcastle||
+buy|bought|bought|comprar|some bread||
+call|called|called|llamar|my mom||
+cancel|canceled|canceled|cancelar|the reservation||
+carry|carried|carried|llevar (encima)|my ID||
+celebrate|celebrated|celebrated|celebrar|my birthday||
+change|changed|changed|cambiar|my ticket||
+charge|charged|charged|cargar / cobrar|my phone||
+check|checked|checked|revisar|my email||
+check in|checked in|checked in|registrarse (hotel, vuelo)|at the hotel||
+check out|checked out|checked out|dejar el hotel / sacar (un libro)|of the hotel||
+choose|chose|chosen|elegir|a color||
+cite|cited|cited|citar|my sources||
+clean|cleaned|cleaned|limpiar|the kitchen||
+close|closed|closed|cerrar|the window||
+come|came|come|venir / llegar|to class||
+consider|considered|considered|considerar|other options||
+cook|cooked|cooked|cocinar|dinner||
+cough|coughed|coughed|toser|a lot||
+crash|crashed|crashed|fallar (un sistema) / chocar|||The computer
+cross|crossed|crossed|cruzar|the street||
+cut|cut|cut|cortar|the bread|d|
+decide|decided|decided|decidir|to stay home||
+declare|declared|declared|declarar|my purchases||
+delay|delayed|delayed|retrasar|the flight||The airline
+deliver|delivered|delivered|entregar / repartir|packages||
+do|did|done|hacer|my homework||
+drink|drank|drunk|beber|water||
+drop|dropped|dropped|dejar caer|my phone|d|
+eat|ate|eaten|comer|fish||
+exceed|exceeded|exceeded|superar|the target||
+expire|expired|expired|caducar / vencer|||The milk
+explain|explained|explained|explicar|the lesson||
+fail|failed|failed|reprobar / fallar|the exam||
+faint|fainted|fainted|desmayarse|||
+fall|fell|fallen|caer(se)|asleep on the sofa||
+feed|fed|fed|dar de comer|the cat||
+feel|felt|felt|sentir(se)|better||
+find|found|found|encontrar|my keys||
+finish|finished|finished|terminar|my homework||
+fix|fixed|fixed|arreglar|the computer||
+fly|flew|flown|volar|a kite||
+follow|followed|followed|seguir|the map||
+forget|forgot|forgotten|olvidar|my keys|d|
+get|got|gotten|conseguir / llegar / ponerse|a taxi|d|
+get off|got off|gotten off|bajarse|the bus|d|
+give|gave|given|dar|a gift||
+go|went|gone|ir|to the park||
+graduate|graduated|graduated|graduarse|from college||
+grow|grew|grown|crecer|very fast||
+hand in|handed in|handed in|entregar|my homework||
+have|had|had|tener / tomar (comida)|lunch||
+hear|heard|heard|oír|the music|s|
+help|helped|helped|ayudar|my friend||
+hire|hired|hired|contratar|a new employee||
+hit|hit|hit|golpear / acertar|the ball|d|
+hold|held|held|sostener / celebrar (un evento)|the baby||
+hurt|hurt|hurt|lastimar / doler|my back||
+improve|improved|improved|mejorar|my English||
+include|included|included|incluir|the tip||
+increase|increased|increased|aumentar|the price||
+introduce|introduced|introduced|presentar (a alguien)|my friend||
+join|joined|joined|unirse a|the team||
+juggle|juggled|juggled|hacer malabares|three balls||
+jump|jumped|jumped|saltar|into the pool||
+keep|kept|kept|guardar / mantener|the receipt||
+know|knew|known|saber / conocer|the answer|s|
+land|landed|landed|aterrizar|in Madrid||
+launch|launched|launched|lanzar|a new product||
+lead|led|led|liderar / dirigir|the team||
+learn|learned|learned|aprender|English||
+leave|left|left|salir / dejar / irse|the office||
+let|let|let|dejar / permitir|the dog play|d|
+like|liked|liked|gustar|coffee|s|
+live|lived|lived|vivir|in the city||
+lock|locked|locked|cerrar con llave|the door||
+look|looked|looked|mirar|at the map||
+look for|looked for|looked for|buscar|my keys||
+lose|lost|lost|perder|my keys||
+love|loved|loved|encantar / amar|this city|s|
+make|made|made|hacer / preparar|a cake||
+manage|managed|managed|dirigir / gestionar|a team||
+meet|met|met|conocer / reunirse con|new people||
+message|messaged|messaged|enviar un mensaje a|my friend||
+miss|missed|missed|perder (un transporte) / extrañar|the bus||
+move|moved|moved|mover / mudarse|the table||
+need|needed|needed|necesitar|help|s|
+negotiate|negotiated|negotiated|negociar|the price||
+open|opened|opened|abrir|the door||
+order|ordered|ordered|pedir (comida, productos)|a pizza||
+overcharge|overcharged|overcharged|cobrar de más|customers||The hotel
+paint|painted|painted|pintar|the wall||
+park|parked|parked|estacionar|the car||
+pass|passed|passed|aprobar / pasar|the exam||
+pay|paid|paid|pagar|the check||
+pet|petted|petted|acariciar|the dog|d|
+pick up|picked up|picked up|recoger|the kids||
+plan|planned|planned|planear|a trip|d|
+plant|planted|planted|plantar|a tree||
+play|played|played|jugar / tocar (música)|soccer||
+prepare|prepared|prepared|preparar|a report||
+prescribe|prescribed|prescribed|recetar|medicine||The doctor
+present|presented|presented|presentar (exponer)|my project||
+print|printed|printed|imprimir|the document||
+promote|promoted|promoted|ascender / promocionar|employees||The company
+push|pushed|pushed|empujar|the door||
+put|put|put|poner|the keys on the table|d|
+rain|rained|rained|llover|||It
+read|read|read|leer|a book||
+recommend|recommended|recommended|recomendar|a restaurant||
+reduce|reduced|reduced|reducir|costs||
+rent|rented|rented|alquilar|a car||
+repeat|repeated|repeated|repetir|the question||
+research|researched|researched|investigar|the topic||
+rest|rested|rested|descansar|at home||
+return|returned|returned|devolver / regresar|the book||
+ride|rode|ridden|montar / subirse a|a bike||
+ring|rang|rung|sonar|||The bell
+rise|rose|risen|subir (de nivel)|||The water
+rob|robbed|robbed|robar (a alguien)|tourists|d|A thief
+run|ran|run|correr|in the park|d|
+run out of|ran out of|run out of|quedarse sin|milk|d|
+say|said|said|decir|hello||
+scream|screamed|screamed|gritar|loudly||
+see|saw|seen|ver|the sea|s|
+sell|sold|sold|vender|fruit||
+send|sent|sent|enviar|an email||
+share|shared|shared|compartir|a dessert||
+show|showed|shown|mostrar|my passport||
+sign|signed|signed|firmar|the contract||
+sign up|signed up|signed up|inscribirse|for the class||
+sing|sang|sung|cantar|a song||
+sit|sat|sat|sentarse|by the window|d|
+sleep|slept|slept|dormir|well||
+smoke|smoked|smoked|fumar|||
+snorkel|snorkeled|snorkeled|hacer snorkel|near the rocks||
+solve|solved|solved|resolver|the problem||
+speak|spoke|spoken|hablar|English||
+spell|spelled|spelled|deletrear|my name||
+spend|spent|spent|gastar / pasar (tiempo)|money||
+stand|stood|stood|estar de pie|in line||
+start|started|started|empezar|the class||
+stay|stayed|stayed|quedarse / alojarse|at a hotel||
+steal|stole|stolen|robar (algo)|wallets||A thief
+sting|stung|stung|picar (un insecto)|people||A bee
+stop|stopped|stopped|parar / dejar de|the car|d|
+study|studied|studied|estudiar|English||
+submit|submitted|submitted|entregar / enviar|the report|d|
+sum up|summed up|summed up|resumir|the meeting|d|
+sunbathe|sunbathed|sunbathed|tomar el sol|on the beach||
+surf|surfed|surfed|surfear|big waves||
+swim|swam|swum|nadar|in the sea|d|
+take|took|taken|tomar / llevar|a taxi||
+talk|talked|talked|hablar|to my friend||
+tell|told|told|decir / contar|the truth||
+thank|thanked|thanked|agradecer|my teacher||
+think|thought|thought|pensar / creer|about the trip||
+throw|threw|thrown|tirar / lanzar|the ball||
+tidy|tidied|tidied|ordenar|my room||
+translate|translated|translated|traducir|this text||
+travel|traveled|traveled|viajar|by train||
+try|tried|tried|probar / intentar|new food||
+turn|turned|turned|girar|left||
+turn off|turned off|turned off|apagar|the light||
+twist|twisted|twisted|torcer(se)|my ankle||
+understand|understood|understood|entender|the lesson|s|
+use|used|used|usar|my phone||
+validate|validated|validated|validar|my ticket||
+visit|visited|visited|visitar|my family||
+wait|waited|waited|esperar|for the bus||
+wake|woke|woken|despertar(se)|up early||
+walk|walked|walked|caminar|to school||
+want|wanted|wanted|querer|a coffee|s|
+wash|washed|washed|lavar|the dishes||
+watch|watched|watched|ver (mirar)|a movie||
+water|watered|watered|regar|the plants||
+wear|wore|worn|llevar puesto / usar|sunglasses||
+weigh|weighed|weighed|pesar|the suitcase||
+win|won|won|ganar|the game|d|
+wish|wished|wished|desear|you luck||
+work|worked|worked|trabajar|from home||
+write|wrote|written|escribir|an email||
+train|trained|trained|formar / entrenar|new employees||
+enjoy|enjoyed|enjoyed|disfrutar|the trip||
+hurry up|hurried up|hurried up|darse prisa|||
+hail|hailed|hailed|parar (un taxi)|a cab||
+hop on|hopped on|hopped on|subirse (rápido)|the bus|d|
+hop off|hopped off|hopped off|bajarse (rápido)|the bus|d|
+drop off|dropped off|dropped off|dejar (a alguien en un sitio)|the kids at school|d|
+catch|caught|caught|atrapar / tomar (un transporte)|the train||
+kick|kicked|kicked|patear|the ball||
+soak up|soaked up|soaked up|absorber / disfrutar|the sun||
+chill out|chilled out|chilled out|relajarse|at home||
+fasten|fastened|fastened|abrocharse|my seat belt||
+raise|raised|raised|levantar|my hand||
+skip|skipped|skipped|saltarse|class|d|
+burn|burned|burned|quemar|the toast||
+pull|pulled|pulled|tirar de / jalar|the door||
+nail|nailed|nailed|clavar / bordar (hacer perfecto)|the presentation||
+wrap up|wrapped up|wrapped up|terminar / concluir|the meeting|d|
+follow up|followed up|followed up|hacer seguimiento|with the client||
+set up|set up|set up|organizar / montar|a meeting|d|
+reach|reached|reached|alcanzar / llegar a|an agreement||
+smell|smelled|smelled|oler|the flowers||
+stretch|stretched|stretched|estirar|my legs||
+treat|treated|treated|invitar / darse un gusto|my friends||
+pack|packed|packed|empacar|my suitcase||
+unpack|unpacked|unpacked|deshacer (la maleta)|my suitcase||
+relax|relaxed|relaxed|relajarse|on the weekend||
+dial|dialed|dialed|marcar (un número)|the number||
+unwind|unwound|unwound|desconectar / relajarse|after work||
+point|pointed|pointed|señalar|at the map||
+watch out|watched out|watched out|tener cuidado|for cars||
+mind|minded|minded|tener cuidado con / importar|the gap||
+pay attention|paid attention|paid attention|prestar atención|to the teacher||
+quiet down|quieted down|quieted down|calmarse / hacer silencio|||
+catch up|caught up|caught up|ponerse al día|with my friends||
+go over|went over|gone over|repasar|my notes|p|
+brainstorm|brainstormed|brainstormed|hacer una lluvia de ideas|new ideas||
+network|networked|networked|hacer contactos|at events||
+major|majored|majored|especializarse (en la universidad)|in biology||
+get back to|got back to|gotten back to|responder / volver a contactar|the client|d|
+cc|cc'd|cc'd|poner en copia|my boss||
+circle back|circled back|circled back|retomar (un tema)|to this topic||
+interrupt|interrupted|interrupted|interrumpir|the meeting||
+split|split|split|dividir / pagar a medias|the bill|d|
+grab|grabbed|grabbed|agarrar / tomar algo rápido|a coffee|d|
+cost|cost|cost|costar|a lot||This phone
+touch down|touched down|touched down|aterrizar|||The plane
+scare|scared|scared|asustar|my sister||
+snow|snowed|snowed|nevar|||It
+blow|blew|blown|soplar|||The wind
+freeze|froze|frozen|congelar(se)|||The water
+pour|poured|poured|llover a cántaros / servir|||It
+drizzle|drizzled|drizzled|lloviznar|||It
+clear up|cleared up|cleared up|despejarse|||The sky
+shiver|shivered|shivered|temblar (de frío)|in the cold||
+ski|skied|skied|esquiar|in the mountains||
+hike|hiked|hiked|hacer senderismo|in the mountains||
+announce|announced|announced|anunciar|the news||
+drive|drove|driven|manejar|to work||
+come out|came out|come out|salir (el sol)|||The sun
+save|saved|saved|ahorrar / guardar|money||
+avoid|avoided|avoided|evitar|the traffic||
+receive|received|received|recibir|an email||
+foresee|foresaw|foreseen|prever|the problem||
+escape|escaped|escaped|escaparse|from the zoo||The lion
+sprain|sprained|sprained|torcerse (un esguince)|my ankle||
+restock|restocked|restocked|reponer|the shelves||
+wonder|wondered|wondered|preguntarse|about the future||
+remember|remembered|remembered|recordar|your name|s|
+postpone|postponed|postponed|aplazar|the meeting||
+extend|extended|extended|ampliar / extender|the deadline||
+realize|realized|realized|darse cuenta|the mistake|s|
+fight|fought|fought|luchar|the fire||
+happen|happened|happened|pasar / ocurrir|||Something
+expect|expected|expected|esperar (prever)|good news||
+affect|affected|affected|afectar|the city||The storm
+believe|believed|believed|creer|the story|s|
+become|became|become|convertirse en / llegar a ser|a doctor||
+discuss|discussed|discussed|discutir / tratar|the plan||
+iron|ironed|ironed|planchar|my shirt||
+install|installed|installed|instalar|the app||
+cause|caused|caused|causar|problems||
+hang|hung|hung|colgar|the clothes||
+calm down|calmed down|calmed down|calmar(se)|||
+grow up|grew up|grown up|crecer (hacerse mayor)|in a small town||
+run into|ran into|run into|encontrarse con (por casualidad)|an old friend|d|
+meet up|met up|met up|verse / juntarse|with friends||
+date|dated|dated|salir con (alguien)|a nice person||
+lie|lay|lain|estar tumbado|on the sofa||
+attend|attended|attended|atender / asistir|the patient||
+found|founded|founded|fundar|a company||
+bind|bound|bound|encuadernar / atar|the book||
+recover|recovered|recovered|recuperarse|quickly||
+interview|interviewed|interviewed|entrevistar|candidates||
+get up|got up|gotten up|levantarse|early|d|
+get in|got in|gotten in|entrar / subir (a un carro)|the car|d|
+get out|got out|gotten out|salir / bajar (de un carro)|of the car|d|
+get on|got on|gotten on|subir (a un bus, tren, avión)|the bus|d|
+get back|got back|gotten back|volver / regresar|home|d|
+get along|got along|gotten along|llevarse bien|with my sister|d|
+get together|got together|gotten together|reunirse|with friends|d|
+get over|got over|gotten over|superar / recuperarse de|the flu|d|
+get by|got by|gotten by|arreglárselas|on a small salary|d|
+get through|got through|gotten through|superar / terminar / comunicarse|the exam|d|
+get away|got away|gotten away|escaparse / irse de vacaciones|for the weekend|d|
+get around to|got around to|gotten around to|encontrar tiempo para|cleaning the garage|d|
+get across|got across|gotten across|hacerse entender / transmitir|my idea|d|
+get at|got at|gotten at|insinuar / querer decir|something|d|
+get down|got down|gotten down|deprimir / bajar|from the tree|d|
+get ahead|got ahead|gotten ahead|progresar / salir adelante|in life|d|
+get rid of|got rid of|gotten rid of|deshacerse de|old clothes|d|
+take off|took off|taken off|quitarse / despegar|my jacket|p|
+take out|took out|taken out|sacar / invitar a salir|the trash|p|
+take back|took back|taken back|devolver / retirar (lo dicho)|the shirt|p|
+take up|took up|taken up|empezar (un hobby) / ocupar|yoga|p|
+take after|took after|taken after|parecerse a (un familiar)|my mother|p|
+take care of|took care of|taken care of|cuidar de|my little sister|p|
+take apart|took apart|taken apart|desmontar|the old radio|p|
+take down|took down|taken down|apuntar / quitar (de la pared)|the notes|p|
+take on|took on|taken on|asumir / contratar|more work|p|
+take over|took over|taken over|hacerse cargo / absorber|the company|p|
+take in|took in|taken in|asimilar / ajustar (ropa) / engañar|the information|p|
+take to|took to|taken to|adaptarse a / encariñarse con|the new city|p|
+take aback|took aback|taken aback|sorprender / desconcertar|everyone|p|The news
+put on|put on|put on|ponerse (ropa) / organizar|my coat|pd|
+put away|put away|put away|guardar|my clothes|pd|
+put back|put back|put back|devolver a su sitio|the book|pd|
+put down|put down|put down|dejar / menospreciar / apuntar|the phone|pd|
+put out|put out|put out|apagar (fuego) / causar molestias|the fire|pd|
+put off|put off|put off|aplazar / quitar las ganas|the meeting|pd|
+put up|put up|put up|montar / alojar / subir (precios)|the tent|pd|
+put through|put through|put through|pasar (una llamada) / pagar estudios|the call|pd|
+put together|put together|put together|montar / armar|the furniture|pd|
+put up with|put up with|put up with|aguantar / soportar|the noise|pd|
+put aside|put aside|put aside|apartar / ahorrar|some money|pd|
+put forward|put forward|put forward|proponer / adelantar|an idea|pd|
+put in|put in|put in|meter (horas) / presentar|a lot of hours|pd|
+put across|put across|put across|transmitir (ideas)|my ideas|pd|
+go out|went out|gone out|salir (de fiesta) / apagarse|on Fridays|p|
+go back|went back|gone back|volver|home|p|
+go ahead|went ahead|gone ahead|adelante / seguir adelante|with the plan|p|
+go away|went away|gone away|irse / desaparecer|for the weekend|p|
+go up|went up|gone up|subir|the stairs|p|
+go down|went down|gone down|bajar|the stairs|p|
+go off|went off|gone off|sonar (alarma) / explotar / estropearse||p|The alarm
+go on|went on|gone on|continuar / pasar|talking|p|
+go with|went with|gone with|combinar con / ir con|everything|p|
+go through|went through|gone through|pasar por / revisar|a hard time|p|
+go without|went without|gone without|pasar sin|coffee|p|
+go along with|went along with|gone along with|aceptar / seguir la corriente|the plan|p|
+go back on|went back on|gone back on|faltar a (la palabra)|my word|p|
+go for|went for|gone for|elegir / ir a por|the fish|p|
+go about|went about|gone about|abordar / hacer algo|it|p|
+go into|went into|gone into|entrar en (detalles, un negocio)|details|p|
+go under|went under|gone under|quebrar / hundirse||p|The company
+come in|came in|come in|entrar / pasar|the house|p|
+come back|came back|come back|volver|home|p|
+come up|came up|come up|salir (el sol, un tema)|in conversation|p|
+come down|came down|come down|bajar|the stairs|p|
+come on|came on|come on|¡vamos! / encenderse||p|
+come over|came over|come over|pasarse (por casa)|to my house|p|
+come up with|came up with|come up with|ocurrírsele / idear|a plan|p|
+come across|came across|come across|encontrarse con / parecer|an old photo|p|
+come down with|came down with|come down with|caer enfermo de|a cold|p|
+come along|came along|come along|acompañar / avanzar|with us|p|
+come around|came around|come around|volver en sí / cambiar de opinión||p|
+come to|came to|come to|llegar a (un acuerdo) / ascender a|an agreement|p|
+come into|came into|come into|heredar / entrar en|some money|p|
+come down on|came down on|come down on|regañar con dureza|the kids|p|
+come round|came round|come round|aceptar (una idea) / pasarse|to the idea|p|
+come up against|came up against|come up against|toparse con|a problem|p|
+come down to|came down to|come down to|reducirse a|money|p|
+come forward|came forward|come forward|ofrecerse / presentarse|to help|p|
+come up to|came up to|come up to|acercarse a|me|p|
+come together|came together|come together|unirse / encajar|as a team|p|
+come off|came off|come off|despegarse / salir bien||p|The button
+come by|came by|come by|conseguir / pasarse por|the office|p|
+look at|looked at|looked at|mirar|the board|p|
+look up|looked up|looked up|buscar (información)|the word|p|
+look after|looked after|looked after|cuidar|my brother|p|
+look out|looked out|looked out|tener cuidado||p|
+look like|looked like|looked like|parecerse a / parecer|my mother|ps|
+look back|looked back|looked back|mirar atrás / recordar|on my childhood|p|
+look around|looked around|looked around|dar una vuelta / mirar alrededor|the city|p|
+look forward to|looked forward to|looked forward to|tener ganas de|the weekend|p|
+look into|looked into|looked into|investigar|the problem|p|
+look over|looked over|looked over|revisar|the report|p|
+look up to|looked up to|looked up to|admirar|my grandmother|p|
+look down on|looked down on|looked down on|menospreciar|other people|p|
+look through|looked through|looked through|hojear / revisar|the files|p|
+look on|looked on|looked on|mirar sin intervenir||p|
+look in on|looked in on|looked in on|pasar a ver a|my dad|p|
+look beyond|looked beyond|looked beyond|mirar más allá de|the price|p|
+look out for|looked out for|looked out for|estar pendiente de / cuidar|my friends|p|
+turn on|turned on|turned on|encender|the light|p|
+turn up|turned up|turned up|subir (volumen) / aparecer|the volume|p|
+turn down|turned down|turned down|bajar (volumen) / rechazar|the offer|p|
+turn around|turned around|turned around|darse la vuelta / dar un giro||p|
+turn back|turned back|turned back|dar la vuelta / regresar||p|
+turn into|turned into|turned into|convertirse en|a butterfly|p|
+turn out|turned out|turned out|resultar / salir (bien o mal)|well|p|It
+turn in|turned in|turned in|entregar / irse a dormir|my homework|p|
+turn to|turned to|turned to|recurrir a / ir a (una página)|my family|p|
+turn over|turned over|turned over|dar la vuelta / pasar (a otro) / facturar|the page|p|
+turn against|turned against|turned against|ponerse en contra de|his friends|p|
+turn away|turned away|turned away|rechazar / no dejar entrar|customers|p|
+give up|gave up|given up|rendirse / dejar (un hábito)|smoking|p|
+give back|gave back|given back|devolver|the money|p|
+give in|gave in|given in|ceder / entregar|to pressure|p|
+give away|gave away|given away|regalar / revelar|my old clothes|p|
+give out|gave out|given out|repartir / agotarse|flyers|p|
+give off|gave off|given off|desprender (olor, calor)|a smell|p|The flowers
+give way|gave way|given way|ceder (el paso) / hundirse|to pedestrians|p|
+make up|made up|made up|inventar / reconciliarse / formar|a story|p|
+make out|made out|made out|distinguir / entender / extender (un cheque)|the words|p|
+make up for|made up for|made up for|compensar|lost time|p|
+make off with|made off with|made off with|huir con|the money|p|
+make for|made for|made for|dirigirse a|the exit|p|
+make do with|made do with|made do with|apañarse con|what we have|p|
+make good on|made good on|made good on|cumplir (una promesa)|my promise|p|
+break down|broke down|broken down|averiarse / derrumbarse / desglosar||p|The car
+break up|broke up|broken up|romper (una relación) / terminar|with my boyfriend|p|
+break into|broke into|broken into|entrar a robar / irrumpir en|a house|p|A thief
+break in|broke in|broken in|entrar a la fuerza / interrumpir / amoldar|my new shoes|p|
+break out|broke out|broken out|estallar / declararse / escaparse||p|A fire
+break off|broke off|broken off|romper (un compromiso) / suspender|the talks|p|
+break through|broke through|broken through|lograr un avance / atravesar|the clouds|p|The sun
+break away|broke away|broken away|separarse|from the group|p|
+break out of|broke out of|broken out of|escaparse de / salir de|my routine|p|
+run away|ran away|run away|escaparse / huir|from home|pd|
+run over|ran over|run over|atropellar / pasarse (de tiempo)|a cat|p|A car
+run out|ran out|run out|acabarse / vencer||p|The milk
+run through|ran through|run through|repasar|the plan|pd|
+run for|ran for|run for|presentarse (a un cargo)|mayor|pd|
+run up|ran up|run up|acumular (deudas, facturas)|a big bill|pd|
+run around|ran around|run around|corretear / ir de aquí para allá|all day|pd|
+run off|ran off|run off|irse corriendo / fugarse / sacar copias|with the money|pd|
+run down|ran down|run down|agotarse / criticar||p|The battery
+run by|ran by|run by|consultar algo con alguien|my boss|pd|
+run across|ran across|run across|encontrarse por casualidad|an old letter|pd|
+run against|ran against|run against|ir en contra / presentarse contra|the president|pd|
+suck|sucked|sucked|ser un asco / chupar|at math||
+screw|screwed|screwed|fregar / joder (vulgar)|it||
+screw up|screwed up|screwed up|cagarla / estropear|the exam||
+piss off|pissed off|pissed off|encabronar / largarse (vulgar)|my boss||
+swear|swore|sworn|decir palabrotas / jurar|a lot||
+fuck|fucked|fucked|coger / joder (muy vulgar)|it||
+fuck off|fucked off|fucked off|largarse (muy vulgar)|||
+fuck up|fucked up|fucked up|cagarla (muy vulgar)|everything||
+shut up|shut up|shut up|callarse|||
+shut|shut|shut|cerrar|the door|d|
+kid|kidded|kidded|bromear / tomar el pelo|you|d|
+complain|complained|complained|quejarse|about the noise||
+practice|practiced|practiced|practicar|the piano||
+admit|admitted|admitted|admitir|my mistake|d|
+listen to|listened to|listened to|escuchar|music||
+depend on|depended on|depended on|depender de|the weather|s|It
+kiss|kissed|kissed|besar|my girlfriend||
+laugh at|laughed at|laughed at|reírse de|my jokes||

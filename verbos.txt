@@ -1,0 +1,385 @@
+# Verbos españoles extra: infinitivo|significado en inglés (se suman a los que salen de verbs.txt)
+ser|be (permanent: identity, origin, time)
+estar|be (temporary: location, state)
+haber|have (auxiliary) · hay = there is / there are
+ir|go
+irse|leave, go away
+tener|have
+hacer|do, make
+poder|can, be able to
+querer|want, love
+decir|say, tell
+dar|give
+ver|see, watch
+saber|know (facts), know how to
+conocer|know (people, places), meet
+venir|come
+poner|put
+ponerse|put on (clothes), become
+salir|go out, leave
+llegar|arrive
+pasar|pass, happen, spend (time)
+deber|must, should, owe
+parecer|seem, look like
+quedar|be left, fit, arrange to meet
+quedarse|stay
+creer|believe, think
+llevar|take, carry, wear
+dejar|leave, let, allow
+seguir|follow, keep (doing), continue
+encontrar|find
+llamar|call
+llamarse|be called (me llamo = my name is)
+pensar|think
+volver|return, come back
+conocer|know, meet
+vivir|live
+sentir|feel, be sorry
+sentirse|feel (sick, happy…)
+mirar|look at, watch
+contar|count, tell
+empezar|start, begin
+esperar|wait, hope, expect
+buscar|look for
+entrar|enter, go in
+trabajar|work
+escribir|write
+perder|lose, miss
+entender|understand
+pedir|ask for, order
+recibir|receive, get
+recordar|remember
+terminar|finish
+abrir|open
+cerrar|close
+leer|read
+caer|fall
+caerse|fall down
+cambiar|change
+oír|hear
+acabar|finish · acabar de = have just
+ganar|win, earn
+traer|bring
+morir|die
+aceptar|accept
+explicar|explain
+preguntar|ask
+tocar|touch, play (an instrument)
+estudiar|study
+nacer|be born
+correr|run
+pagar|pay
+ayudar|help
+gustar|like (me gusta = I like)
+encantar|love (me encanta = I love)
+importar|matter, mind (no me importa = I don't care)
+doler|hurt (me duele = it hurts)
+interesar|interest (me interesa = I'm interested)
+jugar|play (a game, a sport)
+escuchar|listen to
+ofrecer|offer
+descubrir|discover
+levantar|lift, raise
+levantarse|get up
+acostarse|go to bed
+despertarse|wake up
+ducharse|take a shower
+bañarse|take a bath, swim
+vestirse|get dressed
+sentarse|sit down
+lavarse|wash (yourself)
+cepillarse|brush (teeth, hair)
+peinarse|comb your hair
+quitarse|take off (clothes)
+preocuparse|worry
+enojarse|get angry
+casarse|get married
+divorciarse|get divorced
+mudarse|move (house)
+equivocarse|make a mistake, be wrong
+acordarse|remember
+olvidarse|forget
+darse|realize (darse cuenta)
+irse|leave
+relajarse|relax
+quejarse|complain
+reírse|laugh
+burlarse|make fun of
+enamorarse|fall in love
+perderse|get lost
+dormirse|fall asleep
+acostumbrarse|get used to
+intentar|try
+usar|use
+decidir|decide
+repetir|repeat
+olvidar|forget
+comer|eat
+mostrar|show
+mover|move
+continuar|continue
+cerrar|close
+comprar|buy
+vender|sell
+dormir|sleep
+beber|drink
+tomar|take, drink, have
+lavar|wash
+cocinar|cook
+limpiar|clean
+manejar|drive
+estacionar|park
+viajar|travel
+volar|fly
+nadar|swim
+caminar|walk
+bailar|dance
+cantar|sing
+mandar|send, order
+enviar|send
+reservar|book, reserve
+alquilar|rent
+rentar|rent
+costar|cost
+probar|try, taste
+devolver|return (something), give back
+elegir|choose
+colgar|hang, hang up
+subir|go up, get on, upload
+bajar|go down, get off, download
+cruzar|cross
+girar|turn
+doblar|turn, fold
+parar|stop
+pararse|stand up
+detener|stop
+tardar|take (time), be late
+faltar|be missing, lack
+sobrar|be left over
+necesitar|need
+servir|serve, be useful
+funcionar|work (machines)
+romper|break
+arreglar|fix
+reparar|repair
+llover|rain
+nevar|snow
+hablar|speak, talk
+conseguir|get, achieve
+mantener|keep, maintain
+obtener|get, obtain
+suponer|suppose
+proponer|propose
+prevenir|prevent
+convertir|turn into
+preferir|prefer
+divertirse|have fun
+mentir|lie
+sugerir|suggest
+recomendar|recommend
+encender|turn on, light
+apagar|turn off
+calentar|heat up
+almorzar|have lunch
+cenar|have dinner
+desayunar|have breakfast
+merendar|have a snack
+soñar|dream
+sonar|ring, sound
+rogar|beg
+acostar|put to bed
+aprobar|pass (an exam), approve
+reprobar|fail (an exam)
+soler|usually (do)
+pedir|ask for, order
+vestir|dress
+medir|measure
+corregir|correct
+despedirse|say goodbye
+impedir|prevent
+reír|laugh
+sonreír|smile
+freír|fry
+construir|build
+destruir|destroy
+incluir|include
+huir|run away
+conducir|drive
+traducir|translate
+producir|produce
+reducir|reduce
+introducir|introduce, insert
+andar|walk, go around
+caber|fit
+valer|be worth, cost
+oler|smell
+cubrir|cover
+resolver|solve
+atravesar|cross
+confesar|confess
+negar|deny
+regar|water (plants)
+fregar|scrub, wash (dishes)
+hervir|boil
+advertir|warn
+gobernar|govern
+apretar|squeeze, be tight
+envolver|wrap
+demostrar|show, prove
+comprobar|check
+confiar|trust
+guiar|guide
+esquiar|ski
+actuar|act
+graduarse|graduate
+enfriar|cool down
+fotografiar|photograph
+conocer|know, meet
+agradecer|thank
+crecer|grow
+merecer|deserve
+obedecer|obey
+pertenecer|belong
+desaparecer|disappear
+aparecer|appear
+reconocer|recognize
+establecer|establish
+ofrecer|offer
+convencer|convince
+vencer|beat, expire
+torcer|twist
+escoger|choose
+recoger|pick up
+proteger|protect
+dirigir|direct, run
+exigir|demand
+fingir|pretend
+distinguir|distinguish
+extinguir|extinguish
+pagar|pay
+llegar|arrive
+cargar|load, charge (a phone)
+entregar|deliver, hand in
+apagar|turn off
+jugar|play
+juzgar|judge
+alcanzar|reach
+almorzar|have lunch
+comenzar|begin
+abrazar|hug
+organizar|organize
+utilizar|use
+realizar|carry out
+gozar|enjoy
+lanzar|throw
+cazar|hunt
+rezar|pray
+avanzar|move forward
+tropezar|trip
+practicar|practice
+sacar|take out
+tocar|touch, play
+buscar|look for
+explicar|explain
+marcar|dial, mark
+equivocar|mistake
+chocar|crash
+platicar|chat
+pescar|fish
+secar|dry
+colocar|place
+indicar|indicate
+picar|sting, be spicy
+atacar|attack
+dedicar|dedicate
+ubicar|locate
+verificar|verify
+aplicar|apply
+rendirse|give up, surrender
+cansarse|get tired
+referirse|refer to, mean
+centrarse|focus
+echar|throw, pour · echar un vistazo = take a look
+timar|rip off, scam
+multar|fine (give a ticket)
+adaptarse|adapt, get used to
+arriesgarse|take a risk
+captar|catch, grasp
+empeorar|get worse
+mejorar|improve, get better
+mejorarse|get better (health)
+expresar|express
+atribuir|attribute
+alargarse|drag on, last longer
+combinar|match, combine
+arruinarse|go broke
+arruinar|ruin
+estrenarse|premiere, come out
+ascender|amount to, rise
+toparse|run into
+acercarse|come closer, approach
+delatar|give away, betray
+emitir|give off, emit
+donar|donate
+provocar|cause, provoke
+cometer|commit, make (a mistake)
+lograr|manage, achieve
+extender|extend, write out
+triunfar|succeed
+aprovechar|make the most of
+alegrar|make happy
+soltar|let go, release
+soltarse|break free, come loose
+echarse|throw yourself · echarse a = burst out
+derribar|knock down
+batir|beat, break (a record)
+traicionar|betray
+desteñir|fade, run (colors)
+vigilar|watch, keep an eye on
+prestar|lend · prestar atención = pay attention
+pegar|hit, stick
+acertar|hit, guess right
+molestar|bother, disturb
+consultar|consult
+depender|depend
+saludar|greet, say hi
+portarse|behave
+cagar|shit · cagarla = screw up (vulgar)
+mejorar|improve
+partir|split, cut, leave
+disfrutar|enjoy
+descansar|rest
+gastar|spend
+ahorrar|save (money)
+avisar|let know, warn
+invitar|invite
+celebrar|celebrate
+cumplir|turn (an age), fulfill
+asustar|scare
+asustarse|get scared
+preocupar|worry
+odiar|hate
+amar|love
+extrañar|miss (someone)
+quitar|remove, take away
+sacar|take out
+apurarse|hurry
+tirar|throw (away), pull
+empujar|push
+jalar|pull
+llenar|fill
+vaciar|empty
+mezclar|mix
+cortar|cut
+pelar|peel
+hornear|bake
+servir|serve
+probarse|try on
+encargarse|take care of, be in charge
+ocuparse|deal with, take care of
+rendir|perform, yield
+descomponerse|break down
+descomponer|break, decompose
+pisar|step on, walk on
+teñir|dye
+irse|leave, go away

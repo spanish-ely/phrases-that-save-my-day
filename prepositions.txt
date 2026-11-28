@@ -1,0 +1,459 @@
+# prepositions|Prepositions|Las preposiciones|📍|--c34||
+# Formato: frase (emoji|español|inglés|ETIQUETA), luego
+# = título en español|cuándo se usa|estructura (separadas por ;)|consejo
+# + ejemplo en inglés|ejemplo en español   (4 por frase)
+## 1
+👜|Las llaves están en mi bolso.|The keys are in my bag.|IN · inside
+= in = dentro de|Algo que está dentro de un espacio con límites: una caja, una habitación, un bolso.|in + espacio|in = dentro; on = encima.
++ There's milk in the fridge.|Hay leche en el refrigerador.
++ The kids are in the garden.|Los niños están en el jardín.
++ Put it in the drawer.|Mételo en el cajón.
++ What's in the box?|¿Qué hay en la caja?
+📱|El celular está en la mesa.|The phone is on the table.|ON · surface
+= on = sobre, encima de|Algo que está encima de una superficie y la toca. También en paredes y techos.|on + superficie|on the wall = en la pared (colgado).
++ There's a picture on the wall.|Hay un cuadro en la pared.
++ Sit on the sofa.|Siéntate en el sofá.
++ The book is on the shelf.|El libro está en la estantería.
++ There's a stain on your shirt.|Tienes una mancha en la camisa.
+🚏|Estoy en la parada del autobús.|I'm at the bus stop.|AT · point
+= at = en (un punto concreto)|Un punto o un lugar donde se hace algo, sin pensar en dentro o encima.|at + lugar concreto|Se dice at home, at work, at school, at the station.
++ She's at work.|Está en el trabajo.
++ Meet me at the entrance.|Nos vemos en la entrada.
++ We're at the airport.|Estamos en el aeropuerto.
++ He's at a party.|Está en una fiesta.
+🐈|El gato está debajo de la cama.|The cat is under the bed.|UNDER
+= under = debajo de|Algo que está por debajo de otra cosa, tapado o cubierto por ella.|under + cosa|Lo contrario es on (encima, tocando) u over (por encima, sin tocar).
++ My shoes are under the chair.|Mis zapatos están debajo de la silla.
++ Look under the table.|Mira debajo de la mesa.
++ There's a cat under the car.|Hay un gato debajo del carro.
++ We sit under a tree.|Nos sentamos debajo de un árbol.
+🏦|El banco está al lado de la farmacia.|The bank is next to the pharmacy.|NEXT TO
+= next to = al lado de|Algo que está pegado o muy cerca, a un lado.|next to + cosa / persona|Sinónimo: beside. ¡Ojo! besides = además.
++ Sit next to me.|Siéntate a mi lado.
++ My house is next to a park.|Mi casa está al lado de un parque.
++ The salt is next to the pepper.|La sal está al lado de la pimienta.
++ Who is next to you in the photo?|¿Quién está a tu lado en la foto?
+🌳|El carro está detrás de la casa.|The car is behind the house.|BEHIND
+= behind = detrás de|Algo que está en la parte de atrás de otra cosa.|behind + cosa / persona|Lo contrario es in front of.
++ Stand behind the line.|Quédate detrás de la línea.
++ The sun is behind the clouds.|El sol está detrás de las nubes.
++ Who's behind you?|¿Quién está detrás de ti?
++ The parking lot is behind the hotel.|El estacionamiento está detrás del hotel.
+🚕|Hay un taxi delante del hotel.|There's a taxi in front of the hotel.|IN FRONT OF
+= in front of = delante de|Algo que está en la parte de delante de otra cosa.|in front of + cosa / persona|¡Ojo! «enfrente de» (al otro lado de la calle) es across from.
++ Don't park in front of the garage.|No aparques delante del garaje.
++ She sits in front of me in class.|Se sienta delante de mí en clase.
++ There's a big tree in front of my window.|Hay un árbol grande delante de mi ventana.
++ Let's meet in front of the museum.|Veámonos frente al museo.
+🎬|El cine está enfrente del parque.|The movie theater is across from the park.|ACROSS FROM
+= across from = enfrente de|Algo que está al otro lado, normalmente de una calle.|across from + lugar|En inglés británico se dice opposite.
++ The bakery is across from my house.|La panadería está enfrente de mi casa.
++ She lives across from us.|Vive enfrente de nosotros.
++ There's a café across from the station.|Hay una cafetería enfrente de la estación.
++ The hospital is across from the school.|El hospital está enfrente de la escuela.
+🏠|Mi casa está entre la escuela y la iglesia.|My house is between the school and the church.|BETWEEN
+= between = entre (dos)|Algo que está en medio de dos cosas o personas.|between + A + and + B|Entre más de dos cosas se usa among.
++ The pharmacy is between the bank and the café.|La farmacia está entre el banco y la cafetería.
++ Sit between your brother and me.|Siéntate entre tu hermano y yo.
++ B is between A and C.|La B está entre la A y la C.
++ It's a secret between us.|Es un secreto entre nosotros.
+🏖️|Vivimos cerca de la playa.|We live near the beach.|NEAR
+= near = cerca de|Algo que está a poca distancia.|near + lugar|Sin of: near the beach (no: near of the beach).
++ Is there an ATM near here?|¿Hay un cajero cerca de aquí?
++ The hotel is near the airport.|El hotel está cerca del aeropuerto.
++ Don't sit near the door.|No te sientes cerca de la puerta.
++ My office is near the river.|Mi oficina está cerca del río.
+⏰|La clase empieza a las nueve.|The class starts at nine.|AT · clock time
+= at = a (la hora)|Con la hora exacta y con algunos momentos del día.|at + hora; at noon / midnight / night|Se dice at night, pero in the morning.
++ I get up at 7:30.|Me levanto a las siete y media.
++ The store closes at midnight.|La tienda cierra a medianoche.
++ See you at noon.|Nos vemos a mediodía.
++ The movie starts at a quarter past eight.|La película empieza a las ocho y cuarto.
+📅|Mi cumpleaños es el viernes.|My birthday is on Friday.|ON · days and dates
+= on = el (día, fecha)|Con días de la semana, fechas y días especiales.|on + día; on + fecha|En español no se usa preposición: el lunes = on Monday.
++ I don't work on Sundays.|No trabajo los domingos.
++ The exam is on May 3rd.|El examen es el 3 de mayo.
++ We go out on Saturday nights.|Salimos los sábados por la noche.
++ See you on Monday!|¡Nos vemos el lunes!
+❄️|En invierno vamos a esquiar.|We go skiing in winter.|IN · months, years, seasons
+= in = en (meses, años, estaciones)|Con periodos largos: meses, años, estaciones, siglos.|in + mes / año / estación|in May, in 2025, in summer, in the 90s.
++ I was born in 1995.|Nací en 1995.
++ It's hot in August.|En agosto hace calor.
++ The flowers bloom in spring.|Las flores salen en primavera.
++ She graduated in 2020.|Se graduó en 2020.
+☀️|Salgo a correr por la mañana.|I run in the morning.|IN · parts of the day
+= in = por (la mañana, la tarde)|Con las partes del día.|in the morning / afternoon / evening|Excepción: at night (por la noche).
++ I study in the afternoon.|Estudio por la tarde.
++ We watch TV in the evening.|Vemos la tele por la noche.
++ Call me in the morning.|Llámame por la mañana.
++ She works in the evenings.|Trabaja por las tardes.
+🌎|Soy de México.|I'm from Mexico.|FROM · origin
+= from = de (origen)|De dónde viene algo o alguien.|be from + lugar; from + persona|Where are you from? = ¿De dónde eres?
++ Where are you from?|¿De dónde eres?
++ This wine is from Chile.|Este vino es de Chile.
++ She's from a small town.|Es de un pueblo pequeño.
++ I got a letter from my aunt.|Recibí una carta de mi tía.
+## 2
+🏊|Los niños se están tirando a la piscina.|The kids are jumping into the pool.|INTO
+= into = a, dentro de (movimiento)|Movimiento de fuera hacia dentro.|verbo de movimiento + into + lugar|in = estar dentro; into = entrar.
++ She walked into the room.|Entró en la habitación.
++ Put the cake into the oven.|Mete el pastel en el horno.
++ Get into the car.|Sube al carro.
++ He fell into the water.|Se cayó al agua.
+🏃|¡Sal de la cocina!|Get out of the kitchen!|OUT OF
+= out of = de, fuera de (movimiento)|Movimiento de dentro hacia fuera. Es lo contrario de into.|verbo de movimiento + out of + lugar|También: out of money (sin dinero), out of time (sin tiempo).
++ Take your hands out of your pockets.|Saca las manos de los bolsillos.
++ She ran out of the house.|Salió corriendo de la casa.
++ The cat jumped out of the box.|El gato saltó de la caja.
++ Get out of bed!|¡Sal de la cama!
+🚇|El tren pasa por un túnel.|The train goes through a tunnel.|THROUGH
+= through = a través de, por|Pasar por dentro de algo, de un lado al otro.|verbo + through + lugar|across = por encima de una superficie; through = por dentro.
++ We walked through the forest.|Caminamos por el bosque.
++ Look through the window.|Mira por la ventana.
++ The light comes through the curtains.|La luz entra por las cortinas.
++ We drove through the town.|Atravesamos el pueblo en carro.
+🌉|Estamos cruzando el puente a pie.|We're walking across the bridge.|ACROSS
+= across = de un lado a otro|Cruzar una superficie: una calle, un río, un puente, un país.|verbo + across + lugar|Con across el verbo suele indicar cómo cruzas: walk, swim, drive.
++ Swim across the lake.|Cruza el lago nadando.
++ Don't run across the road.|No cruces la calle corriendo.
++ The ferry goes across the bay.|El ferri cruza la bahía.
++ They traveled across the country.|Recorrieron el país.
+🌊|Estamos paseando por la playa.|We're walking along the beach.|ALONG
+= along = a lo largo de|Moverse siguiendo una línea: una calle, un río, una costa.|verbo + along + lugar|También para cosas colocadas en línea: trees along the road.
++ There are trees along the road.|Hay árboles a lo largo de la carretera.
++ Walk along this street.|Sigue por esta calle.
++ We cycled along the river.|Fuimos en bici por la orilla del río.
++ There are shops all along the avenue.|Hay tiendas a lo largo de toda la avenida.
+🏫|Pasa por delante de la escuela y gira a la izquierda.|Go past the school and turn left.|PAST
+= past = por delante de (sin parar)|Pasar al lado de algo y seguir adelante.|verbo + past + lugar / persona|También en la hora: ten past five = las cinco y diez.
++ Walk past the church.|Pasa por delante de la iglesia.
++ The bus went past without stopping.|El autobús pasó sin parar.
++ Drive past the gas station.|Pasa la gasolinera.
++ She walked right past me.|Pasó justo a mi lado.
+⛰️|Vamos a subir la montaña caminando.|We're going to walk up the mountain.|UP
+= up = hacia arriba|Movimiento hacia arriba: escaleras, colinas, árboles.|verbo + up + lugar|En español solemos usar un verbo (subir); en inglés, verbo + up.
++ Go up the stairs.|Sube las escaleras.
++ The cat climbed up the tree.|El gato se subió al árbol.
++ Walk up the hill.|Sube la colina.
++ Prices are going up.|Los precios están subiendo.
+🛝|Los niños se tiran por el tobogán.|The kids slide down the slide.|DOWN
+= down = hacia abajo|Movimiento hacia abajo, o seguir por una calle.|verbo + down + lugar|Go down this street = sigue por esta calle.
++ Come down the stairs.|Baja las escaleras.
++ Go down this street.|Sigue por esta calle.
++ Tears ran down her face.|Le caían lágrimas por la cara.
++ The sun goes down at seven.|El sol se pone a las siete.
+🐕|El perro está corriendo hacia mí.|The dog is running toward me.|TOWARD
+= toward = hacia|En dirección a algo, sin decir que llegas.|verbo + toward + lugar / persona|EE. UU.: toward; Reino Unido: towards.
++ Walk toward the light.|Camina hacia la luz.
++ She turned toward the door.|Se giró hacia la puerta.
++ The storm is moving toward the coast.|La tormenta se mueve hacia la costa.
++ Drive toward the city center.|Maneja hacia el centro.
+🌍|Vamos a viajar por Europa.|We're going to travel around Europe.|AROUND
+= around = por, alrededor de|Moverse por varias partes de un lugar, o rodear algo.|verbo + around + lugar|around también = aproximadamente: around five o'clock.
++ Let's walk around the old town.|Demos una vuelta por el casco antiguo.
++ The Earth goes around the sun.|La Tierra gira alrededor del sol.
++ There are chairs around the table.|Hay sillas alrededor de la mesa.
++ I'll show you around.|Te enseño el sitio.
+👫|Voy al cine con mis amigos.|I'm going to the movies with my friends.|WITH
+= with = con|Compañía (con alguien) o instrumento (con qué haces algo).|with + persona / cosa|Conmigo = with me; contigo = with you.
++ Come with me.|Ven conmigo.
++ I live with my parents.|Vivo con mis padres.
++ Do you want ice with your drink?|¿Quieres hielo con la bebida?
++ Cut it with a knife.|Córtalo con un cuchillo.
+☕|Quiero un café sin azúcar.|I would like a coffee without sugar.|WITHOUT
+= without = sin|Cuando falta algo o alguien.|without + sustantivo; without + verbo-ing|Con verbo va -ing: without saying (no: without to say).
++ I can't live without music.|No puedo vivir sin música.
++ He left without saying goodbye.|Se fue sin despedirse.
++ Tea without milk, please.|Té sin leche, por favor.
++ Don't go out without a coat.|No salgas sin abrigo.
+🏨|Me quedo aquí dos semanas.|I'm staying here for two weeks.|FOR · duration
+= for = durante|Cuánto tiempo dura algo.|for + periodo de tiempo|for = duración (for two years); since = desde un momento (since 2020).
++ I lived there for five years.|Viví allí cinco años.
++ Cook it for ten minutes.|Cocínalo diez minutos.
++ We talked for hours.|Hablamos durante horas.
++ She's been sick for three days.|Lleva tres días enferma.
+📆|Trabajo hasta las cinco.|I work until five.|UNTIL
+= until = hasta (un momento)|Hasta qué momento dura algo.|until + momento; until + frase|Informal: till. Para distancias se usa as far as.
++ The store is open until 10 p.m.|La tienda abre hasta las diez de la noche.
++ Wait here until I come back.|Espera aquí hasta que vuelva.
++ I didn't know until yesterday.|No lo supe hasta ayer.
++ Let's stay until the end.|Quedémonos hasta el final.
+🚆|Voy al trabajo en tren.|I go to work by train.|BY · means
+= by = en (medio de transporte o comunicación)|Cómo viajas o cómo envías o pagas algo.|by + car / bus / train / email / card|Sin artículo: by car (no: by the car). ¡Ojo! a pie = on foot.
++ We traveled by plane.|Viajamos en avión.
++ Can I pay by card?|¿Puedo pagar con tarjeta?
++ I'll send it by email.|Lo enviaré por correo electrónico.
++ She goes to school by bike.|Va a la escuela en bici.
+## 3
+🕷️|Siempre me han dado miedo las arañas.|I've always been afraid of spiders.|AFRAID OF
+= afraid of = tener miedo de|El adjetivo afraid siempre va con of.|be afraid of + sustantivo / verbo-ing|Sinónimo: scared of.
++ Are you afraid of the dark?|¿Te da miedo la oscuridad?
++ She's afraid of flying.|Le da miedo volar.
++ Don't be afraid of making mistakes.|No tengas miedo de equivocarte.
++ Many kids are afraid of thunder.|A muchos niños les dan miedo los truenos.
+⚽|De niño era muy bueno en fútbol.|I was very good at soccer as a kid.|GOOD AT
+= good at = ser bueno en|Para hablar de habilidades: good / bad / great at.|be good at + sustantivo / verbo-ing|No se dice good in.
++ She's good at languages.|Se le dan bien los idiomas.
++ I'm bad at math.|Se me dan mal las matemáticas.
++ He's great at cooking.|Cocina genial.
++ Are you good at drawing?|¿Se te da bien dibujar?
+🎨|Me empezó a interesar el arte en la universidad.|I got interested in art in college.|INTERESTED IN
+= interested in = interesado en|El adjetivo interested siempre va con in.|be interested in + sustantivo / verbo-ing|interested (yo siento interés) ≠ interesting (algo es interesante).
++ Are you interested in history?|¿Te interesa la historia?
++ She's interested in buying a house.|Le interesa comprar una casa.
++ I'm not interested in politics.|No me interesa la política.
++ He's very interested in science.|Le interesa mucho la ciencia.
+⏳|Te esperé durante una hora.|I waited for you for an hour.|WAIT FOR
+= wait for = esperar a|wait necesita for delante de la persona o cosa que esperas.|wait for + persona / cosa|En español: esperar a alguien; en inglés: wait for (no: wait to).
++ Wait for me!|¡Espérame!
++ We're waiting for the bus.|Estamos esperando el autobús.
++ What are you waiting for?|¿A qué esperas?
++ She waited for the rain to stop.|Esperó a que dejara de llover.
+🎧|¿Escuchaste a la profesora?|Did you listen to the teacher?|LISTEN TO
+= listen to = escuchar|listen necesita to delante de lo que escuchas.|listen to + persona / cosa|Sin objeto no lleva to: Listen!
++ I love listening to music.|Me encanta escuchar música.
++ Listen to me!|¡Escúchame!
++ Nobody listens to him.|Nadie le hace caso.
++ Have you listened to their new album?|¿Has escuchado su nuevo disco?
+💭|Ayer pensé en ti.|I thought about you yesterday.|THINK ABOUT / OF
+= think about / of = pensar en / opinar de|think about = pensar en algo o reflexionar; think of = opinar u ocurrirse algo.|think about + algo; think of + algo|What do you think of…? = ¿Qué te parece…?
++ I'm thinking about changing jobs.|Estoy pensando en cambiar de trabajo.
++ What do you think of my new haircut?|¿Qué te parece mi nuevo corte de pelo?
++ Think about it.|Piénsalo.
++ I can't think of a name.|No se me ocurre ningún nombre.
+💸|Ya he pagado yo la cena.|I've paid for dinner.|PAY FOR
+= pay for = pagar (algo)|pay va con for delante de lo que compras.|pay + dinero + for + cosa|pay the bill (la cuenta), pero pay for the dinner (la cena).
++ Who's paying for the drinks?|¿Quién paga las bebidas?
++ I paid 20 dollars for this shirt.|Pagué 20 dólares por esta camisa.
++ You'll pay for this!|¡Me las pagarás!
++ Can I pay for the tickets online?|¿Puedo pagar las entradas por internet?
+🌦️|Depende del tiempo.|It depends on the weather.|DEPEND ON
+= depend on = depender de|depend siempre va con on.|depend on + persona / cosa|No se dice depend of. «Depende» solo = It depends.
++ It depends on you.|Depende de ti.
++ Kids depend on their parents.|Los niños dependen de sus padres.
++ The price depends on the size.|El precio depende del tamaño.
++ You can count on me.|Puedes contar conmigo.
+😠|¿Por qué estabas enojado con él?|Why were you angry with him?|ANGRY WITH / ABOUT
+= angry with / about = enojado con / por|angry with (o at) + persona; angry about + cosa.|be angry with + persona; be angry about + cosa|Igual con upset y mad (US): mad at someone.
++ She's angry with me.|Está enojada conmigo.
++ Don't get angry at the kids.|No te enojes con los niños.
++ I'm angry about the delay.|Estoy enojado por el retraso.
++ He was angry at himself.|Estaba enojado consigo mismo.
+😊|Ella estaba orgullosa de su hijo.|She was proud of her son.|PROUD OF
+= proud of = orgulloso de|El adjetivo proud siempre va con of.|be proud of + persona / cosa / verbo-ing|Be proud of yourself = siéntete orgulloso.
++ I'm proud of you.|Estoy orgulloso de ti.
++ We're proud of our team.|Estamos orgullosos de nuestro equipo.
++ He's not proud of what he did.|No está orgulloso de lo que hizo.
++ She's proud of being a nurse.|Está orgullosa de ser enfermera.
+🙏|Gracias por ayudarme.|Thank you for helping me.|THANK FOR
+= thank for = dar las gracias por|thank / thanks + for + motivo.|thank you for + sustantivo / verbo-ing|Después de for, el verbo va en -ing: for coming (no: for come).
++ Thanks for the gift.|Gracias por el regalo.
++ Thank you for coming.|Gracias por venir.
++ Thanks for waiting.|Gracias por esperar.
++ I want to thank you for everything.|Quiero darte las gracias por todo.
+🧳|Vivo aquí desde 2020.|I've lived here since 2020.|SINCE
+= since = desde|Desde un momento concreto del pasado hasta ahora. Va con presente perfecto.|have + participio + since + momento|since = punto de inicio (since Monday); for = duración (for three days).
++ I've known her since we were kids.|La conozco desde que éramos niños.
++ It's been raining since this morning.|Llueve desde esta mañana.
++ He hasn't called since Monday.|No ha llamado desde el lunes.
++ We've been friends since high school.|Somos amigos desde la secundaria.
+📝|Si estás preocupado por el examen, llámame.|If you're worried about the exam, call me.|WORRIED ABOUT
+= worried about = preocupado por|worried y worry siempre van con about.|be worried about / worry about + algo|Don't worry about it = no te preocupes.
++ Don't worry about me.|No te preocupes por mí.
++ She's worried about her job.|Está preocupada por su trabajo.
++ I'm worried about my grandpa.|Estoy preocupado por mi abuelo.
++ There's nothing to worry about.|No hay de qué preocuparse.
+🔍|Llevo toda la mañana buscando las llaves.|I've been looking for my keys all morning.|LOOK FOR
+= look for = buscar|look for = buscar; look at = mirar.|look for + persona / cosa|find = encontrar (el resultado de look for).
++ What are you looking for?|¿Qué buscas?
++ I'm looking for a job.|Estoy buscando trabajo.
++ We looked for the cat everywhere.|Buscamos al gato por todas partes.
++ Are you looking for something?|¿Buscas algo?
+✈️|Llegamos a Roma de noche.|We arrived in Rome late at night.|ARRIVE IN / AT
+= arrive in / at = llegar a|arrive in + ciudad o país; arrive at + lugar concreto.|arrive in + ciudad; arrive at + edificio / lugar|Nunca arrive to. Y sin preposición: arrive home.
++ What time did you arrive at the airport?|¿A qué hora llegaste al aeropuerto?
++ She arrives at work at eight.|Llega al trabajo a las ocho.
++ When do we arrive in London?|¿Cuándo llegamos a Londres?
++ They arrived home late.|Llegaron tarde a casa.
+## 4
+🚆|El tren salió puntual.|The train left on time.|ON TIME
+= on time = puntual|A la hora prevista, ni antes ni después.|be / arrive / leave + on time|on time = puntual; in time = a tiempo (con margen).
++ Please be on time.|Por favor, sé puntual.
++ The bus is never on time.|El autobús nunca llega puntual.
++ She always pays her bills on time.|Siempre paga sus facturas a tiempo.
++ The meeting started on time.|La reunión empezó puntual.
+⏰|Llegué justo a tiempo.|I arrived just in time.|IN TIME
+= in time = a tiempo|Con tiempo suficiente, antes de que sea tarde.|in time + for + algo; just in time|just in time = justo a tiempo.
++ We got there in time for dinner.|Llegamos a tiempo para la cena.
++ The doctor arrived in time.|El médico llegó a tiempo.
++ Will you be home in time for the game?|¿Estarás en casa a tiempo para el partido?
++ I finished my homework just in time.|Terminé la tarea justo a tiempo.
+😅|Lo hice sin querer.|I did it by accident.|BY ACCIDENT
+= by accident = sin querer, por casualidad|Algo que pasa sin planearlo.|verbo + by accident|Sinónimo: by mistake (por error). Lo contrario: on purpose.
++ I deleted the file by accident.|Borré el archivo sin querer.
++ We met by accident.|Nos conocimos por casualidad.
++ She broke the glass by accident.|Rompió el vaso sin querer.
++ I found it by accident.|Lo encontré por casualidad.
+😈|Lo hizo a propósito.|He did it on purpose.|ON PURPOSE
+= on purpose = a propósito|Algo que haces queriendo, con intención.|verbo + on purpose|Lo contrario: by accident.
++ She ignored me on purpose.|Me ignoró a propósito.
++ Did you do that on purpose?|¿Lo has hecho a propósito?
++ I left the door open on purpose.|Dejé la puerta abierta a propósito.
++ It wasn't on purpose, I promise.|No fue a propósito, te lo prometo.
+🧠|Me sé la canción de memoria.|I know the song by heart.|BY HEART
+= by heart = de memoria|Saber o aprender algo palabra por palabra.|know / learn + algo + by heart|No se dice by memory.
++ Learn these words by heart.|Apréndete estas palabras de memoria.
++ She knows the whole poem by heart.|Se sabe el poema entero de memoria.
++ Do you know your phone number by heart?|¿Te sabes tu número de teléfono de memoria?
++ Actors learn their lines by heart.|Los actores se aprenden su texto de memoria.
+🏃|Tengo prisa.|I'm in a hurry.|IN A HURRY
+= in a hurry = con prisa|Tener poco tiempo o hacer algo deprisa.|be in a hurry; do something in a hurry|En español «tengo» prisa; en inglés «estoy» en prisa: I'm in a hurry.
++ Sorry, I'm in a bit of a hurry.|Perdona, tengo un poco de prisa.
++ Why are you in such a hurry?|¿Por qué tienes tanta prisa?
++ She left in a hurry.|Se fue con prisas.
++ Don't eat in a hurry.|No comas deprisa.
+🚧|El elevador está descompuesto.|The elevator is out of order.|OUT OF ORDER
+= out of order = descompuesto, no funciona|Para máquinas públicas que no funcionan.|be out of order|Para tu propio aparato se suele decir It's broken.
++ The coffee machine is out of order.|La máquina de café no funciona.
++ This phone is out of order.|Este teléfono está descompuesto.
++ The ATM was out of order.|El cajero estaba fuera de servicio.
++ Sorry, the restroom is out of order.|Lo siento, el baño no funciona.
+🔥|¡La casa está ardiendo!|The house is on fire!|ON FIRE
+= on fire = ardiendo, en llamas|Algo que se está quemando. Informal: alguien a quien todo le sale bien.|be on fire|You're on fire today! = ¡Hoy estás que te sales!
++ The kitchen is on fire!|¡La cocina está ardiendo!
++ You're on fire today!|¡Hoy estás que te sales!
++ The forest was on fire for days.|El bosque estuvo ardiendo durante días.
++ Something's on fire, I can smell smoke.|Algo se está quemando, huele a humo.
+🎬|Al final, todo salió bien.|In the end, everything worked out.|IN THE END
+= in the end = al final, finalmente|El resultado después de un tiempo o de dudas.|In the end, + frase|in the end = finalmente; at the end of = al final de algo (at the end of the street).
++ In the end, we stayed home.|Al final, nos quedamos en casa.
++ In the end, she said yes.|Al final, dijo que sí.
++ It was hard, but in the end we won.|Fue difícil, pero al final ganamos.
++ The bathroom is at the end of the hall.|El baño está al final del pasillo.
+🤔|Al principio no me gustaba.|At first, I didn't like it.|AT FIRST
+= at first = al principio|Cómo era algo al principio, antes de cambiar.|At first, + frase|Suele ir seguido de un cambio: At first… but now…
++ At first, I was nervous.|Al principio estaba nervioso.
++ At first, the job was hard.|Al principio el trabajo era difícil.
++ I didn't recognize you at first.|Al principio no te reconocí.
++ It was love at first sight.|Fue amor a primera vista.
+😰|Estoy bajo mucha presión.|I'm under a lot of pressure.|UNDER PRESSURE
+= under pressure = bajo presión|Bajo una situación difícil o un control. También under control, under construction.|be under + pressure / control / construction|under construction = en obras.
++ I work well under pressure.|Trabajo bien bajo presión.
++ Everything is under control.|Todo está bajo control.
++ The road is under construction.|La carretera está en obras.
++ Don't put me under pressure.|No me presiones.
+👩‍💼|Ella está a cargo del proyecto.|She's in charge of the project.|IN CHARGE OF
+= in charge of = a cargo de, responsable de|Quién es responsable de algo o de alguien.|be in charge of + algo / persona|Who's in charge? = ¿Quién manda aquí?
++ Who's in charge here?|¿Quién es el responsable aquí?
++ I'm in charge of the music.|Yo me encargo de la música.
++ He's in charge of sales.|Él lleva las ventas.
++ We left her in charge of the kids.|La dejamos a cargo de los niños.
+📦|Ya está agotado.|It's already out of stock.|OUT OF STOCK
+= out of stock = agotado|Un producto que la tienda ya no tiene.|be out of stock; be back in stock|Lo contrario: in stock (disponible).
++ Sorry, that size is out of stock.|Lo siento, esa talla está agotada.
++ The new phone is out of stock.|El celular nuevo está agotado.
++ It's back in stock.|Ya vuelve a estar disponible.
++ Everything was out of stock.|Estaba todo agotado.
+🚗|Voy de camino.|I'm on my way.|ON THE WAY
+= on the way = de camino|Estar yendo hacia un sitio, o hacer algo mientras vas.|be on my / your way (to…); on the way|on the way = de camino; in the way = estorbando.
++ I'm on my way home.|Voy de camino a casa.
++ She's on her way to work.|Va de camino al trabajo.
++ Buy some bread on the way.|Compra pan por el camino.
++ Move, you're in the way!|¡Quítate, que estorbas!
+🎲|Por cierto, ¿qué hora es?|By the way, what time is it?|BY THE WAY
+= by the way = por cierto|Para cambiar de tema o añadir algo.|By the way, + frase|En mensajes se escribe BTW.
++ By the way, I saw your brother.|Por cierto, vi a tu hermano.
++ Oh, by the way, Ana called.|Ah, por cierto, llamó Ana.
++ By the way, do you have a pen?|Por cierto, ¿tienes una pluma?
++ By the way, happy birthday!|Por cierto, ¡feliz cumpleaños!
+## 5
+🗣️|Esa es la persona con la que hablé.|That's the person I spoke to.|TO · at the end of a relative clause
+= Preposición al final (oración de relativo)|En inglés hablado, la preposición se queda al final de la oración de relativo.|sustantivo + (who / that) + sujeto + verbo + preposición|En español va delante: la persona con la que hablé → the person I spoke to.
++ This is the house I grew up in.|Esta es la casa en la que crecí.
++ She's the friend I live with.|Es la amiga con la que vivo.
++ That's the movie I told you about.|Esa es la película de la que te hablé.
++ Is this the bag you were looking for?|¿Es este el bolso que buscabas?
+🎓|El profesor al que escribí nunca respondió.|The professor to whom I wrote never replied.|TO WHOM
+= preposición + whom (formal)|En inglés formal o escrito, la preposición va delante de whom.|preposición + whom + sujeto + verbo|Informal: the professor (who) I wrote to.
++ To whom it may concern.|A quien corresponda.
++ The person with whom I work is very kind.|La persona con la que trabajo es muy amable.
++ Those are the people for whom I'm doing this.|Esas son las personas por las que hago esto.
++ The man to whom she was married was a pilot.|El hombre con el que estaba casada era piloto.
+🤔|¿En qué estás pensando?|What are you thinking about?|ABOUT · at the end of a question
+= Preposición al final (pregunta)|En las preguntas con Wh-, la preposición va al final.|Wh- + auxiliar + sujeto + verbo + preposición?|En español va al principio: ¿Con quién…? → Who… with?
++ Who are you talking to?|¿Con quién estás hablando?
++ What is this for?|¿Para qué es esto?
++ Who did you go with?|¿Con quién fuiste?
++ What are you laughing at?|¿De qué te ríes?
+😂|No me gusta que se rían de mí.|I don't like being laughed at.|AT · passive with a preposition
+= Pasiva con preposición|En pasiva, la preposición se queda detrás del verbo.|be + participio + preposición|laugh at → be laughed at; look after → be looked after.
++ The baby is well looked after.|Al bebé lo cuidan bien.
++ This problem must be dealt with.|Hay que ocuparse de este problema.
++ She hates being talked about.|Odia que hablen de ella.
++ He was never listened to.|Nunca le hacían caso.
+🌧️|A pesar de la lluvia, salimos.|Despite the rain, we went out.|DESPITE
+= despite = a pesar de|Contraste: algo pasa aunque haya un obstáculo.|despite + sustantivo / verbo-ing|Sin of: despite the rain (no: despite of).
++ Despite being tired, she kept working.|A pesar de estar cansada, siguió trabajando.
++ Despite the traffic, we arrived on time.|A pesar del tráfico, llegamos puntuales.
++ He passed despite not studying.|Aprobó a pesar de no estudiar.
++ Despite everything, I'm happy.|A pesar de todo, soy feliz.
+💡|Pese a ser joven, es muy sabio.|In spite of being young, he's very wise.|IN SPITE OF
+= in spite of = a pesar de|Significa lo mismo que despite, pero lleva of.|in spite of + sustantivo / verbo-ing|despite = in spite of. No mezcles: despite of ✗.
++ In spite of the cold, they went swimming.|A pesar del frío, se fueron a nadar.
++ She smiled in spite of the pain.|Sonrió a pesar del dolor.
++ In spite of his age, he runs every day.|A pesar de su edad, corre todos los días.
++ We enjoyed it in spite of the noise.|Lo disfrutamos a pesar del ruido.
+🚶|En lugar de tomar el carro, fuimos caminando.|Instead of taking the car, we walked.|INSTEAD OF
+= instead of = en lugar de|Cambiar una cosa por otra.|instead of + sustantivo / verbo-ing|Al final de la frase, sin of: Let's have tea instead.
++ Can I have tea instead of coffee?|¿Me pones té en lugar de café?
++ Use oil instead of butter.|Usa aceite en lugar de mantequilla.
++ Instead of complaining, do something.|En lugar de quejarte, haz algo.
++ He came instead of his brother.|Vino él en lugar de su hermano.
+😴|Después de cenar, me fui a dormir.|After having dinner, I went to bed.|AFTER + -ing
+= after + -ing = después de + infinitivo|Después de una preposición, el verbo va en -ing.|after + verbo-ing|En español: después de cenar; en inglés: after having dinner (no: after to have).
++ After finishing school, she moved abroad.|Después de terminar la escuela, se fue al extranjero.
++ Brush your teeth after eating.|Lávate los dientes después de comer.
++ After talking to him, I felt better.|Después de hablar con él, me sentí mejor.
++ Call me after landing.|Llámame después de aterrizar.
+🪟|Antes de irte, cierra la ventana.|Before leaving, close the window.|BEFORE + -ing
+= before + -ing = antes de + infinitivo|Igual que con after, el verbo va en -ing.|before + verbo-ing|Before leaving (no: before to leave).
++ Wash your hands before cooking.|Lávate las manos antes de cocinar.
++ Think before speaking.|Piensa antes de hablar.
++ Before signing, read the contract.|Antes de firmar, lee el contrato.
++ I always stretch before running.|Siempre estiro antes de correr.
+💰|Sea cual sea el precio, lo compraré.|Regardless of the price, I'll buy it.|REGARDLESS OF
+= regardless of = independientemente de|Algo pasa sin importar otra cosa.|regardless of + sustantivo / what… / how…|Es bastante formal. Informal: no matter.
++ Everyone is welcome, regardless of age.|Todos son bienvenidos, sin importar la edad.
++ Regardless of what you think, I'm going.|Pienses lo que pienses, voy a ir.
++ He trains regardless of the weather.|Entrena haga el tiempo que haga.
++ The rules apply to everyone, regardless of position.|Las normas se aplican a todos, sin importar el cargo.
+🧑‍⚖️|Lo acusaron de robar el dinero.|He was accused of stealing the money.|ACCUSE OF
+= verbo + persona + preposición|Algunos verbos llevan persona + preposición fija: accuse of, blame for, prevent from, congratulate on.|verbo + persona + preposición + sustantivo / verbo-ing|Después de la preposición, el verbo va en -ing.
++ She accused me of lying.|Me acusó de mentir.
++ Don't blame me for your mistakes.|No me culpes de tus errores.
++ The rain prevented us from leaving.|La lluvia nos impidió salir.
++ They congratulated her on her new job.|La felicitaron por su nuevo trabajo.
+📰|Según las noticias, va a nevar.|According to the news, it's going to snow.|ACCORDING TO
+= according to = según|Para decir de dónde viene una información.|according to + persona / fuente|No se dice according to me: usa in my opinion.
++ According to the doctor, I need rest.|Según el médico, necesito descansar.
++ According to the map, we're here.|Según el mapa, estamos aquí.
++ Everything went according to plan.|Todo salió según lo previsto.
++ According to her, the party was great.|Según ella, la fiesta estuvo genial.
+✈️|El vuelo se canceló debido al mal tiempo.|The flight was canceled due to bad weather.|DUE TO / BECAUSE OF
+= due to / because of = debido a, por|Explicar la causa de algo.|due to / because of + sustantivo|due to es más formal; because of, más común. Causa positiva: thanks to.
++ The game was postponed due to rain.|El partido se aplazó por la lluvia.
++ We're late because of the traffic.|Llegamos tarde por el tráfico.
++ The store is closed due to a power outage.|La tienda está cerrada por un apagón.
++ Thanks to you, I passed the exam.|Gracias a ti, aprobé el examen.
+🍽️|Aparte de Juan, vinieron todos.|Apart from Juan, everyone came.|APART FROM
+= apart from = aparte de, excepto|Según el contexto: excepto, o además de.|apart from + sustantivo / verbo-ing|En EE. UU. también: aside from.
++ Apart from that, everything is fine.|Aparte de eso, todo bien.
++ I don't know anyone here apart from you.|No conozco a nadie aquí aparte de ti.
++ Apart from being cheap, it's really good.|Además de ser barato, es muy bueno.
++ What do you do apart from work?|¿Qué haces aparte de trabajar?
+🎤|Hablo en nombre de todo el equipo.|I'm speaking on behalf of the whole team.|ON BEHALF OF
+= on behalf of = en nombre de|Hacer o decir algo en representación de otra persona.|on behalf of + persona / grupo|Muy usado en discursos y en el trabajo.
++ On behalf of the company, welcome.|En nombre de la empresa, bienvenidos.
++ She signed on behalf of her boss.|Firmó en nombre de su jefe.
++ Thank you on behalf of my family.|Gracias en nombre de mi familia.
++ He accepted the prize on behalf of his mother.|Recogió el premio en nombre de su madre.

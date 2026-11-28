@@ -1,0 +1,368 @@
+# greetings
+👋|¿Qué tal?|How's it going?|Expression
+😎|¿Qué hay de nuevo?|What's up?|Slang
+🙂|Nada especial.|Not much.|Expression
+👍|No me puedo quejar.|Can't complain.|Expression
+🕰️|¡Cuánto tiempo sin verte!|Long time no see!|Expression
+😊|Me alegra verte.|Good to see you.|Expression
+🙏|Igualmente.|Likewise.|Polite
+🤝|El gusto es mío.|The pleasure is all mine.|Polite
+👋|Cuídate.|Take care.|Expression
+🚶|Nos vemos.|See you around.|Expression
+📞|Seguimos en contacto.|Let's keep in touch.|Expression
+😅|Me tengo que ir.|I've got to run.|Expression
+👂|¿Cómo te va?|How are you doing?|Expression
+🌟|¡Me alegro por ti!|Good for you!|Expression
+💬|Salúdalo de mi parte.|Say hi to him for me.|Expression
+# transport
+🚕|¡Taxi! (para pararlo)|Hail a cab.|Expression
+🚦|Estamos atascados en el tráfico.|We're stuck in traffic.|Expression
+🏃|¡Date prisa!|Hurry up!|Phrasal verb
+⏰|Vamos justos de tiempo.|We're running late.|Expression
+🚗|¿Te llevo?|Do you need a ride?|Expression
+🚌|Súbete.|Hop on.|Slang
+🚶|Bájate aquí.|Hop off here.|Slang
+🗺️|Está a la vuelta de la esquina.|It's just around the corner.|Expression
+🚇|En hora punta.|At rush hour.|Expression
+🛣️|Pongámonos en marcha.|Let's hit the road.|Idiom
+⛽|Nos estamos quedando sin gasolina.|We're running out of gas.|Phrasal verb
+🅿️|Déjame aquí.|Drop me off here.|Phrasal verb
+📍|¿Me recoges a las ocho?|Can you pick me up at eight?|Phrasal verb
+🚲|Fui a pie.|I went on foot.|Expression
+😤|¡Qué tráfico!|What a traffic jam!|Expression
+# emergencies
+🆘|¡Que alguien me ayude!|Somebody help me!|Expression
+😰|¡Cuidado!|Watch out!|Expression
+✋|¡Quédate quieto!|Stay still!|Expression
+🧘|Mantén la calma.|Stay calm.|Expression
+🚨|¡Rápido!|Quick!|Expression
+🙌|Todo va a salir bien.|Everything is going to be okay.|Expression
+😮‍💨|Estuvo cerca.|That was a close call.|Idiom
+🤕|¿Estás bien?|Are you okay?|Expression
+🔥|¡Fuego!|Fire!|Expression
+🫁|Respira hondo.|Take a deep breath.|Expression
+🚪|¡Salgan todos!|Everybody out!|Expression
+🙏|Gracias a Dios.|Thank God.|Expression
+👀|Vigila mis cosas, por favor.|Keep an eye on my things, please.|Idiom
+📞|Llama al 911.|Dial 911.|Expression
+😱|Me llevé un buen susto.|It scared me to death.|Idiom
+# home
+🏠|Estás en tu casa.|Make yourself at home.|Expression
+🍽️|¡A comer!|Dinner's ready!|Expression
+😴|Me voy a la cama.|I'm going to hit the sack.|Idiom
+🛋️|Estar tirado en el sofá.|Be a couch potato.|Idiom
+🧹|Ordena un poco.|Clean up a bit.|Phrasal verb
+🌅|Levántate.|Rise and shine!|Expression
+🗑️|Saca la basura.|Take out the trash.|Phrasal verb
+💡|Apaga la luz.|Turn off the light.|Phrasal verb
+📺|Sube el volumen.|Turn it up.|Phrasal verb
+🧺|Haz la colada.|Do the laundry.|Expression
+🍳|Hagamos algo de comer.|Let's fix something to eat.|Expression
+🏡|No hay lugar como el hogar.|There's no place like home.|Idiom
+😪|Estoy muerto de cansancio.|I'm dead tired.|Expression
+🚪|Ya llegué.|I'm home!|Expression
+🌙|Que duermas bien.|Sleep tight.|Expression
+# supermarket
+🛒|Voy a hacer las compras.|I'm going grocery shopping.|Expression
+🏷️|Está en oferta.|It's on sale.|Expression
+💸|Es una ganga.|It's a bargain.|Expression
+😱|¡Cuesta un ojo de la cara!|It costs an arm and a leg!|Idiom
+🎁|Compra uno y llévate otro gratis.|Buy one, get one free.|Expression
+❌|Está agotado.|It's sold out.|Expression
+🧾|¿Algo más?|Anything else?|Polite
+🙅|Eso es todo, gracias.|That'll be all, thanks.|Polite
+🛍️|¿Papel o plástico?|Paper or plastic?|Expression
+💳|¿Efectivo o tarjeta?|Cash or card?|Expression
+🧮|Me sale más barato.|It's cheaper in the long run.|Expression
+🥬|Está fresquísimo.|It's fresh from the farm.|Expression
+⏳|Esta fila no se mueve.|This line isn't moving.|Expression
+🏃|Voy a comprar algo rápido.|I'm going to grab a few things.|Expression
+🤑|Gastar de más.|Go over budget.|Expression
+# restaurant
+😋|¡Qué rico!|This is delicious!|Expression
+🍽️|¡Buen provecho!|Enjoy your meal!|Expression
+🧾|Invito yo.|It's on me.|Expression
+💸|Pagamos a medias.|Let's split the bill.|Expression
+🤤|Me muero de hambre.|I'm starving.|Expression
+😮‍💨|Estoy lleno.|I'm stuffed.|Slang
+🍰|Siempre hay sitio para el postre.|There's always room for dessert.|Expression
+🥡|¿Para llevar o para comer aquí?|For here or to go?|Expression
+🥂|¡Salud!|Cheers!|Expression
+🌶️|Pica mucho.|It's really hot.|Expression
+👌|Está en su punto.|It's cooked to perfection.|Expression
+🍕|Picar algo.|Grab a bite.|Idiom
+🧑‍🍳|La especialidad de la casa.|The house specialty.|Expression
+🙏|Mis felicitaciones al chef.|My compliments to the chef.|Polite
+🍷|¿Me sirve un poco más?|Could I get a refill?|Polite
+# street
+🗺️|No tiene pérdida.|You can't miss it.|Expression
+📍|Está a dos manzanas.|It's two blocks away.|Expression
+➡️|Siga todo recto.|Keep going straight.|Expression
+🚶|Está a cinco minutos a pie.|It's a five-minute walk.|Expression
+🙋|Disculpe, ¿me puede ayudar?|Excuse me, could you help me out?|Polite
+🤷|Lo siento, no soy de aquí.|Sorry, I'm not from around here.|Expression
+🌆|Vamos a dar una vuelta.|Let's take a walk around.|Expression
+🛍️|Ir de tiendas.|Go window-shopping.|Expression
+🌧️|Está lloviendo a cántaros.|It's raining cats and dogs.|Idiom
+🏙️|El centro de la ciudad.|Downtown.|Expression
+🚦|Cruza por el paso de peatones.|Use the crosswalk.|Expression
+👀|¡Ojo!|Heads up!|Expression
+😵|Me perdí por completo.|I got completely lost.|Expression
+🧭|¿Me indica el camino?|Can you point me in the right direction?|Expression
+🌃|Salir de fiesta.|Go out on the town.|Idiom
+# airport
+✈️|¡Buen viaje!|Have a nice trip!|Expression
+🧳|Viajar ligero de equipaje.|Travel light.|Expression
+😴|Tengo jet lag.|I'm jet-lagged.|Expression
+🛫|El vuelo va con retraso.|The flight is running late.|Expression
+⏱️|Llegamos justo a tiempo.|We made it just in time.|Expression
+🌍|Ir de mochilero.|Go backpacking.|Expression
+🛂|Pasar el control.|Go through security.|Phrasal verb
+🧍|Hacer escala en Madrid.|Have a layover in Madrid.|Expression
+👋|Ir a despedir a alguien.|See someone off.|Phrasal verb
+🚖|Ir a recoger a alguien.|Pick someone up.|Phrasal verb
+🛬|Ya aterrizamos.|We've touched down.|Phrasal verb
+💺|Abróchense el cinturón.|Fasten your seat belts.|Expression
+😩|Perdí el vuelo.|I missed my flight.|Expression
+📦|Exceso de equipaje.|Excess baggage.|Expression
+🌙|Vuelo nocturno.|A red-eye flight.|Idiom
+# station
+🚆|Todos a bordo.|All aboard!|Expression
+⏰|El tren va con retraso.|The train is behind schedule.|Expression
+🎫|Boleto de ida y vuelta.|A round-trip ticket.|Expression
+🏃|¡Que se va el tren!|The train is about to leave!|Expression
+🔁|Hacer transbordo.|Change trains.|Expression
+🚉|Próxima parada…|Next stop…|Expression
+⚠️|Cuidado con el hueco.|Mind the gap.|Expression
+💺|¿Está ocupado este asiento?|Is this seat taken?|Polite
+🧳|Vigile su equipaje.|Keep your luggage with you.|Expression
+🚶|Fin de trayecto.|End of the line.|Idiom
+⌛|Llegó a la hora exacta.|It arrived right on time.|Expression
+😤|¡Qué lleno va el tren!|The train is packed!|Expression
+🎟️|Pagar el boleto.|Pay the fare.|Expression
+🌄|Un viaje de ida.|A one-way trip.|Expression
+🛤️|Tomar el último tren.|Catch the last train.|Expression
+# hotel
+🛎️|Bienvenido, ¿tiene reserva?|Welcome, do you have a reservation?|Polite
+🔑|Aquí tiene la tarjeta de la habitación.|Here's your key card.|Expression
+🍳|El desayuno está incluido.|Breakfast is included.|Expression
+🚫|No molestar.|Do not disturb.|Expression
+🧳|Hacer las maletas.|Pack your bags.|Expression
+📦|Deshacer la maleta.|Unpack.|Expression
+⭐|Un hotel de cinco estrellas.|A five-star hotel.|Expression
+🌅|Habitación con vistas.|A room with a view.|Expression
+⏰|Salida tardía.|Late checkout.|Expression
+🧖|Relajarse y descansar.|Kick back and relax.|Idiom
+🏨|Estamos completos.|We're fully booked.|Expression
+🛏️|Cama extra.|A rollaway bed.|Expression
+🍸|Todo incluido.|All-inclusive.|Expression
+🙏|Que disfrute su estancia.|Enjoy your stay.|Polite
+💤|Dormir como un tronco.|Sleep like a log.|Idiom
+# doctor
+🤒|Estoy un poco pachucho.|I'm feeling under the weather.|Idiom
+🤧|Agarré un resfriado.|I caught a cold.|Expression
+😵|Estoy mareado.|I feel dizzy.|Expression
+🛌|Guardar reposo.|Get some rest.|Expression
+💪|Ya me siento como nuevo.|I feel like a new person.|Expression
+🍎|Más vale prevenir que curar.|Better safe than sorry.|Idiom
+🩺|Hacerse un chequeo.|Get a checkup.|Expression
+😷|Tengo la nariz tapada.|I have a stuffy nose.|Expression
+🤕|Me duele todo.|I'm aching all over.|Expression
+🌡️|Bajar la fiebre.|Bring the fever down.|Phrasal verb
+🙏|¡Que te mejores!|Get well soon!|Expression
+😮‍💨|Me estoy recuperando.|I'm on the mend.|Idiom
+🍵|Bebe muchos líquidos.|Drink plenty of fluids.|Expression
+💊|Con o sin receta.|Over the counter.|Expression
+😴|No pegué ojo.|I didn't sleep a wink.|Idiom
+# park
+☀️|¡Qué día tan bonito!|What a beautiful day!|Expression
+🧺|Vamos de pícnic.|Let's go for a picnic.|Expression
+🐕|Sacar a pasear al perro.|Walk the dog.|Expression
+🚶|Dar un paseo.|Take a stroll.|Expression
+🌳|Tomar aire fresco.|Get some fresh air.|Expression
+🏃|Salir a correr.|Go for a run.|Expression
+😌|Relajarse un rato.|Chill out for a while.|Slang
+🌸|Oler las rosas (disfrutar).|Stop and smell the roses.|Idiom
+🦆|Dar de comer a los patos.|Feed the ducks.|Expression
+⚽|Jugar un partidito.|Kick the ball around.|Expression
+🌤️|Hace un tiempo ideal.|The weather is perfect.|Expression
+🍃|Se está levantando viento.|It's getting windy.|Expression
+🪁|Volar una cometa.|Fly a kite.|Expression
+👟|Estirar las piernas.|Stretch my legs.|Idiom
+🌇|Ver la puesta de sol.|Watch the sunset.|Expression
+# beach
+🏖️|¡Vamos a la playa!|Let's hit the beach!|Expression
+☀️|Tomar el sol.|Soak up the sun.|Expression
+🥵|¡Hace un calor tremendo!|It's boiling hot!|Expression
+🌊|Darse un chapuzón.|Take a dip.|Expression
+🧴|Ponte protector.|Put on some sunscreen.|Phrasal verb
+😎|Pasarla de lujo.|Have a blast.|Slang
+🏄|Agarrar una ola.|Catch a wave.|Expression
+🔥|Me quemé con el sol.|I got sunburned.|Expression
+🐚|Buscar conchas.|Look for seashells.|Expression
+🌅|Disfrutar del atardecer.|Enjoy the sunset.|Expression
+🍹|Esto es vida.|This is the life.|Expression
+😌|Desconectar del todo.|Totally unwind.|Expression
+🚩|Prohibido bañarse.|No swimming.|Expression
+🏝️|Un paraíso.|A slice of paradise.|Idiom
+🌊|La marea está alta.|It's high tide.|Expression
+# fair
+🎡|¡Qué divertido!|What a blast!|Slang
+🎢|¡Me da vértigo!|It makes me dizzy!|Expression
+🎟️|Hacer fila.|Wait in line.|Expression
+🍭|Darse un capricho.|Treat yourself.|Expression
+🎯|¡Diste en el blanco!|You hit the bullseye!|Idiom
+🏆|¡Ganaste!|You won!|Expression
+😱|¡Me muero de miedo!|I'm scared to death!|Idiom
+🤩|¡Fue alucinante!|It was awesome!|Slang
+🎠|Subirse a las atracciones.|Go on the rides.|Expression
+🎆|¡Mira los fuegos artificiales!|Check out the fireworks!|Phrasal verb
+😄|Pasarla genial.|Have a great time.|Expression
+🎈|No sueltes el globo.|Don't let go of the balloon.|Phrasal verb
+🍿|Un día de feria.|A day at the fair.|Expression
+👨‍👩‍👧|Diversión para toda la familia.|Fun for the whole family.|Expression
+🎪|¡Pasen y vean!|Step right up!|Expression
+# school
+📚|Estudiar mucho.|Hit the books.|Idiom
+🙋|Levantar la mano.|Raise your hand.|Expression
+🤫|¡Silencio, por favor!|Quiet down, please!|Phrasal verb
+👂|Presten atención.|Pay attention.|Expression
+✍️|Pasar a limpio.|Write a clean copy.|Expression
+🧠|Me sé la lección de memoria.|I know it by heart.|Idiom
+😅|Se me quedó la mente en blanco.|My mind went blank.|Idiom
+🏫|Hacer novillos.|Skip class.|Expression
+📝|Fue pan comido.|It was a piece of cake.|Idiom
+🎓|Sacar buenas notas.|Get good grades.|Expression
+🤓|Ser un cerebrito.|Be a smart cookie.|Idiom
+⏰|¡Suena el timbre!|There's the bell!|Expression
+📖|Pónganse al día.|Catch up.|Phrasal verb
+🖐️|Choca esos cinco.|High five!|Expression
+👍|¡Buen trabajo!|Good job!|Expression
+# university
+📚|Quemarse las pestañas.|Burn the midnight oil.|Idiom
+🗓️|Época de exámenes.|Finals week.|Expression
+☕|Pasar la noche en vela estudiando.|Pull an all-nighter.|Idiom
+🎓|Ir a la universidad.|Go to college.|Expression
+📝|Aprobar por los pelos.|Pass by the skin of my teeth.|Idiom
+🧑‍🎓|Compañero de cuarto.|Roommate.|Expression
+💡|Hacer una lluvia de ideas.|Brainstorm.|Expression
+⏳|Fecha límite de entrega.|The due date.|Expression
+🤝|Hacer contactos.|Network.|Expression
+📖|Repasar los apuntes.|Go over my notes.|Phrasal verb
+😩|Estar agobiado de trabajo.|Be swamped with work.|Idiom
+🏛️|Especializarse en algo.|Major in something.|Expression
+🎉|¡Lo logramos!|We nailed it!|Slang
+🔁|Ponerse al día con las clases.|Catch up on classes.|Phrasal verb
+🎓|Recién graduado.|Fresh out of college.|Expression
+# work
+💼|Manos a la obra.|Let's get down to business.|Idiom
+🙌|Trabajo en equipo.|Teamwork makes the dream work.|Expression
+⏰|Hacer horas extra.|Work overtime.|Expression
+😩|Estoy hasta arriba de trabajo.|I'm up to my ears in work.|Idiom
+🏁|Dejarlo por hoy.|Call it a day.|Idiom
+☕|Tomarse un descanso.|Take a break.|Expression
+📞|Te llamo luego.|I'll get back to you.|Phrasal verb
+📧|Te pongo en copia.|I'll cc you.|Expression
+🧠|Pensar fuera de la caja.|Think outside the box.|Idiom
+🎯|Estamos en el buen camino.|We're on the right track.|Idiom
+⚡|Lo antes posible.|As soon as possible (ASAP).|Expression
+🤝|Estamos en la misma onda.|We're on the same page.|Idiom
+💪|Lo tengo controlado.|I've got it under control.|Expression
+🏖️|Me tomo el día libre.|I'm taking the day off.|Expression
+📅|Ir con retraso.|Be behind schedule.|Expression
+# meeting
+🗓️|Fijar una reunión.|Set up a meeting.|Phrasal verb
+🤝|Llegar a un acuerdo.|Reach an agreement.|Expression
+👍|Me parece bien.|Sounds good to me.|Expression
+📊|Vamos al grano.|Let's get to the point.|Idiom
+⏱️|Se nos acaba el tiempo.|We're running out of time.|Phrasal verb
+🔄|Retomemos esto más tarde.|Let's circle back to this later.|Idiom
+✋|Si me permite interrumpir…|If I may interrupt…|Polite
+💡|Estoy de acuerdo con usted.|I see your point.|Expression
+🤔|Lo consultaré con la almohada.|Let me sleep on it.|Idiom
+📌|Resumiendo…|To make a long story short…|Idiom
+💰|Es una situación en la que todos ganan.|It's a win-win situation.|Expression
+🧊|Romper el hielo.|Break the ice.|Idiom
+📝|Que conste en acta.|For the record.|Expression
+🏁|Demos por terminada la reunión.|Let's wrap up the meeting.|Phrasal verb
+📧|Le haré seguimiento por correo.|I'll follow up by email.|Phrasal verb
+# interview
+🍀|¡Mucha suerte!|Break a leg!|Idiom
+😬|Estoy muy nervioso.|I have butterflies in my stomach.|Idiom
+🤝|Causar buena impresión.|Make a good impression.|Expression
+🎯|Estar a la altura.|Be up to the task.|Expression
+🚀|Aprendo rápido.|I'm a fast learner.|Expression
+👥|Sé trabajar en equipo.|I'm a team player.|Expression
+💪|Trabajo bien bajo presión.|I work well under pressure.|Expression
+🧠|Tengo don de gentes.|I'm a people person.|Expression
+📈|Busco crecer profesionalmente.|I want to take my career to the next level.|Expression
+🌱|Estoy dispuesto a aprender.|I'm eager to learn.|Expression
+🏁|Tener experiencia previa.|Have hands-on experience.|Expression
+🤞|Crucemos los dedos.|Fingers crossed.|Expression
+📞|Le llamaremos.|We'll be in touch.|Polite
+✅|Conseguí el trabajo.|I landed the job.|Slang
+💼|Empezar con buen pie.|Get off on the right foot.|Idiom
+# weather
+🌧️|Llueve a cántaros.|It's pouring.|Expression
+🐱|Está lloviendo a mares.|It's raining cats and dogs.|Idiom
+🥶|Hace un frío que pela.|It's freezing cold.|Expression
+🥵|Hace un calor sofocante.|It's boiling hot.|Expression
+😓|Hace un calor húmedo y pegajoso.|It's muggy.|Slang
+🌤️|Hace un día precioso.|It's a lovely day.|Expression
+🌧️|Hace un día de perros.|What terrible weather!|Expression
+☂️|No llueve, pero gotea.|It's drizzling.|Expression
+🌈|Después de la tormenta llega la calma.|Every cloud has a silver lining.|Idiom
+⛅|Sale el sol.|The sun is coming out.|Phrasal verb
+🌨️|Estoy empapado.|I'm soaked to the skin.|Idiom
+🍂|Se acerca el invierno.|Winter is just around the corner.|Idiom
+🌬️|Hace un viento que te lleva.|It's blowing a gale.|Idiom
+☀️|Tomar el sol un rato.|Catch some rays.|Slang
+🌡️|Estamos en plena ola de calor.|We're in the middle of a heat wave.|Expression
+# get
+😤|¡Supéralo!|Get over it!|Idiom
+🙄|¡Venga ya! / ¡No me digas!|Get out of here!|Slang
+🧠|¡Céntrate!|Get a grip!|Idiom
+🙃|¡Búscate una vida!|Get a life!|Slang
+🏃|¡Muévete! / ¡Ponte en marcha!|Get moving!|Expression
+💡|¡Ya entendí!|I get it!|Expression
+😕|No lo entiendo.|I don't get it.|Expression
+🤝|Ponernos manos a la obra.|Let's get down to work.|Phrasal verb
+😴|Necesito dormir un poco.|I need to get some sleep.|Expression
+🍀|Tuvimos suerte.|We got lucky.|Expression
+🎯|Ir al grano.|Get to the point.|Idiom
+👀|Échale un vistazo.|Get a load of this.|Slang
+😠|Me saca de quicio.|He really gets on my nerves.|Idiom
+💸|Me timaron.|I got ripped off.|Slang
+🏁|¡Vámonos!|Let's get going!|Expression
+# swearing
+🤷|Son cosas que pasan.|Shit happens.|Idiom
+🙅|Me importa una mierda.|I don't give a shit.|Slang
+😂|¿Me estás tomando el pelo, carajo?|Are you fucking kidding me?|Slang
+🍑|¡Vete al carajo!|Kiss my ass!|Slang
+💀|Estoy jodido.|I'm screwed.|Slang
+🤬|¿Qué carajo…?|What the fuck?|Slang
+🧹|Ponte las pilas de una vez.|Get your shit together.|Idiom
+🥴|Me siento como la mierda.|I feel like shit.|Idiom
+🏃|¡Lárgate de aquí!|Get the hell out of here!|Slang
+👊|¡Claro que sí, carajo!|Damn right!|Slang
+😱|Me dio un susto de muerte.|It scared the shit out of me.|Idiom
+🚪|¡Piérdete!|Piss off!|Phrasal verb
+😩|¡Qué vida de mierda!|Fuck my life.|Slang
+✂️|Ya déjate de tonterías.|Cut the crap.|Idiom
+🔥|¡Uy, sí!|Hell yeah!|Slang
+# frequency
+🌕|Muy de vez en cuando.|Once in a blue moon.|Idiom
+🔄|De vez en cuando.|Every now and then.|Expression
+⏳|De cuando en cuando.|From time to time.|Expression
+🔁|Una y otra vez.|Over and over again.|Expression
+📆|Día tras día.|Day in, day out.|Idiom
+🙄|Lo mismo de siempre.|Same old, same old.|Slang
+⏱️|Todo el tiempo.|All the time.|Expression
+💡|La mayoría de las veces.|More often than not.|Expression
+🎭|A ratos.|On and off.|Expression
+📅|Un día sí y otro no.|Every other day.|Expression
+🙅|Ni una vez.|Not once.|Expression
+⭐|Por una vez.|For once.|Expression
+🎯|Por última vez…|For the last time…|Expression
+🕰️|Como siempre.|As usual.|Expression
+🍰|Por una vez no pasa nada.|Once in a while won't hurt.|Idiom
