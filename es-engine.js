@@ -537,6 +537,9 @@ const ES_MASC_A = new Set(words("día días mapa mapas problema problemas progra
 const ES_FEM_O = new Set(words("mano manos foto fotos moto motos radio"));
 const ES_EL_FEM = new Set(words("agua hambre área arma alma aula águila hacha ala ancla hada"));
 let ES_GDICT = null;
+/* Adjetivos que no cambian con el género: solar, grande, verde, azul, feliz, joven, fácil, especial… */
+const ES_INV_ADJ = new Set(words("solar grande verde azul gris feliz joven fácil difícil especial normal genial natural principal final general central local nacional internacional personal social total ideal real mayor menor mejor peor anterior posterior superior inferior exterior interior libre doble alegre triste fuerte suave caliente picante amable importante interesante elegante inteligente urgente diferente excelente increíble terrible horrible posible imposible probable responsable agradable disponible útil inútil ágil frágil común marrón cortés rosa naranja violeta turquesa"));
+function esInvAdj(w, num){ const s = num === "p" ? w.replace(/es$/, "").replace(/s$/, "") : w; return ES_INV_ADJ.has(s) || ES_INV_ADJ.has(w) || (num !== "p" && /(ble|nte|al|ar|il|or)$/.test(w) && w.length > 4 && !/(ción|dor|tor)$/.test(w)); }
 function esSing(w){ if(ES_GDICT && ES_GDICT[w]) return w; if(/ces$/.test(w)) return w.slice(0, -3) + "z"; if(/[^aeiou]es$/.test(w) && ES_GDICT && ES_GDICT[w.slice(0, -2)]) return w.slice(0, -2); if(/s$/.test(w)) return w.slice(0, -1); return w; }
 function esGDict(){
   if(ES_GDICT) return ES_GDICT;
@@ -594,7 +597,7 @@ function esGender(es, A){
     // adjetivo pegado detrás que concuerda: agua fría, carro rojo
     const z = T[j+1];
     if(z && !vi.has(j+1) && !ES_FN.has(z.w) && !ES_DET[z.w] && !es_gap(es, T, j, j+1) && !D[esSing(z.w)] &&
-       ((g === "f" && (num === "p" ? /as$/ : /a$/).test(z.w)) || (g === "m" && (num === "p" ? /os$/ : /o$/).test(z.w))) && z.w.length > 2){
+       (((g === "f" && (num === "p" ? /as$/ : /a$/).test(z.w)) || (g === "m" && (num === "p" ? /os$/ : /o$/).test(z.w))) || esInvAdj(z.w, num)) && z.w.length > 2 && z.t[0] === z.t[0].toLowerCase()){
       G[j+1] = { role:"adj", g, grp }; grp.adj.push(z.w); j++;
     }
     groups.push(grp); i = j;
@@ -678,7 +681,9 @@ function esGenderNotes(es, A){
     if(grp.det.includes("del")) extra.push("<b>del</b> = de + el.");
     if(grp.det.includes("al")) extra.push("<b>al</b> = a + el.");
     if(neutral.length) extra.push(`<b>${esc(neutral[0])}</b> doesn't change for gender, but the noun is still ${G(grp.g)}: ${grp.g === "f" ? "la" : "el"} ${esc(s)}.`);
-    if(grp.adj.length) extra.push(`The adjective <b>${esc(grp.adj[0])}</b> agrees with it (${G(grp.g)}${grp.num === "p" ? " plural" : ""}).`);
+    if(grp.adj.length) extra.push(/[oa]s?$/.test(grp.adj[0]) && !esInvAdj(grp.adj[0], grp.num)
+      ? `The adjective <b>${esc(grp.adj[0])}</b> agrees with it (${G(grp.g)}${grp.num === "p" ? " plural" : ""}).`
+      : `The adjective <b>${esc(grp.adj[0])}</b> has the same form for masculine and feminine (el protector solar · la energía solar); it only changes for plural.`);
     const ar = ES_EL_FEM.has(s) && grp.num !== "p" ? "el / un (singular only)" : arts(grp.g, grp.num);
     out.push({ g:grp.g, head:`${esc(full)}`, text:`${G(grp.g)} ${grp.num === "p" ? "plural" : "singular"} · articles: ${ar}. ${why} ${extra.join(" ")}` });
   });
@@ -715,6 +720,7 @@ function esAnnotate(es, A, foc){
     else if(x.w === "a" && ["volver","empezar","comenzar","aprender","ayudar","acostumbrar"].includes(vInf(i-1)) && vmap.get(i+1)?.c.t === "inf") struct.set(i, vInf(i-1) + " a");
     else if(x.w === "si" && (i === 0 || /[,;¿¡]\s*$/.test(es.slice(0, x.a)) || ["pregunto","preguntaba","sabe","sabes","saber"].includes(p))) struct.set(i, ["pregunto","preguntaba","sabe","sabes","saber"].includes(p) ? "si = whether" : "si = if");
     else if(x.w === "ojalá") struct.set(i, "deseo + subjuntivo");
+    else if(ES_NEG.has(x.w) && esNegPair(T, A, i)) struct.set(i, "doble negación");
     else if(x.w === "no" && (isV(i+1) || (["me","te","se","le","nos","les","lo","la","los","las"].includes(n) && isV(i+2)))) struct.set(i, "negación");
     else if(["me","te","se","le","nos","les","lo","la","los","las"].includes(x.w) && (isV(i+1) || (["me","te","se","le","lo","la","los","las"].includes(n) && isV(i+2))) && !(GR.G[i])){
       const vi = isV(i+1) ? i+1 : i+2, v = vmap.get(vi);
@@ -757,8 +763,12 @@ function esAnnotate(es, A, foc){
     if(implicit && implicit.at === i) seg.push({ text:implicit.text, label:"sujeto implícito", cls:"a-imp" });
     const g = GR.G[i];
     let j = i, text, label = "", cls = "";
-    if(g && g.grp && g.role !== "padj" && (g.grp.a === i || done.has(i - 1))){
-      j = g.grp.n + g.grp.adj.length;
+    if(g && g.grp && g.role === "adj" && i > g.grp.n){
+      // adjetivo detrás del sustantivo: su propia etiqueta
+      const inv = esInvAdj(T[i].w, g.grp.num) || !/[oa]s?$/.test(T[i].w);
+      text = `<span class="g-${g.g}">${esc(T[i].t)}</span>`; label = "adjetivo · " + (inv ? "masc. y fem." : (g.g === "f" ? "fem." : "masc.") + (g.grp.num === "p" ? " plural" : "")); cls = "a-n" + g.g;
+    } else if(g && g.grp && g.role !== "padj" && (g.grp.a === i || done.has(i - 1))){
+      j = g.grp.n;
       if(j < i) j = i;
       text = T.slice(i, j + 1).map((x, k) => { const gg = GR.G[i + k]; const neu = gg && gg.role === "det" && ES_DET[x.w] && !ES_DET[x.w].g; return gg && !neu ? `<span class="g-${gg.g}${gg.role === "det" ? " gdet" : ""}">${esc(x.t)}</span>` : esc(x.t); }).join(" ");
       label = (g.grp.g === "f" ? "fem." : "masc.") + (g.grp.num === "p" ? " plural" : ""); cls = "a-n" + g.grp.g;
@@ -771,7 +781,7 @@ function esAnnotate(es, A, foc){
       text = esc(T[i].t); label = labelV(v); cls = main ? "a-main" : "a-verb";
     } else if(struct.has(i)){
       text = esc(T[i].t); label = struct.get(i); cls = "a-st";
-    } else text = esc(T[i].t);
+    } else { text = esc(T[i].t); label = esWordRole(T, i, GR, A); }
     const tail = (j + 1 < T.length ? es.slice(T[j].b, T[j+1].a) : es.slice(T[j].b)).replace(/\s*[¿¡(«"]+\s*$/, "").trim();
     seg.push({ text: esc(lead.trim()) + text + esc(tail), label, cls });
     i = j;
@@ -788,4 +798,58 @@ function esFocus(A, focus){
     }
   });
   return out.sort((a, b) => a[0] - b[0]);
+}
+
+/* Etiqueta para las palabras que no son verbo, sustantivo ni parte de la estructura */
+function esWordRole(T, i, GR, A){
+  const x = T[i], w = x.w, prev = T[i-1]?.w, next = T[i+1]?.w;
+  if(w === "por" && next === "favor") return "expresión (please)";
+  if(w === "favor" && prev === "por") return "expresión (please)";
+  if(/^\d/.test(w) || (ES_DET[w] && !ES_DET[w].g && /^(dos|tres|cuatro|cinco|seis|siete|ocho|nueve|diez|once|doce|quince|veinte|treinta|cuarenta|cincuenta|cien|ciento|mil)$/.test(w))) return "número";
+  if(w === "del") return "preposición · de + el";
+  if(w === "al") return "preposición · a + el";
+  if(ES_ROLE_W.prep.includes(w)) return "preposición";
+  if(ES_ROLE_W.q.includes(w)) return "pregunta";
+  if(ES_ROLE_W.conj.includes(w)) return "conector";
+  if(ES_ROLE_W.adv.includes(w) || /mente$/.test(w)) return "adverbio";
+  if(["mi","tu","su","mis","tus","sus","nuestro","nuestra"].includes(w)) return "posesivo";
+  if(ES_ROLE_W.pron.includes(w) || ["esto","eso","aquello","algo","nada","nadie","alguien","todo","todos"].includes(w)) return "pronombre";
+  if(["hola","adiós","gracias","perdón","oye","ojo","ay","uy","caramba","bueno","claro","sí","ok","vale"].includes(w)) return "expresión";
+  if(ES_DET[w]) return "determinante";
+  if(i > 0 && x.t[0] !== x.t[0].toLowerCase()) return "nombre propio";
+  if(i === 0 && /^[A-ZÁÉÍÓÚÑ]/.test(x.t) && !/[aeo]s?$/.test(w) && T.length > 1 && T[1].t[0] !== T[1].t[0].toLowerCase()) return "nombre propio";
+  if(GR.G[i-1] && /(o|a|os|as|e|es|l|les|r|res|z|ces)$/.test(w)) return "adjetivo";
+  // después de ser / estar / parecer (o de muy, tan…) viene un adjetivo: son dulces, está lleno
+  const pv = A && A.V.find(v => v.i === i - 1 || (v.i === i - 2 && ["muy","tan","más","menos","bastante","demasiado","súper"].includes(prev)));
+  if((pv && ["ser","estar","parecer","quedar","sentir","poner"].includes(pv.c.inf)) || ["muy","tan","bastante","demasiado"].includes(prev)) return /[oa]s?$/.test(w) && !esInvAdj(w, /s$/.test(w) ? "p" : "s") ? "adjetivo · " + (/as?$/.test(w) ? "fem." : "masc.") : "adjetivo · masc. y fem.";
+  if(/(ción|sión|dad|tad|ez|eza|ura|aje|miento|or|ista)s?$/.test(w)) return "sustantivo";
+  if(/(oso|osa|ivo|iva|ble|al|ante|ente|ico|ica|ado|ada|ido|ida)s?$/.test(w)) return "adjetivo";
+  return "sustantivo";
+}
+
+/* Doble negación: No tengo nada · No viene nadie · No lo veo nunca */
+const ES_NEG = new Set(words("nada nadie nunca jamás ningún ninguna ninguno ningunos ningunas tampoco ni"));
+function esNegPair(T, A, i){
+  // hay un "no" antes, con un verbo entre los dos
+  for(let k = i - 1; k >= 0; k--){ if(T[k].w === "no") return A.V.some(v => v.i > k && v.i < i); if(/[.;!?]/.test(T[k].t)) break; }
+  return false;
+}
+const ES_NEG_EN = { nada:"nothing / anything", nadie:"nobody / anybody", nunca:"never / ever", "jamás":"never ever", "ningún":"no / any", ninguna:"no / any (fem.)", ninguno:"none / any", tampoco:"neither / either", ni:"nor / not even" };
+function esNegNote(es, A){
+  const T = A.T, pairs = [], first = [];
+  T.forEach((x, i) => {
+    if(!ES_NEG.has(x.w)) return;
+    if(esNegPair(T, A, i)) pairs.push(x.w);
+    else if(A.V.some(v => v.i > i) && !T.slice(0, i).some(y => y.w === "no") && x.w !== "ni") first.push(x.w);
+  });
+  if(pairs.length){
+    const w = pairs[0], wi = T.findIndex(x => x.w === w), ni = T.slice(0, wi).map(x => x.w).lastIndexOf("no");
+    const ex = es.slice(T[ni].a, T[wi].b);
+    return `<b>Double negation.</b> Spanish keeps <b>no</b> before the verb <i>and</i> adds <b>${esc(w)}</b> (${esc(ES_NEG_EN[w] || "")}) after it: <i>${esc(ex.charAt(0).toUpperCase() + ex.slice(1))}</i> — literally “not … ${esc((ES_NEG_EN[w] || "").split(" / ")[0])}”. In Spanish this is correct, not a mistake. If ${esc(w)} goes before the verb, drop <b>no</b>: <i>${w === "nunca" ? "Nunca fumo" : w === "nadie" ? "Nadie vino" : w === "nada" ? "Nada me sorprende" : w === "tampoco" ? "Yo tampoco voy" : "Nunca fumo"}</i>.`;
+  }
+  if(first.length){
+    const w = first[0];
+    return `<b>Negative word first.</b> When <b>${esc(w)}</b> (${esc(ES_NEG_EN[w] || "")}) goes before the verb, Spanish doesn't need <b>no</b>. After the verb, you need both: <i>${w === "nunca" ? "Nunca fumo = No fumo nunca" : w === "nadie" ? "Nadie vino = No vino nadie" : w === "nada" ? "Nada me gusta = No me gusta nada" : w === "tampoco" ? "Yo tampoco voy = Yo no voy tampoco" : "Nunca llego tarde = No llego nunca tarde"}</i> (double negation).`;
+  }
+  return "";
 }
